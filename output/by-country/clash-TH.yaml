@@ -24,18 +24,20 @@ proxies:
     headers:
       Host: d27g7kjkk3cw22.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: 64.130.46.4
+  server: 195.58.46.231
   port: 443
   udp: true
   type: vless
-  uuid: 2098ca45-e61c-001e-ad7d-8badb6b154f4
-  flow: xtls-rprx-vision
+  uuid: bbb945a6-7d16-4099-b802-d3a7ccebd3ca
   tls: true
   reality-opts:
-    public-key: 1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4
-    short-id: 1c5869a95671bcb0
-  servername: uk-lon1.connect.accessboy.com
-  client-fingerprint: firefox
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: b8abb26d3cfadcfb
+  servername: node43.lmdscdn.ru
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: livestreamcontent
 proxy-groups:
 - name: PROXIES
   type: select
