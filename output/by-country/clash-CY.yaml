@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+  server: 2.56.120.58
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U
+    short-id: fa25a553
+  servername: addons.mozilla.org
+  client-fingerprint: edge
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+rules:
+- MATCH,PROXIES
