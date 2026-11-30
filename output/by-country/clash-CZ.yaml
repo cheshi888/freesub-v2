@@ -5,29 +5,43 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 195.123.245.241
-  port: 443
+  server: 153.76.190.31
+  port: 2083
   udp: true
   type: vless
-  uuid: 7c053ca8-38cc-45e2-930c-eda1fd66f903
-  flow: xtls-rprx-vision
+  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
   tls: true
-  reality-opts:
-    public-key: hlY5ce1UsVIgE46y5PlEZhUsSaXUnCtoDLLaGrhInjw
-    short-id: 23d0950d60bc0d5b
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
+  servername: speedtestmark.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
+  server: 144.31.174.2
+  port: 2083
+  udp: true
+  type: vless
+  uuid: 7933fe1d-c948-4bd5-87b7-b4ba530cf3c4
+  tls: true
+  servername: onecloudstream.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 02 - xiaohe
 rules:
 - MATCH,PROXIES
