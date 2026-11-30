@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: 107.181.155.27
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   server: 188.132.174.62
   port: 42238
   udp: true
@@ -20,6 +13,13 @@ proxies:
   network: ws
   ws-opts:
     path: /websocket
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  server: 107.181.155.27
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
 proxy-groups:
 - name: PROXIES
   type: select
