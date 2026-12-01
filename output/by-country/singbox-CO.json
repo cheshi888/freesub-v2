@@ -4,26 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇮🇷 IR 01 - xiaohe",
-      "server": "Ir.wbzo.ir",
-      "server_port": 2030,
-      "uuid": "b7e3e8af-d1ca-45da-a95f-8b9ad77398b1",
-      "security": "auto"
+      "type": "shadowsocks",
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe",
+      "server": "149.104.107.41",
+      "server_port": 8090,
+      "method": "aes-256-gcm",
+      "password": "PCnnH6SQSnfoS27"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
