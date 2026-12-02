@@ -19,6 +19,13 @@ proxies:
     headers:
       Host: still-bar-5702.vpnetwork3567.workers.dev
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  server: 64.49.13.137
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   server: 37.221.76.116
   port: 2093
   udp: true
@@ -30,7 +37,7 @@ proxies:
     public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
     short-id: 8a9725533854a7e8
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -38,6 +45,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +53,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 rules:
 - MATCH,PROXIES

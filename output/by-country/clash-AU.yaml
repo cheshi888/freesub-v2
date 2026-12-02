@@ -5,33 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
-  server: 15.135.59.216
-  port: 443
+  server: 15.135.210.138
+  port: 8080
   udp: true
-  type: hysteria2
-  password: elysia-hy2-d2d1618c91fa
-  sni: bing.com
-  skip-cert-verify: true
+  type: vmess
+  uuid: 7afb37ac-f83f-40f6-bd78-b22ec23b1b88
+  alterId: 0
+  cipher: auto
 - name: 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
-  server: 82.117.225.12
+  server: 109.123.227.30
   port: 443
   udp: true
   type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: a2fe6247-e0af-33e4-ffc8-32102454c573
   tls: true
-  servername: kuruish.org
+  servername: xray-e2vfrajc-workspace-obdg27.cloady.io
   skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
-  server: 152.67.115.203
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 633bc3be486b646190661ac2387c150a
-  sni: www.bing.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 850a3fb1cd33a28f12d837578ae1a2e7
+  network: ws
+  ws-opts:
+    path: /a1d5764573bf8925
+    headers:
+      Host: xray-e2vfrajc-workspace-obdg27.cloady.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
-  - 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
-  - 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
 rules:
 - MATCH,PROXIES

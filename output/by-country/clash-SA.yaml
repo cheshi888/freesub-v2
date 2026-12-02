@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇦 沙特 (Saudi Arabia) 01 - xiaohe
-  server: 149.104.94.148
-  port: 80
-  udp: true
-  type: vless
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  network: ws
-  ws-opts:
-    path: /platform128
-    headers:
-      Host: platform128.halalkhor.info
-- name: 🇸🇦 沙特 (Saudi Arabia) 02 - xiaohe
   server: 81.208.170.142
   port: 1500
   udp: true
@@ -36,13 +25,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇦 沙特 (Saudi Arabia) 01 - xiaohe
-  - 🇸🇦 沙特 (Saudi Arabia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇦 沙特 (Saudi Arabia) 01 - xiaohe
-  - 🇸🇦 沙特 (Saudi Arabia) 02 - xiaohe
 rules:
 - MATCH,PROXIES
