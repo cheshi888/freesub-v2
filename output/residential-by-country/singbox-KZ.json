@@ -5,22 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe",
-      "server": "185.104.192.15",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 (疑似家宽) - xiaohe",
+      "server": "170.168.100.54",
       "server_port": 443,
-      "uuid": "cc7e05d4-33de-4fc5-862b-391484e5ae28",
+      "uuid": "5c99e94a559647c8807a037c89810876",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "6583f4t.ge2.h1clayd.shop",
+        "server_name": "kz.volgasystems.tech",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM",
-          "short_id": "83c407fc48bbc706"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 (疑似家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 (疑似家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,18 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  server: 45.145.56.134
-  port: 443
-  udp: true
-  type: vless
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  tls: true
-  servername: de5.omgcloud.ru
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   server: 201.4.100.9
   port: 443
   udp: true
@@ -29,88 +17,17 @@ proxies:
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
   client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  server: 196.199.122.2
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-  servername: 7aa271t.es1.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  server: 196.199.122.2
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-  servername: 7aa271t.es1.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  server: 196.199.122.2
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-  servername: 7aa271t.es1.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
-  server: 45.207.207.25
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
-- name: 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
-  server: 89.125.234.92
-  port: 443
-  udp: true
-  type: vless
-  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
-    short-id: aaf5efcafe9a1b1e
-  servername: c3f5cb9e.fi23.h1clayd.shop
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
 rules:
 - MATCH,PROXIES

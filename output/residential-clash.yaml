@@ -11,8 +11,27 @@ proxies:
   type: trojan
   password: 5DBEA857D0AAD6AF2D056DC38500E67E
   sni: a7x2a06a22.boredgamings.xyz
-  skip-cert-verify: false
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  server: ddrr2.tube-cat.com
+  port: 31730
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.hk13.cat.bilibili.com
+  skip-cert-verify: true
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 (疑似家宽) - xiaohe
+  server: 170.168.100.54
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c99e94a559647c8807a037c89810876
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kz.volgasystems.tech
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -20,8 +39,8 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
-  server: ibsdsf.df6h451rh.xin
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
+  server: rtifgjdr.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
@@ -35,7 +54,9 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 (疑似家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,6 +64,8 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 (疑似家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

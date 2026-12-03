@@ -6,37 +6,55 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "still-bar-5702.vpnetwork3567.workers.dev",
-      "server_port": 443,
-      "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
-      "tls": {
-        "enabled": true,
-        "server_name": "still-bar-5702.vpnetwork3567.workers.dev",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
+      "server": "188.132.174.62",
+      "server_port": 42238,
+      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
       "transport": {
         "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "still-bar-5702.vpnetwork3567.workers.dev"
-        }
+        "path": "/websocket"
       }
     },
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "64.49.13.137",
-      "server_port": 1080,
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
-      "password": "CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR"
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+      "server": "board-02.ddnskunlun.com",
+      "server_port": 11998,
+      "uuid": "4fa65799-694e-316b-b2d3-30c793777cbf",
+      "security": "auto"
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
-      "server": "37.221.76.116",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
+      "server": "37.221.76.117",
+      "server_port": 2089,
+      "uuid": "e1eaef08-e4ff-4843-9926-c0c84a034bad",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34",
+          "short_id": "deccc6fac1ddb0ff"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
+      "server": "37.221.76.117",
       "server_port": 2093,
       "uuid": "8b7a8f61-74c0-491f-bbba-ea153edb1a4b",
       "flow": "xtls-rprx-vision",
@@ -61,7 +79,9 @@
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 03 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 05 - xiaohe"
       ]
     },
     {
@@ -70,7 +90,9 @@
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 03 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -27,7 +27,7 @@ proxies:
   tls: true
   servername: pl4.mediacorp.fyi
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: ios
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
@@ -51,8 +51,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select

@@ -5,82 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: 77.90.161.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  tls: true
-  servername: help-b8i3.saffronheath.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 144.31.119.115
-  port: 4443
-  udp: true
-  type: vless
-  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
-    short-id: b6e0c5d0f2d5f45d
-  servername: bobaibiba.site
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  server: 31.76.240.210
-  port: 443
-  udp: true
-  type: vless
-  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
-    short-id: '54325343'
-  servername: gateway.icloud.com
-  client-fingerprint: ''
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  server: 31.76.21.252
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
-    short-id: 190004e1840538bf
-  servername: lesson5.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
-  server: 83.143.112.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 07 - xiaohe
   server: 48.102.201.124
   port: 443
   udp: true
@@ -93,8 +17,8 @@ proxies:
     short-id: a16c828fc2b70207
   servername: lesson11.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 08 - xiaohe
-  server: 48.102.138.212
+- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  server: 31.77.17.137
   port: 443
   udp: true
   type: vless
@@ -102,11 +26,20 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
-    short-id: 68bf8009e520f8da
-  servername: lesson13.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 09 - xiaohe
+    public-key: kEtGermhVoTO4QWTy88C6Y52xDqOyR9f3bxR2oWqUA8
+    short-id: 32772060abd44e31
+  servername: lesson6.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
   server: 31.76.8.195
   port: 443
   udp: true
@@ -118,8 +51,21 @@ proxies:
     public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
     short-id: ae3cdc4eca7374a8
   servername: lesson12.schoolpizorbz.xyz
-  client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 10 - xiaohe
+  client-fingerprint: ios
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
+  server: 31.76.21.252
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
+    short-id: 190004e1840538bf
+  servername: lesson5.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
   server: 213.176.92.168
   port: 14430
   udp: true
@@ -130,19 +76,41 @@ proxies:
     path: /vless
     headers:
       Host: 213.176.92.168
-- name: 🇫🇮 芬兰 (Finland) 11 - xiaohe
-  server: 95.216.27.15
-  port: 2053
+- name: 🇫🇮 芬兰 (Finland) 07 - xiaohe
+  server: 77.90.161.15
+  port: 443
   udp: true
   type: vless
-  uuid: 3e8e7ad0-ec18-474c-b17a-d225418218dc
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  tls: true
+  servername: help-b8i3.saffronheath.org
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 🇫🇮 芬兰 (Finland) 08 - xiaohe
+  server: 193.188.21.253
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  network: ws
+  ws-opts:
+    path: /vless
+- name: 🇫🇮 芬兰 (Finland) 09 - xiaohe
+  server: 48.102.138.212
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: c3c2decd9adc6231
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 12 - xiaohe
+    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
+    short-id: 68bf8009e520f8da
+  servername: lesson13.schoolpizorbz.xyz
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 10 - xiaohe
   server: 2.27.122.255
   port: 443
   udp: true
@@ -154,22 +122,48 @@ proxies:
     public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
     short-id: d52d3ecf49447c2a
   servername: sun9-37.userapi.com
-  client-fingerprint: qq
-- name: 🇫🇮 芬兰 (Finland) 13 - xiaohe
-  server: 77.232.140.7
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 11 - xiaohe
+  server: 72.35.246.39
+  port: 2053
+  udp: true
+  type: vless
+  uuid: b6c29ae7-4748-4049-b642-b695c0d2c776
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TSOm7XIZvGzYoCbh_lFFA9PTQJqI-JU5kKIAffGmUWg
+    short-id: 5e39e518bfac6392
+  servername: vk.ru
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 12 - xiaohe
+  server: 83.143.112.79
   port: 443
   udp: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
   tls: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+  reality-opts:
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 13 - xiaohe
+  server: 148.135.208.244
+  port: 24461
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  tls: true
+  reality-opts:
+    public-key: 0k-0Xj7IeDFQQ13Qeb-bekHNIi6KPr4Ef-EVFa5JQUA
+    short-id: 90c8f85c290a5705
+  servername: 04ca25g.fi7.h1clayd.lol
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: e4c119f45dcb
 - name: 🇫🇮 芬兰 (Finland) 14 - xiaohe
   server: 201.58.176.19
   port: 443
@@ -182,8 +176,21 @@ proxies:
     public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
     short-id: 06df4d3e93672c24
   servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: chrome
+  client-fingerprint: safari
 - name: 🇫🇮 芬兰 (Finland) 15 - xiaohe
+  server: 193.188.21.253
+  port: 10444
+  udp: true
+  type: vless
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  servername: video.yandex.ru
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 16 - xiaohe
   server: 213.176.92.168
   port: 10444
   udp: true
@@ -195,43 +202,59 @@ proxies:
     public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
     short-id: 8debcf36f1cc69ff
   servername: video.yandex.ru
-  client-fingerprint: safari
-- name: 🇫🇮 芬兰 (Finland) 16 - xiaohe
-  server: 31.77.17.137
-  port: 443
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 17 - xiaohe
+  server: 45.15.186.177
+  port: 23545
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: kEtGermhVoTO4QWTy88C6Y52xDqOyR9f3bxR2oWqUA8
-    short-id: 32772060abd44e31
-  servername: lesson6.schoolpizorbz.xyz
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+  servername: fi-1.udpstream.shop
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 17 - xiaohe
-  server: 45.92.143.1
+- name: 🇫🇮 芬兰 (Finland) 18 - xiaohe
+  server: 148.135.208.244
+  port: 24462
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE
+    short-id: 470f6bb244a06faa
+  servername: c3b9d8t.fi7.h1clayd.lol
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 19 - xiaohe
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-    short-id: 057e3af4c6596d4b
-  servername: 6ff5f9t.fi7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 18 - xiaohe
-  server: 193.188.21.253
-  port: 14430
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: 🇫🇮 芬兰 (Finland) 20 - xiaohe
+  server: 46.149.68.20
+  port: 2101
   udp: true
   type: vless
-  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 193.188.21.253
+  uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U
+    short-id: af6bd9c40ec3b19b
+  servername: ads.x5.ru
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -255,6 +278,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 16 - xiaohe
   - 🇫🇮 芬兰 (Finland) 17 - xiaohe
   - 🇫🇮 芬兰 (Finland) 18 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 19 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 20 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -278,5 +303,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 16 - xiaohe
   - 🇫🇮 芬兰 (Finland) 17 - xiaohe
   - 🇫🇮 芬兰 (Finland) 18 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 19 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 20 - xiaohe
 rules:
 - MATCH,PROXIES

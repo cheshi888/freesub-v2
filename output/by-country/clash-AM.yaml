@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
+  server: 88.218.94.135
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 65e6ce01-105c-4c53-b93e-2a3a9b7ab631
+  tls: true
+  reality-opts:
+    public-key: II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs
+    short-id: 35f7730dd4269c5d
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: eclipse
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
+rules:
+- MATCH,PROXIES
