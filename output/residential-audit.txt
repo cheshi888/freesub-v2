@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-03 14:30:35 UTC
+生成时间: 2026-12-04 09:45:27 UTC
 ==============================================================================
 
 说明:
@@ -15,7 +15,7 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 5
+本轮家宽节点数: 7
 
 [1] US  严格家宽  置信度 82
      exit_ip : 12.217.32.106
@@ -25,7 +25,7 @@
      ORG     : AT&T Enterprises, LLC
      ip-api  : hosting=False proxy=False mobile=False reverse=-
      ipapi.is: company=AT&T Enterprises, LLC asn=AS7018 AT&T Enterprises, LLC
-     fraud   : 5  (-1 = 未取到评分)
+     fraud   : 6  (-1 = 未取到评分)
 
 [2] HK  严格家宽  置信度 82
      exit_ip : 61.239.238.134
@@ -37,28 +37,48 @@
      ipapi.is: company=Hong Kong Broadband Network Limited asn=AS9269 Hong Kong Broadband Network Limited
      fraud   : 1  (-1 = 未取到评分)
 
-[3] KZ  疑似家宽  置信度 55
-     exit_ip : 170.168.100.54
-     server  : 170.168.100.54:443  (vless)
-     ASN     : AS41798 JSC Transtelecom
-     ISP     : JSC Transtelecom
-     ORG     : GLB Bulut Teknolojisi Limited Sirketi
+[3] KR  严格家宽  置信度 82
+     exit_ip : 221.155.165.12
+     server  : ddrr1.tube-cat.com:24977  (trojan)
+     ASN     : AS4766 Korea Telecom
+     ISP     : Korea Telecom
+     ORG     : Korea Telecom
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=GLB Bulut Teknolojisi Limited Sirketi asn=AS41798 JSC Transtelecom
+     ipapi.is: company=Korea Telecom asn=AS4766 Korea Telecom
+     fraud   : 5  (-1 = 未取到评分)
+
+[4] TW  严格家宽  置信度 82
+     exit_ip : 125.230.107.98
+     server  : a54ge.df6h451rh.xin:443  (anytls)
+     ASN     : AS3462 Data Communication Business Group
+     ISP     : Chunghwa Telecom Co., Ltd.
+     ORG     : Chunghwa Telecom Co. Ltd.
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
      fraud   : 0  (-1 = 未取到评分)
 
-[4] HK  严格家宽  置信度 82
-     exit_ip : 42.98.151.158
+[5] TW  严格家宽  置信度 82
+     exit_ip : 125.230.105.225
+     server  : mfjh645drfj1dr6j5.df6h451rh.xin:443  (anytls)
+     ASN     : AS3462 Data Communication Business Group
+     ISP     : Chunghwa Telecom Co., Ltd.
+     ORG     : Chunghwa Telecom Co. Ltd.
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     fraud   : 0  (-1 = 未取到评分)
+
+[6] HK  严格家宽  置信度 82
+     exit_ip : 218.250.145.150
      server  : 5641sdds.df6h451rh.xin:443  (anytls)
      ASN     : AS4760 HKT Limited
-     ISP     : PCCW IMS Limited
-     ORG     : Hong Kong Telecommunications (HKT) Limited
+     ISP     : Pccw IMS
+     ORG     : PCCW Limited
      ip-api  : hosting=False proxy=False mobile=False reverse=-
      ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Mass Internet asn=AS4760 PCCW IMS Limited
-     fraud   : 2  (-1 = 未取到评分)
+     fraud   : 4  (-1 = 未取到评分)
 
-[5] TW  严格家宽  置信度 82
-     exit_ip : 61.224.119.100
+[7] TW  严格家宽  置信度 82
+     exit_ip : 61.224.79.48
      server  : rtifgjdr.df6h451rh.xin:443  (anytls)
      ASN     : AS3462 Data Communication Business Group
      ISP     : Chunghwa Telecom Co., Ltd.
