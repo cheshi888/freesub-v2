@@ -6,25 +6,25 @@ log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - xiaohe
   server: 195.238.126.20
+  port: 9002
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: b8KkNDjEd5QqFyRm
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
+  server: 195.238.126.20
+  port: 9068
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
+  server: 195.238.126.20
   port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
-  server: 195.238.126.20
-  port: 9045
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
-  server: 195.238.126.20
-  port: 9012
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
   server: 195.238.126.20
   port: 9011
@@ -34,38 +34,29 @@ proxies:
   password: M3t2ZEQcMGRWBjRa
 - name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
   server: 195.238.126.20
-  port: 9008
+  port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
+  password: Lp27rqyJq72bZsqX
 - name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
   server: 195.238.126.20
-  port: 9078
+  port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
+  password: UkXRsXvR6buDMG2Y
 - name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
-  server: 195.238.126.20
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
-  server: 185.192.247.74
-  port: 2096
+  server: app.streamru19.net
+  port: 443
   udp: true
   type: vless
-  uuid: ccf2ef24-e32b-5835-8dc1-8aa5497d374b
+  uuid: fa44c992-c27d-41b9-8831-2db3c7d5bacc
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss
-    short-id: 3350508d
-  servername: timeweb.com
-  client-fingerprint: safari
+  servername: app.streamru19.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,7 +69,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -91,6 +81,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
 rules:
 - MATCH,PROXIES
