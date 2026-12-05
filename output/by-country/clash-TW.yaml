@@ -5,6 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  server: 156.245.236.104
+  port: 59317
+  udp: true
+  type: vless
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  server: 160.187.100.109
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   server: 103.246.219.152
   port: 443
   udp: true
@@ -16,52 +33,14 @@ proxies:
     public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
     short-id: 5524f861c3b5d537
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
   server: 103.115.109.49
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 103.115.109.49
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
-  server: 156.245.236.104
-  port: 59317
-  udp: true
-  type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  server: 160.187.100.109
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 160.187.100.109
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
-  server: 202.160.76.247
-  port: 51121
-  udp: true
-  type: vless
-  uuid: 027b3aee-845e-4885-a213-f4b3dedf2635
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg
-    short-id: 8a27f139
-  servername: apple.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
+  sni: https://t.me/wangcai2
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -72,8 +51,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,7 +60,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -4,69 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (移动家宽) - xiaohe
-  server: jpsb03.xn--9kqp42aims.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5156b999-b946-4d6f-a17f-91df2d1101dc
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: nxRLsmUNVvP8Vzmt19f_w1PeJ-9_iG_pHecDWxW8DxU
-    short-id: 60eebf51
-  servername: osxapps.itunes.apple.com
-  client-fingerprint: ios
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 210.0.244.253
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4f802645-ef89-4ad4-8bb9-92304a7dafe5
-  tls: true
-  reality-opts:
-    public-key: LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4
-    short-id: ccbf79e34616
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇲🇾 马来西亚 (Malaysia) 03 (家宽) - xiaohe
-  server: my-kajang-01.822997.xyz
-  port: 50022
-  udp: true
-  type: vless
-  uuid: 31860780-52e5-4778-883f-899b6a478a0e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
-    short-id: 0e27c135
-  servername: apple.com
-  client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  server: ibsdsf.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
-  password: 0324fbc29561
-  sni: px.ads.linkedin.com
+  password: 2902c46c8493
+  sni: docs.microsoft.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (移动家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇲🇾 马来西亚 (Malaysia) 03 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (移动家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇲🇾 马来西亚 (Malaysia) 03 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
