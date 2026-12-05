@@ -5,7 +5,48 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 01 (家宽) - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 01 (移动家宽) - xiaohe",
+      "server": "jpsb03.xn--9kqp42aims.top",
+      "server_port": 443,
+      "uuid": "5156b999-b946-4d6f-a17f-91df2d1101dc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "osxapps.itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "nxRLsmUNVvP8Vzmt19f_w1PeJ-9_iG_pHecDWxW8DxU",
+          "short_id": "60eebf51"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+      "server": "210.0.244.253",
+      "server_port": 443,
+      "uuid": "4f802645-ef89-4ad4-8bb9-92304a7dafe5",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4",
+          "short_id": "ccbf79e34616"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 03 (家宽) - xiaohe",
       "server": "my-kajang-01.822997.xyz",
       "server_port": 50022,
       "uuid": "31860780-52e5-4778-883f-899b6a478a0e",
@@ -25,18 +66,36 @@
       }
     },
     {
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "px.ads.linkedin.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 马来西亚 (Malaysia) 01 (家宽) - xiaohe"
+        "🇯🇵 日本 (Japan) 01 (移动家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+        "🇲🇾 马来西亚 (Malaysia) 03 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 马来西亚 (Malaysia) 01 (家宽) - xiaohe"
+        "🇯🇵 日本 (Japan) 01 (移动家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+        "🇲🇾 马来西亚 (Malaysia) 03 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -13,11 +13,11 @@ proxies:
   password: b8KkNDjEd5QqFyRm
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   server: 195.238.126.20
-  port: 9068
+  port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
+  password: y9VURyNzJWNRYEGQ
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
   server: 195.238.126.20
   port: 9086
@@ -26,36 +26,51 @@ proxies:
   cipher: aes-256-cfb
   password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
-  server: 195.238.126.20
-  port: 9011
+  server: 195.238.126.84
+  port: 9039
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
+  password: qYEN5HX4JKeVCdEC
 - name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
-  server: 195.238.126.20
-  port: 9045
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
   server: 195.238.126.20
   port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: UkXRsXvR6buDMG2Y
+- name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
+  server: 195.238.126.20
+  port: 9012
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: xaupMUvhptwxdDUg
 - name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
-  server: app.streamru19.net
+  server: 195.238.126.20
+  port: 9068
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+- name: 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
+  server: 195.238.126.20
+  port: 9011
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
+  server: 89.40.0.183
   port: 443
   udp: true
   type: vless
-  uuid: fa44c992-c27d-41b9-8831-2db3c7d5bacc
-  flow: xtls-rprx-vision
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   tls: true
-  servername: app.streamru19.net
-  skip-cert-verify: false
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt3.h1clayd.click
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -69,6 +84,8 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -81,5 +98,7 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
 rules:
 - MATCH,PROXIES

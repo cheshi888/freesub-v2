@@ -4,19 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇦🇺 澳大利亚 (Australia) 01 - xiaohe",
-      "server": "159.13.55.48",
-      "server_port": 20000,
-      "password": "b42d90fa667942aebc734d60",
+      "type": "vless",
+      "tag": "🇧🇿 BZ 01 - xiaohe",
+      "server": "172.67.168.139",
+      "server_port": 443,
+      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
       "tls": {
         "enabled": true,
-        "server_name": "hy2-au2.whuiy.xyz",
+        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
         "insecure": false
       },
-      "obfs": {
-        "type": "salamander",
-        "password": "b42d90fa667942aebc734d60"
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
+        "headers": {
+          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
+        }
       }
     },
     {
@@ -24,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01 - xiaohe"
+        "🇧🇿 BZ 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 - xiaohe"
+        "🇧🇿 BZ 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
