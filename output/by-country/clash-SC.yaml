@@ -44,19 +44,6 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  server: 45.145.56.87
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
-  tls: true
-  servername: de.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
   server: 196.196.149.13
   port: 25661
   udp: true
@@ -69,19 +56,18 @@ proxies:
     short-id: 515609a16c7e755d
   servername: drive-spain.peregrine-sub.net
   client-fingerprint: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
-  server: 1cdc5at.es4.nodegate.club
+- name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
+  server: 196.242.3.5
   port: 443
   udp: true
   type: vless
   uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA
-    short-id: d0507e0658fdb450
-  servername: 1cdc5at.es4.nodegate.club
-  client-fingerprint: chrome
+    public-key: tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8
+    short-id: efe2b02155fac1e4
+  servername: ea22e7t.es4.nodegate.club
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,7 +78,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -103,6 +88,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -9,18 +9,7 @@ proxies:
   port: 10086
   udp: true
   type: vmess
-  uuid: 256eef44-c312-41fd-b9b4-48c329744fee
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇨🇳 CN 02 - xiaohe
-  server: 120.48.133.162
-  port: 10086
-  udp: true
-  type: vmess
-  uuid: a063d297-c577-433d-964f-74dec8287326
+  uuid: 7875fe17-1cd0-400c-a693-feb163f3b24a
   alterId: 0
   cipher: auto
   network: ws
@@ -32,13 +21,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇳 CN 01 - xiaohe
-  - 🇨🇳 CN 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇳 CN 01 - xiaohe
-  - 🇨🇳 CN 02 - xiaohe
 rules:
 - MATCH,PROXIES
