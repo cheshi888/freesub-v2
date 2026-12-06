@@ -12,16 +12,12 @@ proxies:
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
-  server: 62.171.141.237
-  port: 2053
+  server: 47.250.88.209
+  port: 443
   udp: true
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 - name: 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
   server: 64.226.100.119
   port: 443
@@ -34,13 +30,16 @@ proxies:
   ws-opts:
     path: /images
 - name: 🇲🇾 马来西亚 (Malaysia) 04 - xiaohe
-  server: 47.250.135.244
-  port: 10000
+  server: 62.171.141.237
+  port: 2053
   udp: true
-  type: vmess
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-  alterId: 0
-  cipher: auto
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
 proxy-groups:
 - name: PROXIES
   type: select
