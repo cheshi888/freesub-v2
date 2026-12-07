@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-07 05:31:10 UTC
+生成时间: 2026-12-07 18:25:04 UTC
 ==============================================================================
 
 说明:
@@ -15,6 +15,54 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 0
+本轮家宽节点数: 5
 
-(本轮无节点通过家宽判定)
+[1] JP  严格家宽  置信度 70
+     exit_ip : 116.206.93.33
+     server  : 116.206.93.33:443  (vless)
+     ASN     : AS51847 Nearoute Limited
+     ISP     : Nearoute Limited
+     ORG     : AT&T Enterprises, LLC
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=- asn=-
+     fraud   : 0  (-1 = 未取到评分)
+
+[2] TW  严格家宽  置信度 82
+     exit_ip : 111.252.186.18
+     server  : mfjh645drfj1dr6j5.df6h451rh.xin:443  (anytls)
+     ASN     : AS3462 Data Communication Business Group
+     ISP     : Chunghwa Telecom Co., Ltd.
+     ORG     : Chunghwa Telecom Co. Ltd.
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     fraud   : 0  (-1 = 未取到评分)
+
+[3] TW  严格家宽  置信度 82
+     exit_ip : 61.224.65.90
+     server  : rtifgjdr.df6h451rh.xin:443  (anytls)
+     ASN     : AS3462 Data Communication Business Group
+     ISP     : Chunghwa Telecom Co., Ltd.
+     ORG     : Chunghwa Telecom Co. Ltd.
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=- asn=-
+     fraud   : 0  (-1 = 未取到评分)
+
+[4] HK  严格家宽  置信度 82
+     exit_ip : 219.79.192.239
+     server  : 5641sdds.df6h451rh.xin:443  (anytls)
+     ASN     : AS4760 HKT Limited
+     ISP     : Hong Kong Telecommunications (HKT) Limited Mass Internet
+     ORG     : Hong Kong Telecommunications (HKT) Limited
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=- asn=-
+     fraud   : 1  (-1 = 未取到评分)
+
+[5] CA  严格家宽  置信度 82
+     exit_ip : 206.172.253.163
+     server  : 184.107.141.234:443  (vless)
+     ASN     : AS577 Bell Canada
+     ISP     : Bell Canada
+     ORG     : Sympatico HSE
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=- asn=-
+     fraud   : 5  (-1 = 未取到评分)

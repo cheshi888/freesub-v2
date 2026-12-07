@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe",
-      "server": "196.198.111.197",
+      "server": "196.198.111.205",
       "server_port": 8443,
       "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
       "flow": "xtls-rprx-vision",
@@ -16,27 +16,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe",
-      "server": "984dfbt.ee3.hopnode.icu",
-      "server_port": 443,
-      "uuid": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
-      "tls": {
-        "enabled": true,
-        "server_name": "984dfbt.ee3.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jhZDLhoPCz_XIvaONrfL9MpqRNbRfhHUKzaW3fKk5W4",
-          "short_id": "1d09b10dadc05748"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -45,16 +25,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

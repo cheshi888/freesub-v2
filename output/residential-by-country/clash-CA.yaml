@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
+  server: 184.107.141.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
+  tls: true
+  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe
+rules:
+- MATCH,PROXIES
