@@ -4,32 +4,19 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "188.132.174.237",
-      "server_port": 44309,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+      "server": "194.87.41.228",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "JU2q16VbzePsdasZEbPXWT"
     },
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "37.221.76.117",
-      "server_port": 2089,
-      "uuid": "e1eaef08-e4ff-4843-9926-c0c84a034bad",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34",
-          "short_id": "deccc6fac1ddb0ff"
-        }
-      }
+      "server": "188.132.174.237",
+      "server_port": 44309,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
       "type": "selector",

@@ -5,14 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
+  server: 47.250.135.244
+  port: 10000
+  udp: true
+  type: vmess
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  alterId: 0
+  cipher: auto
+- name: 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
+  server: 47.254.200.156
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
   server: 47.250.88.209
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
-  server: 47.254.200.156
+- name: 🇲🇾 马来西亚 (Malaysia) 04 - xiaohe
+  server: 47.250.217.116
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇲🇾 马来西亚 (Malaysia) 05 - xiaohe
+  server: 47.250.162.67
   port: 443
   udp: true
   type: ss
@@ -25,6 +47,9 @@ proxy-groups:
   - AUTO
   - 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 04 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -32,5 +57,8 @@ proxy-groups:
   proxies:
   - 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 04 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
