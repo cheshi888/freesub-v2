@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: 185.255.115.82
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  tls: true
-  reality-opts:
-    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
-    short-id: 387cae96238a0ff2
-  servername: 0ae841g.ee3.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c202f45df63d
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
   server: 196.198.111.197
   port: 8443
   udp: true
@@ -30,6 +15,18 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
   skip-cert-verify: false
   client-fingerprint: edge
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  server: 984dfbt.ee3.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: jhZDLhoPCz_XIvaONrfL9MpqRNbRfhHUKzaW3fKk5W4
+    short-id: 1d09b10dadc05748
+  servername: 984dfbt.ee3.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
