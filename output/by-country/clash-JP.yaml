@@ -5,45 +5,79 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - xiaohe
-  server: 84.247.155.196
-  port: 80
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 02 - xiaohe
-  server: 84.247.155.196
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 03 - xiaohe
-  server: 8.216.16.98
+  server: 8.216.1.127
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
+- name: 🇯🇵 日本 (Japan) 02 - xiaohe
+  server: 8.216.15.46
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 03 - xiaohe
+  server: 168.110.21.56
+  port: 18461
+  udp: true
+  type: vless
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
 - name: 🇯🇵 日本 (Japan) 04 - xiaohe
-  server: 8.216.9.42
+  server: 47.74.41.139
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 - xiaohe
-  server: 161.33.20.255
-  port: 8880
+  server: 8.216.8.84
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 06 - xiaohe
+  server: 8.216.18.139
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 07 - xiaohe
+  server: 8.209.245.25
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 08 - xiaohe
+  server: 47.91.31.150
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 09 - xiaohe
+  server: 8.209.199.75
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 10 - xiaohe
+  server: 168.110.63.247
+  port: 8081
   udp: true
   type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
   alterId: 0
   cipher: auto
   network: ws
   ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- name: 🇯🇵 日本 (Japan) 06 - xiaohe
+    path: /vless
+- name: 🇯🇵 日本 (Japan) 11 - xiaohe
   server: 158.101.151.157
   port: 443
   udp: true
@@ -55,29 +89,29 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 07 - xiaohe
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 12 - xiaohe
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 13 - xiaohe
   server: 129.225.181.46
   port: 8443
   udp: true
   type: hysteria2
   password: oracle_hy2_pass_2026
-  sni: 'off'
+  sni: bing.com
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 08 - xiaohe
-  server: 23.175.24.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 09 - xiaohe
+- name: 🇯🇵 日本 (Japan) 14 - xiaohe
   server: 45.76.100.165
   port: 443
   udp: true
@@ -94,31 +128,28 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 10 - xiaohe
-  server: jp005.421421.xyz
-  port: 20230
-  udp: true
-  type: trojan
-  password: 0400697c-b581-4575-9d2f-0bbd4659312d
-  sni: www.alibaba.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇯🇵 日本 (Japan) 11 - xiaohe
-  server: 209.33.173.237
+- name: 🇯🇵 日本 (Japan) 15 - xiaohe
+  server: 23.175.24.78
   port: 443
   udp: true
   type: vless
-  uuid: 49a0f107-fb57-4df8-ab7f-d69e24bf6840
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: sE5nPyThFKgO_Qzi3K6n4a8ilqOpXuzzzyPruPLUXCM
-    short-id: 5d8e7fbd
-  servername: yahoo.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 12 - xiaohe
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 16 - xiaohe
+  server: tk-006.xiaoxiaobujidao.xyz
+  port: 443
+  udp: true
+  type: hysteria2
+  password: ff664ac3-e1e8-4d3a-aa47-b76b89a1930e
+  sni: tk-006.xiaoxiaobujidao.xyz
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 17 - xiaohe
   server: 45.63.127.213
   port: 443
   udp: true
@@ -135,53 +166,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 13 - xiaohe
-  server: 172.105.197.24
-  port: 443
-  udp: true
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 14 - xiaohe
-  server: 139.162.91.235
-  port: 443
-  udp: true
-  type: vless
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-  tls: true
-  reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: 04bc2d25
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 15 - xiaohe
-  server: files2.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: files2.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 日本 (Japan) 16 - xiaohe
+- name: 🇯🇵 日本 (Japan) 18 - xiaohe
   server: 139.162.91.137
   port: 443
   udp: true
@@ -198,16 +183,16 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 17 - xiaohe
-  server: 139.162.91.209
+- name: 🇯🇵 日本 (Japan) 19 - xiaohe
+  server: 172.105.197.24
   port: 443
   udp: true
   type: vless
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
   tls: true
   reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: 83fcd6d1
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -215,32 +200,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 18 - xiaohe
-  server: 172.111.146.64
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: zoom.us
-- name: 🇯🇵 日本 (Japan) 19 - xiaohe
-  server: 140.238.55.215
-  port: 46935
-  udp: true
-  type: vless
-  uuid: 7a87d516-058e-495a-bc09-e527178639b4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
-    short-id: e582410c5e3ccd68
-  servername: yahoo.com
-  client-fingerprint: random
 - name: 🇯🇵 日本 (Japan) 20 - xiaohe
   server: 103.137.215.121
   port: 443
@@ -253,21 +212,8 @@ proxies:
     public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
     short-id: 9de0781494911ff3
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: safari
 - name: 🇯🇵 日本 (Japan) 21 - xiaohe
-  server: storage.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: storage.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 日本 (Japan) 22 - xiaohe
   server: 139.162.91.247
   port: 443
   udp: true
@@ -284,7 +230,138 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 22 - xiaohe
+  server: storage.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: storage.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
 - name: 🇯🇵 日本 (Japan) 23 - xiaohe
+  server: files2.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: files2.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇯🇵 日本 (Japan) 24 - xiaohe
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 25 - xiaohe
+  server: 84.247.155.196
+  port: 80
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 26 - xiaohe
+  server: 209.33.173.237
+  port: 443
+  udp: true
+  type: vless
+  uuid: 49a0f107-fb57-4df8-ab7f-d69e24bf6840
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sE5nPyThFKgO_Qzi3K6n4a8ilqOpXuzzzyPruPLUXCM
+    short-id: 5d8e7fbd
+  servername: yahoo.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 27 - xiaohe
+  server: 140.238.55.215
+  port: 46935
+  udp: true
+  type: vless
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  servername: yahoo.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 28 - xiaohe
+  server: 139.162.91.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  tls: true
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 29 - xiaohe
+  server: 84.247.155.196
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 30 - xiaohe
+  server: 35.212.159.236
+  port: 59098
+  udp: true
+  type: vless
+  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
+  tls: true
+  reality-opts:
+    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
+    short-id: c7f3a060
+  servername: www.tesla.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 31 - xiaohe
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 32 - xiaohe
+  server: 162.159.254.3
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 33 - xiaohe
   server: 168.138.43.75
   port: 80
   udp: true
@@ -295,6 +372,16 @@ proxies:
   network: ws
   ws-opts:
     path: /cctv13.m3u8
+    headers:
+      Host: jp01.a0a.xyz
+- name: 🇯🇵 日本 (Japan) 34 - xiaohe
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -323,6 +410,17 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 21 - xiaohe
   - 🇯🇵 日本 (Japan) 22 - xiaohe
   - 🇯🇵 日本 (Japan) 23 - xiaohe
+  - 🇯🇵 日本 (Japan) 24 - xiaohe
+  - 🇯🇵 日本 (Japan) 25 - xiaohe
+  - 🇯🇵 日本 (Japan) 26 - xiaohe
+  - 🇯🇵 日本 (Japan) 27 - xiaohe
+  - 🇯🇵 日本 (Japan) 28 - xiaohe
+  - 🇯🇵 日本 (Japan) 29 - xiaohe
+  - 🇯🇵 日本 (Japan) 30 - xiaohe
+  - 🇯🇵 日本 (Japan) 31 - xiaohe
+  - 🇯🇵 日本 (Japan) 32 - xiaohe
+  - 🇯🇵 日本 (Japan) 33 - xiaohe
+  - 🇯🇵 日本 (Japan) 34 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -351,5 +449,16 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 21 - xiaohe
   - 🇯🇵 日本 (Japan) 22 - xiaohe
   - 🇯🇵 日本 (Japan) 23 - xiaohe
+  - 🇯🇵 日本 (Japan) 24 - xiaohe
+  - 🇯🇵 日本 (Japan) 25 - xiaohe
+  - 🇯🇵 日本 (Japan) 26 - xiaohe
+  - 🇯🇵 日本 (Japan) 27 - xiaohe
+  - 🇯🇵 日本 (Japan) 28 - xiaohe
+  - 🇯🇵 日本 (Japan) 29 - xiaohe
+  - 🇯🇵 日本 (Japan) 30 - xiaohe
+  - 🇯🇵 日本 (Japan) 31 - xiaohe
+  - 🇯🇵 日本 (Japan) 32 - xiaohe
+  - 🇯🇵 日本 (Japan) 33 - xiaohe
+  - 🇯🇵 日本 (Japan) 34 - xiaohe
 rules:
 - MATCH,PROXIES
