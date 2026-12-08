@@ -1,0 +1,79 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe",
+      "server": "150.40.126.39",
+      "server_port": 443,
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "tls": {
+        "enabled": true,
+        "server_name": "store-s73x.sagereef.org",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe",
+      "server": "static-7wpa.sagereef.org",
+      "server_port": 443,
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "tls": {
+        "enabled": true,
+        "server_name": "static-7wpa.sagereef.org",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe",
+        "🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe",
+        "🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

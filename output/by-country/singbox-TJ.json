@@ -5,14 +5,21 @@
   "outbounds": [
     {
       "type": "hysteria2",
-      "tag": "🇦🇺 澳大利亚 (Australia) 01 - xiaohe",
-      "server": "192.9.179.140",
-      "server_port": 51000,
-      "password": "8b1faf91-b14b-49fb-8b48-5e836d1969ce",
+      "tag": "🇹🇯 TJ 01 - xiaohe",
+      "server": "credit.last-man-app.tokenized.name",
+      "server_port": 31506,
+      "password": "3ixaw517cxml1y9v",
       "tls": {
         "enabled": true,
-        "server_name": "cn.cremedelamer.com",
-        "insecure": true
+        "server_name": "credit.last-man-app.tokenized.name",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "dk2hvmwv6shbvzji"
       }
     },
     {
@@ -20,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01 - xiaohe"
+        "🇹🇯 TJ 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 - xiaohe"
+        "🇹🇯 TJ 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
