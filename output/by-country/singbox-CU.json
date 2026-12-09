@@ -4,22 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.21.7.133",
+      "type": "vless",
+      "tag": "🇨🇺 CU 01 - xiaohe",
+      "server": "104.21.26.207",
       "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
+      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
       "tls": {
         "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": false
+        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
         "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
+          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
         }
       }
     },
@@ -28,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇨🇺 CU 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇨🇺 CU 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

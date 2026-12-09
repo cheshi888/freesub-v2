@@ -11,18 +11,6 @@
       "uuid": "7875fe17-1cd0-400c-a693-feb163f3b24a",
       "security": "auto",
       "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 02 - xiaohe",
-      "server": "120.48.133.162",
-      "server_port": 10086,
-      "uuid": "a063d297-c577-433d-964f-74dec8287326",
-      "security": "auto",
-      "transport": {
         "type": "ws"
       }
     },
@@ -31,16 +19,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - xiaohe",
-        "🇨🇳 CN 02 - xiaohe"
+        "🇨🇳 CN 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - xiaohe",
-        "🇨🇳 CN 02 - xiaohe"
+        "🇨🇳 CN 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

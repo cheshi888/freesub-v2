@@ -15,17 +15,29 @@ proxies:
   servername: news.cityguide.site
   skip-cert-verify: false
   client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  server: 196.198.111.205
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
 rules:
 - MATCH,PROXIES

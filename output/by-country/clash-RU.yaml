@@ -5,47 +5,50 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: xinnusvpn.duckdns.org
-  port: 8443
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 81.177.219.9
+  port: 443
   udp: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
   tls: true
-  servername: xinnusvpn.duckdns.org
+  servername: qospnctxoflmacqsro.fcloudservices.site
   skip-cert-verify: false
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 37.27.90.102
+  port: 2053
+  udp: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-s5t61x.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /wsnl
+    path: /
     headers:
-      Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 3ac64dg.msk5.hopnode.icu
+      Host: senflarelink-node-s5t61x.pages.dev
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 9a7c6ct.msk5.hopnode.icu
   port: 443
   udp: true
   type: vless
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
-    short-id: 36042356472229fd
-  servername: 3ac64dg.msk5.hopnode.icu
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df15f9ab7ee1
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 95.81.123.150
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  tls: true
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-  servername: make-academy.ru
-  client-fingerprint: firefox
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +57,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,5 +66,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
