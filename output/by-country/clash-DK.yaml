@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇷 希腊 (Greece) 01 - xiaohe
-  server: 85.90.197.220
+- name: 🇩🇰 丹麦 (Denmark) 01 - xiaohe
+  server: 9.205.153.93
   port: 443
   udp: true
   type: vless
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
-    short-id: 94acb54627612d43
-  servername: www.cloudflare.com
-  client-fingerprint: safari
+    public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
+    short-id: 3e58f1cd0d95a553
+  servername: www.msftconnecttest.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇷 希腊 (Greece) 01 - xiaohe
+  - 🇩🇰 丹麦 (Denmark) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇷 希腊 (Greece) 01 - xiaohe
+  - 🇩🇰 丹麦 (Denmark) 01 - xiaohe
 rules:
 - MATCH,PROXIES

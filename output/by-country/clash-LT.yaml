@@ -6,20 +6,56 @@ log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - xiaohe
   server: 195.238.126.20
-  port: 9012
+  port: 9002
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
+  password: b8KkNDjEd5QqFyRm
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
+  server: 195.238.126.84
+  port: 9039
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
+  server: 195.238.126.20
+  port: 9078
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: JCJpbRbQZNw9XFZG
+- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
   server: 195.238.126.20
   port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
-  server: 45.15.179.54
+- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
+  server: 195.238.126.20
+  port: 9012
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: xaupMUvhptwxdDUg
+- name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
+  server: lt.happy-cozy.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: aeb891b8-defc-4148-5355-b078eefc9a58
+  tls: true
+  reality-opts:
+    public-key: crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs
+    short-id: 595704f74eb6
+  servername: ufw.org
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: UserService
+- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
+  server: bdc5a0t.lt3.h1clayd.click
   port: 443
   udp: true
   type: vless
@@ -28,8 +64,8 @@ proxies:
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: random
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -38,6 +74,10 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 01 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,5 +86,9 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 01 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
 rules:
 - MATCH,PROXIES

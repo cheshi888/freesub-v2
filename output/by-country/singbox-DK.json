@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇺 CU 01 - xiaohe",
-      "server": "104.21.26.207",
+      "tag": "🇩🇰 丹麦 (Denmark) 01 - xiaohe",
+      "server": "9.205.153.93",
       "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
+      "uuid": "4001213f-540e-42b3-8b70-b812a6ae981f",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
-        "insecure": false,
+        "server_name": "www.msftconnecttest.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
-        "headers": {
-          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg",
+          "short_id": "3e58f1cd0d95a553"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇺 CU 01 - xiaohe"
+        "🇩🇰 丹麦 (Denmark) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇺 CU 01 - xiaohe"
+        "🇩🇰 丹麦 (Denmark) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

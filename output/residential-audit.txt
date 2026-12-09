@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-09 03:20:57 UTC
+生成时间: 2026-12-09 19:59:55 UTC
 ==============================================================================
 
 说明:
@@ -15,16 +15,16 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 6
+本轮家宽节点数: 4
 
-[1] TR  移动网络  置信度 85
-     exit_ip : 38.17.65.235
-     server  : 188.132.174.106:443  (vless)
-     ASN     : AS44620 Netlen Internet Hizmetleri Ltd. Sti.
-     ISP     : Netlen Internet Hizmetleri Ltd. Sti.
-     ORG     : -
-     ip-api  : hosting=False proxy=False mobile=True reverse=-
-     ipapi.is: company=Netlen Internet Hizmetleri Ltd. Sti. asn=AS44620 Netlen Internet Hizmetleri Ltd. Sti.
+[1] SG  严格家宽  置信度 70
+     exit_ip : 142.249.63.51
+     server  : 142.249.63.51:443  (vless)
+     ASN     : AS401443 WAP.AC LLC
+     ISP     : WAP.AC LLC
+     ORG     : WAP.AC Broadband
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
      fraud   : 0  (-1 = 未取到评分)
 
 [2] MD  疑似家宽  置信度 55
@@ -37,7 +37,17 @@
      ipapi.is: company=DIGITAL NETWORK S.R.L. asn=AS8926 Moldtelecom SA
      fraud   : 0  (-1 = 未取到评分)
 
-[3] JP  严格家宽  置信度 70
+[3] TR  移动网络  置信度 85
+     exit_ip : 38.17.65.235
+     server  : 188.132.174.106:443  (vless)
+     ASN     : AS44620 Netlen Internet Hizmetleri Ltd. Sti.
+     ISP     : Netlen Internet Hizmetleri Ltd. Sti.
+     ORG     : -
+     ip-api  : hosting=False proxy=False mobile=True reverse=-
+     ipapi.is: company=Netlen Internet Hizmetleri Ltd. Sti. asn=AS44620 Netlen Internet Hizmetleri Ltd. Sti.
+     fraud   : 0  (-1 = 未取到评分)
+
+[4] JP  严格家宽  置信度 70
      exit_ip : 116.206.93.33
      server  : 116.206.93.33:443  (vless)
      ASN     : AS51847 Nearoute Limited
@@ -45,34 +55,4 @@
      ORG     : AT&T Enterprises, LLC
      ip-api  : hosting=False proxy=False mobile=False reverse=-
      ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
-     fraud   : 0  (-1 = 未取到评分)
-
-[4] TW  严格家宽  置信度 82
-     exit_ip : 1.165.110.58
-     server  : wwzgtysbrdrhflgjddmhxc.jiedddym.com:443  (vless)
-     ASN     : AS3462 Data Communication Business Group
-     ISP     : Chunghwa Telecom Co., Ltd.
-     ORG     : Chunghwa Telecom Co. Ltd.
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
-     fraud   : 0  (-1 = 未取到评分)
-
-[5] SG  严格家宽  置信度 70
-     exit_ip : 142.249.63.51
-     server  : 142.249.63.51:443  (vless)
-     ASN     : AS401443 WAP.AC LLC
-     ISP     : WAP.AC LLC
-     ORG     : WAP.AC Broadband
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
-     fraud   : 0  (-1 = 未取到评分)
-
-[6] TW  严格家宽  置信度 82
-     exit_ip : 1.165.0.154
-     server  : gsqsjwwszgbkfgdybf.jiedddym.com:443  (vless)
-     ASN     : AS3462 Data Communication Business Group
-     ISP     : Chunghwa Telecom Co., Ltd.
-     ORG     : Chunghwa Telecom Co. Ltd.
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
      fraud   : 0  (-1 = 未取到评分)
