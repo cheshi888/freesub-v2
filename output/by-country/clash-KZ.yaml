@@ -5,29 +5,58 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
-  server: 194.87.138.206
+  server: 79.182.169.64
   port: 443
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: 1e391410-221f-4c5e-be91-fb680ef7c1c8
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
-    short-id: c47eebaddf019503
-  servername: kz4.nfnpx.online
+    public-key: L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w
+    short-id: 79ce1f37f5bed128
+  servername: drop12.rumost.top
   client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
+  server: 185.224.210.89
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9f8eb995-e392-41e8-94c4-ba8d84c96030
+  tls: true
+  reality-opts:
+    public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
+    short-id: '31'
+  servername: google.com
+  client-fingerprint: chrome
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: viber.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
 rules:
 - MATCH,PROXIES

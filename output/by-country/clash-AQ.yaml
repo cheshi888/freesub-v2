@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇰 丹麦 (Denmark) 01 - xiaohe
-  server: 9.205.153.93
+- name: 🇦🇶 AQ 01 - xiaohe
+  server: 2.27.26.145
   port: 443
   udp: true
   type: vless
-  uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
+  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
-    short-id: 3e58f1cd0d95a553
-  servername: www.msftconnecttest.com
-  client-fingerprint: chrome
+    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
+    short-id: 90f9d05bf95cb335
+  servername: aq-1.global-cdn.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇰 丹麦 (Denmark) 01 - xiaohe
+  - 🇦🇶 AQ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇰 丹麦 (Denmark) 01 - xiaohe
+  - 🇦🇶 AQ 01 - xiaohe
 rules:
 - MATCH,PROXIES
