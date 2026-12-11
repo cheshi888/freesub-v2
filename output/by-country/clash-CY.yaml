@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
-  server: 132.243.242.115
+  server: 132.243.242.97
   port: 9543
   udp: true
   type: vless
@@ -18,17 +18,17 @@ proxies:
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
 - name: 🇨🇾 塞浦路斯 (Cyprus) 02 - xiaohe
-  server: 132.243.242.246
-  port: 9543
+  server: 185.177.73.146
+  port: 443
   udp: true
   type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
+  uuid: d5e99617-9ced-4ce6-b245-b29fbde535da
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
+    public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
+    short-id: 288eaa92
+  servername: www.apple.com
   client-fingerprint: firefox
 - name: 🇨🇾 塞浦路斯 (Cyprus) 03 - xiaohe
   server: 132.243.242.40
@@ -44,7 +44,7 @@ proxies:
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
 - name: 🇨🇾 塞浦路斯 (Cyprus) 04 - xiaohe
-  server: 132.243.242.216
+  server: 132.243.242.244
   port: 9543
   udp: true
   type: vless
@@ -57,7 +57,20 @@ proxies:
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
 - name: 🇨🇾 塞浦路斯 (Cyprus) 05 - xiaohe
-  server: 132.243.242.219
+  server: 5.253.29.229
+  port: 443
+  udp: true
+  type: vless
+  uuid: d01b768d-3ff0-48ab-b909-f921fcf22efb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rVDF5pgLmqJLIG8ZbUkTsaB28xhlsP92VeCFrMZoMxY
+    short-id: daa59e852a868c82
+  servername: www.samsung.com
+  client-fingerprint: firefox
+- name: 🇨🇾 塞浦路斯 (Cyprus) 06 - xiaohe
+  server: 132.243.242.115
   port: 9543
   udp: true
   type: vless
@@ -69,8 +82,8 @@ proxies:
     short-id: 123abcdf
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
-- name: 🇨🇾 塞浦路斯 (Cyprus) 06 - xiaohe
-  server: 132.243.242.244
+- name: 🇨🇾 塞浦路斯 (Cyprus) 07 - xiaohe
+  server: 132.243.242.219
   port: 9543
   udp: true
   type: vless
@@ -93,6 +106,7 @@ proxy-groups:
   - 🇨🇾 塞浦路斯 (Cyprus) 04 - xiaohe
   - 🇨🇾 塞浦路斯 (Cyprus) 05 - xiaohe
   - 🇨🇾 塞浦路斯 (Cyprus) 06 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -104,5 +118,6 @@ proxy-groups:
   - 🇨🇾 塞浦路斯 (Cyprus) 04 - xiaohe
   - 🇨🇾 塞浦路斯 (Cyprus) 05 - xiaohe
   - 🇨🇾 塞浦路斯 (Cyprus) 06 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 07 - xiaohe
 rules:
 - MATCH,PROXIES

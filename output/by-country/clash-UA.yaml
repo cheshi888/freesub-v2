@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 87.76.164.4
-  port: 443
+  server: 194.38.23.137
+  port: 51348
   udp: true
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE
-    short-id: f88163fb9c4da491
-  servername: lv-outgress.cdn.msemse.ru
-  client-fingerprint: firefox
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
 proxy-groups:
 - name: PROXIES
   type: select

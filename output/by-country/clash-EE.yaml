@@ -16,18 +16,42 @@ proxies:
     public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
     short-id: 83ccdf1a74af46f1
   servername: 6afe6ft.ee1.hopnode.icu
+  client-fingerprint: random
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  server: ee-nts.meltun.org
+  port: 2053
+  udp: true
+  type: vless
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: nLt7RwTvG21aZ04YygKD1cmE-wRTmS30EtDLmmqYvQk
+  servername: ee-nts.meltun.org
   client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
+  server: ee.chick-chirik.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: fe46a700-2331-4940-9b05-21c9d5ae87b1
+  sni: nl.chick-chirik.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
