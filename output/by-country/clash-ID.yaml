@@ -4,25 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
-  server: 91.198.109.130
+- name: 🇮🇩 印尼 (Indonesia) 01 - xiaohe
+  server: 170.114.46.6
   port: 443
   udp: true
-  type: hysteria2
-  password: 75bbb4e6-5dae-4c97-afd2-a2d8681b380a
-  sni: evn1.xnodestream.com
+  type: trojan
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
+  sni: support.nathaya.web.id
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /trojan-ws
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 - xiaohe
 rules:
 - MATCH,PROXIES
