@@ -5,18 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
-  server: 154.9.247.40
-  port: 443
+  server: f01.fzvip1.com
+  port: 27150
   udp: true
-  type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

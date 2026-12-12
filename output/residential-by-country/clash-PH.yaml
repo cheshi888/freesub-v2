@@ -4,25 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
-  server: vpn-tw-002.fastervpn.world
-  port: 443
+- name: 🇵🇭 菲律宾 (Philippines) 01 (家宽) - xiaohe
+  server: f01.fzvip1.com
+  port: 27305
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

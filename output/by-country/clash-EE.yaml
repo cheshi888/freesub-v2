@@ -4,30 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇴 挪威 (Norway) 01 - xiaohe
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  server: 196.198.111.205
+  port: 8443
   udp: true
   type: vless
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
   tls: true
-  servername: dgmhuqm87ko3p.cloudfront.net
+  servername: 6b128932-v4.cervantes.org.uk
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇴 挪威 (Norway) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇴 挪威 (Norway) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,12 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: tr.subscriptionservice.ir
-  port: 2089
+  server: 95.129.232.184
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  type: vless
+  uuid: 749f5705-2df3-4c3f-aee4-16dbf9c9d42e
+  tls: true
+  servername: global.prem-ai.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444
+    headers:
+      Host: global.prem-ai.shop
 proxy-groups:
 - name: PROXIES
   type: select

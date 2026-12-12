@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-12 04:59:59 UTC
+生成时间: 2026-12-12 21:29:13 UTC
 ==============================================================================
 
 说明:
@@ -15,16 +15,16 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 3
+本轮家宽节点数: 9
 
-[1] TW  严格家宽  置信度 82
-     exit_ip : 125.230.85.148
-     server  : 154.9.247.40:443  (vless)
-     ASN     : AS3462 Data Communication Business Group
-     ISP     : Chunghwa Telecom Co., Ltd.
-     ORG     : Chunghwa Telecom Co. Ltd.
+[1] JP  严格家宽  置信度 70
+     exit_ip : 116.206.93.33
+     server  : 116.206.93.33:443  (vless)
+     ASN     : AS51847 Nearoute Limited
+     ISP     : Nearoute Limited
+     ORG     : AT&T Enterprises, LLC
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
      fraud   : 0  (-1 = 未取到评分)
 
 [2] TR  移动网络  置信度 85
@@ -37,12 +37,72 @@
      ipapi.is: company=Netlen Internet Hizmetleri Ltd. Sti. asn=AS44620 Netlen Internet Hizmetleri Ltd. Sti.
      fraud   : 0  (-1 = 未取到评分)
 
-[3] JP  严格家宽  置信度 70
-     exit_ip : 116.206.93.33
-     server  : 116.206.93.33:443  (vless)
-     ASN     : AS51847 Nearoute Limited
-     ISP     : Nearoute Limited
-     ORG     : AT&T Enterprises, LLC
+[3] KR  疑似家宽  置信度 55
+     exit_ip : 203.227.191.97
+     server  : 203.227.191.97:443  (vless)
+     ASN     : AS9848 SEJONG NETWORKS
+     ISP     : Sejong Networks
+     ORG     : MOACK
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
+     ipapi.is: company=MOACK asn=AS9848 SEJONG NETWORKS
+     fraud   : 62  (-1 = 未取到评分)
+
+[4] HK  严格家宽  置信度 82
+     exit_ip : 183.179.145.26
+     server  : f01.fzvip1.com:27110  (trojan)
+     ASN     : AS9269 Hong Kong Broadband Network Ltd.
+     ISP     : Hong Kong Broadband Network Limited
+     ORG     : Hong Kong Broadband Network Limited
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Hong Kong Broadband Network Limited asn=AS9269 Hong Kong Broadband Network Limited
      fraud   : 0  (-1 = 未取到评分)
+
+[5] TW  严格家宽  置信度 82
+     exit_ip : 114.37.199.83
+     server  : f01.fzvip1.com:27150  (trojan)
+     ASN     : AS3462 Data Communication Business Group
+     ISP     : Chunghwa Telecom Co., Ltd.
+     ORG     : Chunghwa Telecom Co. Ltd.
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     fraud   : 0  (-1 = 未取到评分)
+
+[6] HK  严格家宽  置信度 82
+     exit_ip : 220.246.89.65
+     server  : f01.fzvip1.com:27100  (trojan)
+     ASN     : AS4760 HKT Limited
+     ISP     : Hong Kong Telecommunications (HKT) Limited Mass Internet
+     ORG     : Hong Kong Telecommunications (HKT) Limited
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Mass Internet asn=AS4760 PCCW IMS Limited
+     fraud   : 1  (-1 = 未取到评分)
+
+[7] KR  严格家宽  置信度 82
+     exit_ip : 121.141.142.181
+     server  : f01.fzvip1.com:27190  (trojan)
+     ASN     : AS4766 Korea Telecom
+     ISP     : Korea Telecom
+     ORG     : Korea Telecom
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Korea Telecom asn=AS4766 Korea Telecom
+     fraud   : 5  (-1 = 未取到评分)
+
+[8] PH  严格家宽  置信度 70
+     exit_ip : 49.157.61.131
+     server  : f01.fzvip1.com:27305  (trojan)
+     ASN     : AS9658 Eastern Telecoms Phils., Inc.
+     ISP     : Eastern Telecommunications Philippines, Inc.
+     ORG     : DSL Network
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Eastern Telecom IP Networks asn=AS9658 Eastern Telecommunications Philippines, Inc.
+     fraud   : 0  (-1 = 未取到评分)
+
+[9] CA  严格家宽  置信度 82
+     exit_ip : 216.209.142.61
+     server  : f01.fzvip1.com:27300  (trojan)
+     ASN     : AS577 Bell Canada
+     ISP     : Bell Canada
+     ORG     : Sympatico HSE
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Sympatico HSE asn=AS577 Bell Canada
+     fraud   : 5  (-1 = 未取到评分)

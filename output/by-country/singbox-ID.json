@@ -6,6 +6,18 @@
     {
       "type": "trojan",
       "tag": "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
+      "server": "f01.fzvip1.com",
+      "server_port": 27315,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇮🇩 印尼 (Indonesia) 02 - xiaohe",
       "server": "170.114.46.6",
       "server_port": 443,
       "password": "4d14d439-4f2e-4b71-a0e2-b49ed44c9396",
@@ -27,14 +39,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 02 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
