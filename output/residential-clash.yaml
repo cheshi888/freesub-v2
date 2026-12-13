@@ -30,67 +30,6 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 03 (疑似家宽) R62 - xiaohe
-  server: 203.227.191.97
-  port: 443
-  udp: true
-  type: vless
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: 48a23b8e56c6a285
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  server: f01.fzvip1.com
-  port: 27110
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
-  server: f01.fzvip1.com
-  port: 27150
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
-  server: f01.fzvip1.com
-  port: 27100
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07 (家宽) - xiaohe
-  server: f01.fzvip1.com
-  port: 27190
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇵🇭 菲律宾 (Philippines) 08 (家宽) - xiaohe
-  server: f01.fzvip1.com
-  port: 27305
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 09 (家宽) - xiaohe
-  server: f01.fzvip1.com
-  port: 27300
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,13 +37,6 @@ proxy-groups:
   - AUTO
   - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 03 (疑似家宽) R62 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 07 (家宽) - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 08 (家宽) - xiaohe
-  - 🇨🇦 加拿大 (Canada) 09 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -112,12 +44,5 @@ proxy-groups:
   proxies:
   - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 03 (疑似家宽) R62 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 07 (家宽) - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 08 (家宽) - xiaohe
-  - 🇨🇦 加拿大 (Canada) 09 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

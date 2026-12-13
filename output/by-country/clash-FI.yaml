@@ -5,24 +5,52 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: 65.109.182.74
-  port: 8585
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  server: 95.216.27.15
+  port: 2054
   udp: true
   type: vless
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: fi3.yndx-game.com
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  tls: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 85.192.48.101
   port: 443
   udp: true
   type: vless
-  uuid: cb04595a-ca2d-4414-a137-70c8d001c87a
+  uuid: 2c503dae-01ce-139b-9cca-2bfd360d0e5a
   flow: xtls-rprx-vision
   tls: true
-  servername: fi3.yndx-game.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: fin1.nfnpx.online
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: fin6.starmy.store
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
+  server: fin7.starmy.store
   port: 443
   udp: true
   type: vless
@@ -30,30 +58,10 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
-    short-id: a1de153fb7a7709c
-  servername: fin6.starmy.store
+    public-key: SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI
+    short-id: 7c4615605525e3b4
+  servername: fin7.starmy.store
   client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  server: 45.15.165.61
-  port: 443
-  udp: true
-  type: vless
-  uuid: fab71197-5598-4a76-bbae-2fa987aee399
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  servername: fi.nepulsed.org
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
