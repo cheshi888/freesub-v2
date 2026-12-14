@@ -4,23 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "104.17.116.71",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-64fa4cf9e334",
-      "tls": {
-        "enabled": true,
-        "server_name": "ztzo10e1uczs.pasargad7.workers.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/64fa4cf9e334/loc-0",
-        "headers": {
-          "Host": "ztzo10e1uczs.pasargad7.workers.dev"
-        }
-      }
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
     },
     {
       "type": "selector",

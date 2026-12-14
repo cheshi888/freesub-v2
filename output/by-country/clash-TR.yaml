@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: 104.17.116.71
-  port: 443
+  server: trtn.fusetea.ir
+  port: 4050
   udp: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-64fa4cf9e334
-  tls: true
-  servername: ztzo10e1uczs.pasargad7.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/64fa4cf9e334/loc-0
-    headers:
-      Host: ztzo10e1uczs.pasargad7.workers.dev
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
 proxy-groups:
 - name: PROXIES
   type: select
