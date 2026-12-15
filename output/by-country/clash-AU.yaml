@@ -5,22 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
-  server: glad-mallard.otter826.click
+  server: 158.173.18.209
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
+  server: 87.121.33.113
   port: 443
   udp: true
   type: trojan
   password: UX82473651
   sni: glad-mallard.otter826.click
   skip-cert-verify: true
-- name: 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
+- name: 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
   server: 87.121.33.34
   port: 443
   udp: true
   type: trojan
   password: UX82473651
   sni: liked-doe.otter826.click
-  skip-cert-verify: true
-- name: 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
+  skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
   server: 87.121.33.206
   port: 443
   udp: true
@@ -28,7 +35,7 @@ proxies:
   password: UX82473651
   sni: inviting-serval.otter826.click
   skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
+- name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
   server: 159.13.55.48
   port: 20000
   udp: true
@@ -47,6 +54,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,5 +64,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
