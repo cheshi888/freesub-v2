@@ -26,8 +26,29 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-      "server": "188.132.174.106",
+      "tag": "🇰🇷 韩国 (South Korea) 02 (疑似家宽) R58 - xiaohe",
+      "server": "203.227.191.97",
+      "server_port": 443,
+      "uuid": "a816c16c-e49c-4504-b57c-8b984ba79c65",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w",
+          "short_id": "48a23b8e56c6a285"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe",
+      "server": "38.17.64.196",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -46,33 +67,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 03 (疑似家宽) - xiaohe",
-      "server": "35.212.159.236",
-      "server_port": 59098,
-      "uuid": "d64cd1db-0720-4139-b366-ad6803ae53e3",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.tesla.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4",
-          "short_id": "c7f3a060"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 03 (疑似家宽) - xiaohe"
+        "🇰🇷 韩国 (South Korea) 02 (疑似家宽) R58 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe"
       ]
     },
     {
@@ -80,8 +81,8 @@
       "tag": "auto",
       "outbounds": [
         "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 03 (疑似家宽) - xiaohe"
+        "🇰🇷 韩国 (South Korea) 02 (疑似家宽) R58 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
