@@ -30,7 +30,7 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: eng.milas.top
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇦🇪 阿联酋 (UAE) 04 - xiaohe
   server: 217.60.132.11
   port: 443
@@ -58,17 +58,16 @@ proxies:
   servername: fra.milas.top
   client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 06 - xiaohe
-  server: 94.183.167.25
-  port: 443
+  server: 84.235.244.108
+  port: 22573
   udp: true
   type: vless
-  uuid: 5bd05714-568b-49de-a279-e5738c08e7e1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE
-  servername: pl.onlysima.com
-  client-fingerprint: edge
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 07 - xiaohe
   server: 95.174.68.188
   port: 14430
@@ -78,8 +77,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 95.174.68.188
 proxy-groups:
 - name: PROXIES
   type: select
