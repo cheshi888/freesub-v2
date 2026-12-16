@@ -5,7 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 109.248.239.208
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 188.225.27.89
+  port: 443
+  udp: true
+  type: vless
+  uuid: f13e6c02-b466-4ff5-a374-b10fd906236d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw
+    short-id: 02c3c84909d66ef9
+  servername: spot.dataconflux.org
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: rub.strauspro.com
   port: 443
   udp: true
   type: vless
@@ -17,25 +37,44 @@ proxies:
     short-id: df52bcc58115a930
   servername: mail.google.com
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 130.49.189.158
-  port: 43558
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 78.159.246.83
+  port: 445
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 176.108.240.45
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 178.130.46.77
   port: 443
   udp: true
   type: vless
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: FH7eGHkZqQDyIlj7IZXUR9YWFPB6g9C-fr9OFxX4lxE
-    short-id: 2d2827cae1afe6fb
-  servername: sbmicro226.grizpliz.am
+    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
+    short-id: a0965d38b04e
+  servername: www.netlify.com
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  server: f776ae32.al4.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: e777327e-b885-4aba-9a4f-e0d0fc0986fb
+  tls: true
+  reality-opts:
+    public-key: Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik
+    short-id: dc05dd1014774457
+  servername: f776ae32.al4.hopnode.icu
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -45,6 +84,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -53,5 +95,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
 rules:
 - MATCH,PROXIES

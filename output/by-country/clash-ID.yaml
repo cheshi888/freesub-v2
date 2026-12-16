@@ -5,13 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 (Indonesia) 01 - xiaohe
-  server: op.bcv1.com
-  port: 11000
+  server: 87.229.48.6
+  port: 11371
   udp: true
-  type: trojan
-  password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
