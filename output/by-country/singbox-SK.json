@@ -4,9 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 01 - xiaohe",
-      "server": "178.83.150.8",
+      "server": "217.79.119.67",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe",
+      "server": "217.79.119.67",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -18,9 +26,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe",
-      "server": "178.83.150.6",
-      "server_port": 11371,
+      "tag": "🇸🇰 斯洛伐克 (Slovakia) 03 - xiaohe",
+      "server": "178.83.150.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -28,14 +36,6 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇰 斯洛伐克 (Slovakia) 03 - xiaohe",
-      "server": "217.79.119.67",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -49,7 +49,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -59,8 +59,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 05 - xiaohe",
+      "server": "178.83.150.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇰 斯洛伐克 (Slovakia) 06 - xiaohe",
       "server": "94.183.234.245",
       "server_port": 443,
       "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
@@ -70,7 +83,7 @@
         "server_name": "www.bing.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "qq"
         },
         "reality": {
           "enabled": true,
@@ -88,7 +101,8 @@
         "🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe",
         "🇸🇰 斯洛伐克 (Slovakia) 03 - xiaohe",
         "🇸🇰 斯洛伐克 (Slovakia) 04 - xiaohe",
-        "🇸🇰 斯洛伐克 (Slovakia) 05 - xiaohe"
+        "🇸🇰 斯洛伐克 (Slovakia) 05 - xiaohe",
+        "🇸🇰 斯洛伐克 (Slovakia) 06 - xiaohe"
       ]
     },
     {
@@ -99,7 +113,8 @@
         "🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe",
         "🇸🇰 斯洛伐克 (Slovakia) 03 - xiaohe",
         "🇸🇰 斯洛伐克 (Slovakia) 04 - xiaohe",
-        "🇸🇰 斯洛伐克 (Slovakia) 05 - xiaohe"
+        "🇸🇰 斯洛伐克 (Slovakia) 05 - xiaohe",
+        "🇸🇰 斯洛伐克 (Slovakia) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe
-  server: 158.173.198.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
   server: 158.173.198.7
   port: 52014
   udp: true
@@ -27,20 +16,56 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
+  server: 158.173.198.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
-  server: 85.234.84.227
-  port: 443
+  server: 158.173.198.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
+  server: 158.173.198.16
+  port: 52014
   udp: true
   type: vless
-  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc
-    short-id: c28fef206ef396db
-  servername: wargaming.net
-  client-fingerprint: firefox
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
+  server: 172.67.159.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  tls: true
+  servername: abibas.nl.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +74,8 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +84,7 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
 rules:
 - MATCH,PROXIES
