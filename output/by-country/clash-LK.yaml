@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 斯里兰卡 (Sri Lanka) 01 - xiaohe
-  server: support.zoom.us
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 斯里兰卡 (Sri Lanka) 02 - xiaohe
   server: 158.173.246.98
   port: 11371
   udp: true
@@ -26,6 +15,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 02 - xiaohe
+  server: 170.114.46.6
+  port: 8080
+  udp: true
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select

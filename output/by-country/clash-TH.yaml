@@ -23,6 +23,28 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
+  server: 8.213.215.69
+  port: 53612
+  udp: true
+  type: vmess
+  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
+- name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -33,28 +55,6 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  server: 99.86.77.14
-  port: 80
-  udp: true
-  type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
   server: aisplay.ais.co.th
   port: 80
@@ -67,27 +67,16 @@ proxies:
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
-  server: aisplay.ais.co.th
+  server: leviko-tr3871.shopingggg.ir
   port: 80
   udp: true
   type: vless
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
-    path: /hag
+    path: /ggf
     headers:
-      Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
-  server: 8.213.215.69
-  port: 53612
-  udp: true
-  type: vmess
-  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
+      Host: dz1wsoabehhmc.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,7 +89,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 05 - xiaohe
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -113,6 +101,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 05 - xiaohe
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 08 - xiaohe
 rules:
 - MATCH,PROXIES

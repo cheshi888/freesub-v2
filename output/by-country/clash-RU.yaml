@@ -5,13 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  server: 178.130.46.77
+  port: 443
+  udp: true
+  type: vless
+  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
+    short-id: a0965d38b04e
+  servername: www.netlify.com
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: trx.tools
   port: 443
   udp: true
@@ -26,30 +39,6 @@ proxies:
     path: /api/v2/partner-ddg/
     headers:
       Host: s677777.autokupol.ru
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 188.130.233.23
-  port: 8506
-  udp: true
-  type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: loravu.karzino-connected.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 159.194.229.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  servername: static.rutube.ru
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -58,7 +47,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -67,6 +55,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
