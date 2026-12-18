@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇲 TM 01 - xiaohe
+  server: 212.60.154.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇲 TM 02 - xiaohe
   server: 212.60.154.17
   port: 1270
   udp: true
@@ -15,7 +22,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇲 TM 02 - xiaohe
+- name: 🇹🇲 TM 03 - xiaohe
   server: 212.60.154.15
   port: 11371
   udp: true
@@ -33,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇹🇲 TM 01 - xiaohe
   - 🇹🇲 TM 02 - xiaohe
+  - 🇹🇲 TM 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -40,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇹🇲 TM 01 - xiaohe
   - 🇹🇲 TM 02 - xiaohe
+  - 🇹🇲 TM 03 - xiaohe
 rules:
 - MATCH,PROXIES
