@@ -16,7 +16,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   server: 87.82.206.7
   port: 52014
@@ -29,8 +29,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
+  client-fingerprint: chrome
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+  server: 87.82.206.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
   server: 104.165.205.42
   port: 8443
   udp: true
@@ -38,8 +49,8 @@ proxies:
   password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
   sni: speedtestmark.com
   skip-cert-verify: true
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  server: 82.24.145.46
+- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
+  server: 82.24.145.222
   port: 443
   udp: true
   type: vless
@@ -49,7 +60,19 @@ proxies:
     public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
     short-id: 0b33dbeefa773325
   servername: e842det.lv1.hopnode.icu
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
+  server: 45.38.143.210
+  port: 30584
+  udp: true
+  type: vless
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  tls: true
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+    short-id: 67ece882d65d0f1a
+  servername: m.vk.com
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -59,6 +82,8 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,5 +93,7 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
 rules:
 - MATCH,PROXIES

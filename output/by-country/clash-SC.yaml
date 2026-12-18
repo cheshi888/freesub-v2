@@ -13,7 +13,7 @@ proxies:
   tls: true
   servername: 45.145.56.78
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: ''
@@ -31,20 +31,18 @@ proxies:
   servername: 35752dr.es1.hopnode.icu
   client-fingerprint: chrome
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  server: ec5a2bg.es2.hopnode.icu
+  server: 196.242.3.52
   port: 443
   udp: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
-  servername: ec5a2bg.es2.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select

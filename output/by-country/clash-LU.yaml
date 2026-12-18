@@ -5,6 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe
+  server: 158.173.198.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
+  server: 158.173.198.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
+  server: 158.173.198.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
   server: 158.173.198.16
   port: 52014
   udp: true
@@ -17,7 +52,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
+  server: 158.173.198.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
   server: 158.173.198.15
   port: 11371
   udp: true
@@ -28,30 +74,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
-  server: 158.173.198.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
-  server: 158.173.198.7
-  port: 52014
+- name: 🇱🇺 卢森堡 (Luxembourg) 07 - xiaohe
+  server: 172.67.159.162
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  servername: abibas.nl.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +97,9 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,5 +109,8 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 07 - xiaohe
 rules:
 - MATCH,PROXIES
