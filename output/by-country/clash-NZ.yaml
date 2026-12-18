@@ -22,6 +22,17 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇿 新西兰 (New Zealand) 03 - xiaohe
+  server: 151.241.36.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇳🇿 新西兰 (New Zealand) 01 - xiaohe
   - 🇳🇿 新西兰 (New Zealand) 02 - xiaohe
+  - 🇳🇿 新西兰 (New Zealand) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -36,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇳🇿 新西兰 (New Zealand) 01 - xiaohe
   - 🇳🇿 新西兰 (New Zealand) 02 - xiaohe
+  - 🇳🇿 新西兰 (New Zealand) 03 - xiaohe
 rules:
 - MATCH,PROXIES

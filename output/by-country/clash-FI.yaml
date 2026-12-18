@@ -12,29 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 95.216.27.15
-  port: 8444
-  udp: true
-  type: hysteria2
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: 77.83.247.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
   server: 107.149.35.15
   port: 11371
   udp: true
@@ -45,20 +22,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  server: 196.196.204.171
-  port: 443
-  udp: true
-  type: vless
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-  servername: f0d6a8t.fi11.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
   server: 45.15.165.61
   port: 443
   udp: true
@@ -71,7 +35,7 @@ proxies:
     short-id: 2d68a3ea032368b8
   servername: fi.nepulsed.org
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 07 - xiaohe
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -84,6 +48,40 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
+  server: 65.109.187.2
+  port: 443
+  udp: true
+  type: vless
+  uuid: 894bfb03-ccd6-46b8-bc62-42a081b3e539
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cd6-46b8-b-fi-d.pclients.de
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
+  server: 95.216.27.15
+  port: 8444
+  udp: true
+  type: hysteria2
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
+- name: 🇫🇮 芬兰 (Finland) 07 - xiaohe
+  server: 109.66.98.89
+  port: 443
+  udp: true
+  type: vless
+  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi11.hopnode.icu
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 08 - xiaohe
   server: 82.41.162.83
   port: 443
@@ -97,42 +95,18 @@ proxies:
   servername: c53d64t.fi17.mirabelt.icu
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 09 - xiaohe
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 10 - xiaohe
-  server: ws.holograms.media
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
   tls: true
-  servername: ws.holograms.media
-  skip-cert-verify: false
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ws.holograms.media
-- name: 🇫🇮 芬兰 (Finland) 11 - xiaohe
-  server: trx.tools
-  port: 443
-  udp: true
-  type: vless
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  tls: true
-  servername: trx.tools
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -147,8 +121,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 07 - xiaohe
   - 🇫🇮 芬兰 (Finland) 08 - xiaohe
   - 🇫🇮 芬兰 (Finland) 09 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 10 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -163,7 +135,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 07 - xiaohe
   - 🇫🇮 芬兰 (Finland) 08 - xiaohe
   - 🇫🇮 芬兰 (Finland) 09 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 10 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 11 - xiaohe
 rules:
 - MATCH,PROXIES

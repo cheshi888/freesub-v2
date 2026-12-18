@@ -17,32 +17,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 02 (移动家宽) - xiaohe
-  server: 46.202.82.139
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
-    short-id: c9aeca4f
-  servername: v1-dy.ixigua.com
-  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 02 (移动家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 02 (移动家宽) - xiaohe
 rules:
 - MATCH,PROXIES
