@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇳 CN 01 - xiaohe
+  server: 120.48.133.162
+  port: 10086
+  udp: true
+  type: vmess
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇨🇳 CN 02 - xiaohe
   server: 39.108.113.127
   port: 10086
   udp: true
@@ -15,17 +26,36 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: 🇨🇳 CN 03 - xiaohe
+  server: 188.114.98.198
+  port: 443
+  udp: true
+  type: vless
+  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
+  tls: true
+  servername: guduz-tmvr.fggf2026.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
+    headers:
+      Host: guduz-tmvr.fggf2026.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇳 CN 01 - xiaohe
+  - 🇨🇳 CN 02 - xiaohe
+  - 🇨🇳 CN 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇳 CN 01 - xiaohe
+  - 🇨🇳 CN 02 - xiaohe
+  - 🇨🇳 CN 03 - xiaohe
 rules:
 - MATCH,PROXIES
