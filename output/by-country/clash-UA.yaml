@@ -19,6 +19,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  server: 194.38.23.137
+  port: 51348
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   server: 178.94.237.7
   port: 52014
   udp: true
@@ -31,13 +38,12 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  server: 194.38.23.137
-  port: 51348
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  server: 87.76.154.28
+  port: 57231
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+  type: vless
+  uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,6 +53,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,5 +63,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
 rules:
 - MATCH,PROXIES
