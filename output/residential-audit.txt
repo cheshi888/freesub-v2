@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-19 11:37:22 UTC
+生成时间: 2026-12-19 16:38:17 UTC
 ==============================================================================
 
 说明:
@@ -15,7 +15,7 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 5
+本轮家宽节点数: 7
 
 [1] GB  严格家宽  置信度 60
      exit_ip : 87.82.63.102
@@ -37,17 +37,7 @@
      ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
      fraud   : 0  (-1 = 未取到评分)
 
-[3] KR  疑似家宽  置信度 55
-     exit_ip : 203.227.191.97
-     server  : 203.227.191.97:443  (vless)
-     ASN     : AS9848 SEJONG NETWORKS
-     ISP     : Sejong Networks
-     ORG     : MOACK
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=MOACK asn=AS9848 SEJONG NETWORKS
-     fraud   : 58  (-1 = 未取到评分)
-
-[4] VN  严格家宽  置信度 70
+[3] VN  严格家宽  置信度 70
      exit_ip : 123.31.38.177
      server  : 123.31.38.177:19999  (shadowsocks)
      ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
@@ -57,6 +47,16 @@
      ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
      fraud   : 0  (-1 = 未取到评分)
 
+[4] KR  疑似家宽  置信度 55
+     exit_ip : 203.227.191.97
+     server  : 203.227.191.97:443  (vless)
+     ASN     : AS9848 SEJONG NETWORKS
+     ISP     : Sejong Networks
+     ORG     : MOACK
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=MOACK asn=AS9848 SEJONG NETWORKS
+     fraud   : 58  (-1 = 未取到评分)
+
 [5] TW  严格家宽  置信度 82
      exit_ip : 111.252.185.5
      server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
@@ -65,4 +65,24 @@
      ORG     : Chunghwa Telecom Co. Ltd.
      ip-api  : hosting=False proxy=False mobile=False reverse=-
      ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     fraud   : 0  (-1 = 未取到评分)
+
+[6] HK  严格家宽  置信度 70
+     exit_ip : 210.0.244.253
+     server  : 210.0.244.253:443  (vless)
+     ASN     : AS9304 HGC Global Communications Limited
+     ISP     : HGC Global Communications Limited
+     ORG     : HGC Global Communications Limited
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=HGC Global Communications Limited asn=AS9304 HGC Global Communications Limited
+     fraud   : 0  (-1 = 未取到评分)
+
+[7] SG  严格家宽  置信度 70
+     exit_ip : 142.249.63.51
+     server  : 142.249.63.51:443  (vless)
+     ASN     : AS401443 WAP.AC LLC
+     ISP     : WAP.AC LLC
+     ORG     : WAP.AC Broadband
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
      fraud   : 0  (-1 = 未取到评分)

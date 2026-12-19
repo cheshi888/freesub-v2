@@ -25,7 +25,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇪🇬 埃及 (Egypt) 03 - xiaohe
-  server: 87.83.235.6
+  server: 87.83.235.15
   port: 11371
   udp: true
   type: vmess
@@ -36,7 +36,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇬 埃及 (Egypt) 04 - xiaohe
-  server: 87.83.235.15
+  server: 87.83.235.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇬 埃及 (Egypt) 05 - xiaohe
+  server: 87.83.235.6
   port: 11371
   udp: true
   type: vmess
@@ -55,6 +66,7 @@ proxy-groups:
   - 🇪🇬 埃及 (Egypt) 02 - xiaohe
   - 🇪🇬 埃及 (Egypt) 03 - xiaohe
   - 🇪🇬 埃及 (Egypt) 04 - xiaohe
+  - 🇪🇬 埃及 (Egypt) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +76,6 @@ proxy-groups:
   - 🇪🇬 埃及 (Egypt) 02 - xiaohe
   - 🇪🇬 埃及 (Egypt) 03 - xiaohe
   - 🇪🇬 埃及 (Egypt) 04 - xiaohe
+  - 🇪🇬 埃及 (Egypt) 05 - xiaohe
 rules:
 - MATCH,PROXIES
