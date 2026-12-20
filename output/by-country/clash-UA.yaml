@@ -5,20 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 178.94.237.18
+  server: 178.93.231.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
+  server: 178.94.237.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  server: 178.94.237.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   server: 194.38.23.137
   port: 51348
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
-- name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   server: 178.94.237.8
   port: 1270
   udp: true
@@ -29,20 +43,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  server: leviko-ua6265.shopingggg.ir
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
   server: 178.94.237.16
   port: 52014
   udp: true
@@ -55,13 +56,25 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
-  server: 178.94.237.9
-  port: 19999
+- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
+  server: 178.94.237.7
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
+  server: 87.76.154.28
+  port: 57231
+  udp: true
+  type: vless
+  uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +86,8 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,5 +99,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
 rules:
 - MATCH,PROXIES
