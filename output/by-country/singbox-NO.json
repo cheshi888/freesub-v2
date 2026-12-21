@@ -22,7 +22,7 @@
     {
       "type": "vmess",
       "tag": "🇳🇴 挪威 (Norway) 03 - xiaohe",
-      "server": "82.40.51.15",
+      "server": "84.75.165.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -33,24 +33,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇳🇴 挪威 (Norway) 04 - xiaohe",
-      "server": "82.40.51.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "82.40.51.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -69,7 +61,7 @@
     {
       "type": "vmess",
       "tag": "🇳🇴 挪威 (Norway) 06 - xiaohe",
-      "server": "84.75.165.24",
+      "server": "82.40.51.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -104,7 +96,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -135,6 +127,27 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇳🇴 挪威 (Norway) 10 - xiaohe",
+      "server": "82.40.51.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -147,7 +160,8 @@
         "🇳🇴 挪威 (Norway) 06 - xiaohe",
         "🇳🇴 挪威 (Norway) 07 - xiaohe",
         "🇳🇴 挪威 (Norway) 08 - xiaohe",
-        "🇳🇴 挪威 (Norway) 09 - xiaohe"
+        "🇳🇴 挪威 (Norway) 09 - xiaohe",
+        "🇳🇴 挪威 (Norway) 10 - xiaohe"
       ]
     },
     {
@@ -162,7 +176,8 @@
         "🇳🇴 挪威 (Norway) 06 - xiaohe",
         "🇳🇴 挪威 (Norway) 07 - xiaohe",
         "🇳🇴 挪威 (Norway) 08 - xiaohe",
-        "🇳🇴 挪威 (Norway) 09 - xiaohe"
+        "🇳🇴 挪威 (Norway) 09 - xiaohe",
+        "🇳🇴 挪威 (Norway) 10 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
