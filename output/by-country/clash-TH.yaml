@@ -23,17 +23,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: 8.213.195.38
-  port: 31674
-  udp: true
-  type: vmess
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
-- name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
   server: 13.249.74.88
   port: 80
   udp: true
@@ -44,18 +33,7 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
-  network: ws
-  ws-opts:
-    path: /hag
-    headers:
-      Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -66,7 +44,7 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -77,6 +55,28 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
