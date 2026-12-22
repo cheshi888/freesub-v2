@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (疑似家宽) R58 - xiaohe
+- name: 🇰🇷 韩国 (South Korea) 01 (疑似家宽) R53 - xiaohe
   server: 203.227.191.97
   port: 443
   udp: true
@@ -22,12 +22,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (疑似家宽) R58 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 01 (疑似家宽) R53 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (疑似家宽) R58 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 01 (疑似家宽) R53 - xiaohe
 rules:
 - MATCH,PROXIES
