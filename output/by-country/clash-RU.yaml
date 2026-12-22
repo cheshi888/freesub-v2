@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
@@ -27,55 +27,6 @@ proxies:
     headers:
       Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 194.26.229.207
-  port: 2200
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: rzd.ru
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 188.130.139.13
-  port: 8506
-  udp: true
-  type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: figuno.karzino-connected.com
-  skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 185.86.145.118
-  port: 2053
-  udp: true
-  type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  tls: true
-  servername: smallyak.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: smallyak.com
-  port: 2053
-  udp: true
-  type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  tls: true
-  servername: smallyak.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   server: cdn.dobrotogether.fun
   port: 443
   udp: true
@@ -90,21 +41,14 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
-  server: 104.17.145.145
-  port: 2053
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 152.175.12.244
+  port: 55619
   udp: true
-  type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  tls: true
-  servername: smallyak.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
+  type: trojan
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -114,10 +58,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -127,9 +67,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -19,17 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇳 印度 (India) 03 - xiaohe
-  server: 155.117.141.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 04 - xiaohe
   server: 155.117.141.7
   port: 52014
   udp: true
@@ -41,10 +30,10 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 05 - xiaohe
-  server: 155.117.141.6
-  port: 11371
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 04 - xiaohe
+  server: 155.117.141.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -53,7 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 06 - xiaohe
+- name: 🇮🇳 印度 (India) 05 - xiaohe
   server: 155.117.141.16
   port: 52014
   udp: true
@@ -66,29 +55,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇮🇳 印度 (India) 07 - xiaohe
-  server: 155.117.141.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 08 - xiaohe
-  server: 155.117.141.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 09 - xiaohe
+- name: 🇮🇳 印度 (India) 06 - xiaohe
   server: in.smrtai.top
   port: 443
   udp: true
@@ -100,7 +67,48 @@ proxies:
     short-id: 6bdc8320
   servername: www.cloudflare.com
   client-fingerprint: random
+- name: 🇮🇳 印度 (India) 07 - xiaohe
+  server: 155.117.141.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 08 - xiaohe
+  server: 155.117.141.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 09 - xiaohe
+  server: 155.117.141.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇮🇳 印度 (India) 10 - xiaohe
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇮🇳 印度 (India) 11 - xiaohe
   server: 152.67.8.205
   port: 80
   udp: true
@@ -126,6 +134,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 08 - xiaohe
   - 🇮🇳 印度 (India) 09 - xiaohe
   - 🇮🇳 印度 (India) 10 - xiaohe
+  - 🇮🇳 印度 (India) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -141,5 +150,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 08 - xiaohe
   - 🇮🇳 印度 (India) 09 - xiaohe
   - 🇮🇳 印度 (India) 10 - xiaohe
+  - 🇮🇳 印度 (India) 11 - xiaohe
 rules:
 - MATCH,PROXIES

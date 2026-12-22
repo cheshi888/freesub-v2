@@ -30,6 +30,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  server: 168.222.66.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -41,19 +52,6 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  server: 38.17.64.196
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: random
 - name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   server: 152.175.12.244
@@ -63,6 +61,19 @@ proxies:
   password: 2c9c8720-b76c-4249-a4dc-612732d6a469
   sni: www.biliimg.com
   skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  server: 185.215.247.166
+  port: 443
+  udp: true
+  type: vless
+  uuid: fa84ac51-da15-41d3-846f-7a89b92332e9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YmHjZINwVCcN7d_OmNrppS_zK3s_VF25XwcEml-z6Fs
+    short-id: 6a8b59d74c19a6bf
+  servername: www.yahoo.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -74,6 +85,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -85,5 +97,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 rules:
 - MATCH,PROXIES

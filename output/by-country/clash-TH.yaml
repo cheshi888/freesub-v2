@@ -5,13 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: 158.173.247.130
-  port: 19999
+  server: 82.110.49.16
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
+  server: 82.110.49.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
   server: 82.110.49.7
   port: 52014
   udp: true
@@ -24,19 +41,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: 82.110.49.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  server: 158.173.247.130
+  server: 82.110.49.15
   port: 11371
   udp: true
   type: vmess
@@ -62,12 +68,12 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
-    path: /yay
+    path: /ggf
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
   server: aisplay.ais.co.th
   port: 80
@@ -80,17 +86,6 @@ proxies:
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 09 - xiaohe
   server: 13.249.74.88
   port: 80
   udp: true
@@ -114,7 +109,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
   - 🇹🇭 泰国 (Thailand) 08 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -128,6 +122,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
   - 🇹🇭 泰国 (Thailand) 08 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 09 - xiaohe
 rules:
 - MATCH,PROXIES
