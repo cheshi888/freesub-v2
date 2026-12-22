@@ -25,17 +25,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  server: 87.229.48.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
   server: 87.229.48.6
   port: 11371
   udp: true
@@ -46,13 +35,16 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  server: sclass-01.catcat321.com
-  port: 20172
+- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
+  server: 87.229.48.8
+  port: 1270
   udp: true
-  type: trojan
-  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
-  sni: hk.catxstar.com
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
@@ -63,7 +55,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,6 +64,5 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
