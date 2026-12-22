@@ -54,18 +54,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇳🇵 尼泊尔 (Nepal) 06 - xiaohe
-  server: 147.136.86.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -76,7 +65,6 @@ proxy-groups:
   - 🇳🇵 尼泊尔 (Nepal) 03 - xiaohe
   - 🇳🇵 尼泊尔 (Nepal) 04 - xiaohe
   - 🇳🇵 尼泊尔 (Nepal) 05 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,6 +75,5 @@ proxy-groups:
   - 🇳🇵 尼泊尔 (Nepal) 03 - xiaohe
   - 🇳🇵 尼泊尔 (Nepal) 04 - xiaohe
   - 🇳🇵 尼泊尔 (Nepal) 05 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 06 - xiaohe
 rules:
 - MATCH,PROXIES

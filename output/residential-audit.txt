@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-22 00:21:49 UTC
+生成时间: 2026-12-22 05:17:28 UTC
 ==============================================================================
 
 说明:
@@ -15,11 +15,11 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 6
+本轮家宽节点数: 10
 
 [1] GB  严格家宽  置信度 60
      exit_ip : 87.82.63.102
-     server  : 87.82.61.106:52014  (vless)
+     server  : 87.82.61.108:19999  (shadowsocks)
      ASN     : AS3257 GTT Communications Inc.
      ISP     : GTT
      ORG     : Easynet Ltd
@@ -28,16 +28,26 @@
      fraud   : 0  (-1 = 未取到评分)
 
 [2] VN  严格家宽  置信度 70
-     exit_ip : 123.31.38.177
-     server  : 123.31.38.177:19999  (shadowsocks)
-     ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
-     ISP     : VietNam Post and Telecom Corporation
-     ORG     : Vietnam Posts and Telecommunications Group
+     exit_ip : 171.244.3.2
+     server  : 171.244.3.2:19999  (shadowsocks)
+     ASN     : AS38731 Vietel - CHT Compamy Ltd
+     ISP     : VIETEL
+     ORG     : Viettel Corporation
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     ipapi.is: company=Viettel Group asn=AS38731 Vietel - CHT Compamy Ltd
      fraud   : 0  (-1 = 未取到评分)
 
-[3] KR  疑似家宽  置信度 55
+[3] SG  严格家宽  置信度 70
+     exit_ip : 142.249.63.51
+     server  : 142.249.63.51:443  (vless)
+     ASN     : AS401443 WAP.AC LLC
+     ISP     : WAP.AC LLC
+     ORG     : WAP.AC Broadband
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
+     fraud   : 0  (-1 = 未取到评分)
+
+[4] KR  疑似家宽  置信度 55
      exit_ip : 203.227.191.97
      server  : 203.227.191.97:443  (vless)
      ASN     : AS9848 SEJONG NETWORKS
@@ -47,7 +57,27 @@
      ipapi.is: company=MOACK asn=AS9848 SEJONG NETWORKS
      fraud   : 53  (-1 = 未取到评分)
 
-[4] TW  严格家宽  置信度 82
+[5] TR  移动网络  置信度 85
+     exit_ip : 206.1.96.242
+     server  : trtn.fusetea.ir:4050  (shadowsocks)
+     ASN     : AS44620 Netlen Internet Hizmetleri Ltd. Sti.
+     ISP     : Netlen Internet Hizmetleri Ltd. Sti.
+     ORG     : -
+     ip-api  : hosting=False proxy=False mobile=True reverse=-
+     ipapi.is: company=Netlen Internet Hizmetleri Ltd. Sti. asn=AS44620 Netlen Internet Hizmetleri Ltd. Sti.
+     fraud   : 0  (-1 = 未取到评分)
+
+[6] VN  严格家宽  置信度 70
+     exit_ip : 123.31.38.177
+     server  : 123.31.38.177:19999  (shadowsocks)
+     ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     ISP     : VietNam Post and Telecom Corporation
+     ORG     : Vietnam Posts and Telecommunications Group
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     fraud   : 0  (-1 = 未取到评分)
+
+[7] TW  严格家宽  置信度 82
      exit_ip : 111.252.178.27
      server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
      ASN     : AS3462 Data Communication Business Group
@@ -57,7 +87,27 @@
      ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
      fraud   : 0  (-1 = 未取到评分)
 
-[5] JP  严格家宽  置信度 70
+[8] KR  严格家宽  置信度 82
+     exit_ip : 121.141.58.151
+     server  : f01.fzvip1.com:27190  (trojan)
+     ASN     : AS4766 Korea Telecom
+     ISP     : Korea Telecom
+     ORG     : Kornet
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=KT asn=AS4766 Korea Telecom
+     fraud   : 4  (-1 = 未取到评分)
+
+[9] HK  严格家宽  置信度 82
+     exit_ip : 183.179.145.46
+     server  : f01.fzvip1.com:27120  (trojan)
+     ASN     : AS9269 Hong Kong Broadband Network Ltd.
+     ISP     : Hong Kong Broadband Network Limited
+     ORG     : Hong Kong Broadband Network Limited
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Hong Kong Broadband Network Limited asn=AS9269 Hong Kong Broadband Network Limited
+     fraud   : 0  (-1 = 未取到评分)
+
+[10] JP  严格家宽  置信度 70
      exit_ip : 116.206.93.33
      server  : 116.206.93.33:443  (vless)
      ASN     : AS51847 Nearoute Limited
@@ -65,14 +115,4 @@
      ORG     : AT&T Enterprises, LLC
      ip-api  : hosting=False proxy=False mobile=False reverse=-
      ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
-     fraud   : 0  (-1 = 未取到评分)
-
-[6] SG  严格家宽  置信度 70
-     exit_ip : 142.249.63.51
-     server  : 142.249.63.51:443  (vless)
-     ASN     : AS401443 WAP.AC LLC
-     ISP     : WAP.AC LLC
-     ORG     : WAP.AC Broadband
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
      fraud   : 0  (-1 = 未取到评分)
