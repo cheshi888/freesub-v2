@@ -5,41 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
-  server: 171.244.3.2
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
-  server: 171.244.3.2
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
-  server: 171.244.3.5
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe
-  server: 171.244.3.121
   port: 19999
   udp: true
   type: ss
@@ -51,19 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

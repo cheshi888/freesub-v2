@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01 - xiaohe
-  server: 151.244.14.9
+  server: 152.233.3.33
   port: 19999
   udp: true
   type: ss
@@ -37,13 +37,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇾 马来西亚 (Malaysia) 05 - xiaohe
-  server: 152.233.3.33
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,7 +46,6 @@ proxy-groups:
   - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 04 - xiaohe
-  - 🇲🇾 马来西亚 (Malaysia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,6 +55,5 @@ proxy-groups:
   - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 04 - xiaohe
-  - 🇲🇾 马来西亚 (Malaysia) 05 - xiaohe
 rules:
 - MATCH,PROXIES

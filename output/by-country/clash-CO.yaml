@@ -25,8 +25,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
-  server: 78.105.114.15
-  port: 11371
+  server: 78.105.114.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -36,8 +36,21 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
-  server: 78.105.114.8
-  port: 1270
+  server: 78.105.114.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
+  server: 78.105.114.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55,6 +68,7 @@ proxy-groups:
   - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
   - 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
   - 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +78,6 @@ proxy-groups:
   - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
   - 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
   - 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,41 +5,59 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 178.93.231.18
+  server: 178.93.231.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  server: 178.94.237.18
+  server: 178.93.231.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  server: 178.94.237.9
+  server: 178.94.237.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  server: 143.244.46.241
+  server: 178.94.237.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  server: 143.244.46.241
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
   server: 194.38.23.137
   port: 51348
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
-- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
+  server: 178.94.237.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
   server: 178.94.237.8
   port: 1270
   udp: true
@@ -50,20 +68,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
-  server: 178.94.237.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
+- name: 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
   server: 178.94.237.7
   port: 52014
   udp: true
@@ -76,25 +81,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
-  server: 178.94.237.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 10 - xiaohe
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  type: trojan
-  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
-  sni: www.biliimg.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,7 +95,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -124,6 +109,5 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 10 - xiaohe
 rules:
 - MATCH,PROXIES
