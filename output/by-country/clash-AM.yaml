@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
+  server: 5889fet.es18.fenwould.pics
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1b60a0a8-1e24-491e-9445-038a790721af
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U
+    short-id: 39437118b75c6fdd
+  servername: 5889fet.es18.fenwould.pics
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe
+rules:
+- MATCH,PROXIES

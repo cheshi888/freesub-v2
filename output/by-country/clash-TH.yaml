@@ -57,13 +57,35 @@ proxies:
   port: 80
   udp: true
   type: vless
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
   uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -74,18 +96,7 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 09 - xiaohe
   server: 8.213.195.38
   port: 31674
   udp: true
@@ -109,6 +120,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
   - 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -122,5 +134,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
   - 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 09 - xiaohe
 rules:
 - MATCH,PROXIES
