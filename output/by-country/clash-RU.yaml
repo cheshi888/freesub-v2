@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 84.75.64.108
   port: 443
@@ -40,21 +40,6 @@ proxies:
     headers:
       Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 3ac64dg.msk5.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
-    short-id: 36042356472229fd
-  servername: 3ac64dg.msk5.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df15f9ab7ee1
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   server: cdn.dobrotogether.fun
   port: 443
   udp: true
@@ -63,7 +48,7 @@ proxies:
   tls: true
   servername: cdn.dobrotogether.fun
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
@@ -78,7 +63,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,6 +72,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-24 04:30:18 UTC
+生成时间: 2026-12-24 13:22:41 UTC
 ==============================================================================
 
 说明:
@@ -15,7 +15,7 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 9
+本轮家宽节点数: 8
 
 [1] US  严格家宽  置信度 70
      exit_ip : 16.8.9.3
@@ -47,15 +47,15 @@
      ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
      fraud   : 0  (-1 = 未取到评分)
 
-[4] VN  严格家宽  置信度 70
-     exit_ip : 123.31.38.177
-     server  : 123.31.38.177:19999  (shadowsocks)
-     ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
-     ISP     : VietNam Post and Telecom Corporation
-     ORG     : Vietnam Posts and Telecommunications Group
+[4] US  严格家宽  置信度 70
+     exit_ip : 16.8.9.3
+     server  : 16.8.9.3:443  (vless)
+     ASN     : AS46450 Pilot Fiber, Inc.
+     ISP     : Pilot Fiber New York, METRO FABRIC LIMITED
+     ORG     : Hewlett Packard Enterprise Company
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
-     fraud   : 0  (-1 = 未取到评分)
+     ipapi.is: company=METRO FABRIC LIMITED asn=AS46450 Pilot Fiber, Inc.
+     fraud   : 14  (-1 = 未取到评分)
 
 [5] SG  严格家宽  置信度 70
      exit_ip : 142.249.63.51
@@ -67,25 +67,25 @@
      ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
      fraud   : 0  (-1 = 未取到评分)
 
-[6] KR  疑似家宽  置信度 55
-     exit_ip : 203.227.191.97
-     server  : 203.227.191.97:443  (vless)
-     ASN     : AS9848 SEJONG NETWORKS
-     ISP     : Sejong Networks
-     ORG     : MOACK
+[6] TW  严格家宽  置信度 82
+     exit_ip : 111.252.178.27
+     server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
+     ASN     : AS3462 Data Communication Business Group
+     ISP     : Chunghwa Telecom Co., Ltd.
+     ORG     : Chunghwa Telecom Co. Ltd.
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=MOACK asn=AS9848 SEJONG NETWORKS
-     fraud   : 53  (-1 = 未取到评分)
+     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     fraud   : 0  (-1 = 未取到评分)
 
-[7] JP  严格家宽  置信度 82
-     exit_ip : 153.203.73.29
-     server  : 216.144.233.50:23103  (vless)
-     ASN     : AS4713 NTT DOCOMO BUSINESS,Inc.
-     ISP     : NTT Communications Corporation
-     ORG     : Open Computer Network
+[7] VN  严格家宽  置信度 70
+     exit_ip : 123.31.38.177
+     server  : 123.31.38.177:19999  (shadowsocks)
+     ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     ISP     : VietNam Post and Telecom Corporation
+     ORG     : Vietnam Posts and Telecommunications Group
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Open Computer Network asn=AS4713 NTT DOCOMO BUSINESS,Inc.
-     fraud   : 1  (-1 = 未取到评分)
+     ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     fraud   : 0  (-1 = 未取到评分)
 
 [8] GB  严格家宽  置信度 60
      exit_ip : 87.82.63.102
@@ -95,14 +95,4 @@
      ORG     : Easynet Ltd
      ip-api  : hosting=False proxy=False mobile=False reverse=-
      ipapi.is: company=Easynet HMC Network asn=AS30088 GTHost
-     fraud   : 0  (-1 = 未取到评分)
-
-[9] TW  严格家宽  置信度 82
-     exit_ip : 111.252.178.27
-     server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
-     ASN     : AS3462 Data Communication Business Group
-     ISP     : Chunghwa Telecom Co., Ltd.
-     ORG     : Chunghwa Telecom Co. Ltd.
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
      fraud   : 0  (-1 = 未取到评分)
