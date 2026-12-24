@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe
-  server: 31.57.98.18
+  server: 31.57.98.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
-  server: 31.57.98.9
+  server: 31.57.98.18
   port: 19999
   udp: true
   type: ss
@@ -29,14 +29,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  type: trojan
-  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
-  sni: www.biliimg.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,7 +37,6 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
-  - 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +45,5 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
-  - 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
 rules:
 - MATCH,PROXIES
