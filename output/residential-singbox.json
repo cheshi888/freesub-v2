@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
-      "server": "16.8.9.3",
-      "server_port": 8443,
-      "method": "aes-256-gcm",
-      "password": "m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg"
-    },
-    {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 02 (家宽) - xiaohe",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
       "server": "16.8.9.3",
       "server_port": 443,
       "uuid": "9e447387-9824-4e06-8ae9-f4d8c8bd9fe7",
@@ -31,6 +23,14 @@
           "short_id": "0b65f810089fdb11"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 02 (家宽) - xiaohe",
+      "server": "16.8.9.3",
+      "server_port": 8443,
+      "method": "aes-256-gcm",
+      "password": "m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg"
     },
     {
       "type": "shadowsocks",
@@ -52,7 +52,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -62,11 +62,64 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe",
+      "server": "204.115.18.151",
+      "server_port": 8443,
+      "password": "0c89122e-8757-4e76-bae2-c3b47d581b53",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk01.static-s3.org",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 05 (家宽) - xiaohe",
-      "server": "116.206.93.33",
+      "tag": "🇯🇵 日本 (Japan) 06 (家宽) - xiaohe",
+      "server": "216.144.233.50",
+      "server_port": 23103,
+      "uuid": "1b777abb-e104-408e-b2a0-db3a38f433e4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw",
+          "short_id": "68fe8b46be07cec2"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 09 (家宽) - xiaohe",
+      "server": "142.249.63.51",
       "server_port": 443,
-      "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
+      "uuid": "e627a516-1933-4eb0-aab9-8bc5083ddc7c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -77,27 +130,6 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
-          "short_id": "9b395e284c122848"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 06 (家宽) - xiaohe",
-      "server": "142.249.63.51",
-      "server_port": 443,
-      "uuid": "e627a516-1933-4eb0-aab9-8bc5083ddc7c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
           "public_key": "0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4",
           "short_id": "75f8e8aa8cebf3d9"
         }
@@ -105,7 +137,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 07 (疑似家宽) R53 - xiaohe",
+      "tag": "🇰🇷 韩国 (South Korea) 10 (疑似家宽) R53 - xiaohe",
       "server": "203.227.191.97",
       "server_port": 443,
       "uuid": "a816c16c-e49c-4504-b57c-8b984ba79c65",
@@ -115,7 +147,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -125,12 +157,25 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 08 (家宽) - xiaohe",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 11 (家宽) - xiaohe",
+      "server": "116.206.93.33",
+      "server_port": 443,
+      "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
+          "short_id": "9b395e284c122848"
+        }
+      }
     },
     {
       "type": "selector",
@@ -141,10 +186,13 @@
         "🇺🇸 美国 (United States) 02 (家宽) - xiaohe",
         "🇬🇧 英国 (United Kingdom) 03 (家宽) - xiaohe",
         "🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 05 (家宽) - xiaohe",
-        "🇸🇬 新加坡 (Singapore) 06 (家宽) - xiaohe",
-        "🇰🇷 韩国 (South Korea) 07 (疑似家宽) R53 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 08 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 06 (家宽) - xiaohe",
+        "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 09 (家宽) - xiaohe",
+        "🇰🇷 韩国 (South Korea) 10 (疑似家宽) R53 - xiaohe",
+        "🇯🇵 日本 (Japan) 11 (家宽) - xiaohe"
       ]
     },
     {
@@ -155,10 +203,13 @@
         "🇺🇸 美国 (United States) 02 (家宽) - xiaohe",
         "🇬🇧 英国 (United Kingdom) 03 (家宽) - xiaohe",
         "🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 05 (家宽) - xiaohe",
-        "🇸🇬 新加坡 (Singapore) 06 (家宽) - xiaohe",
-        "🇰🇷 韩国 (South Korea) 07 (疑似家宽) R53 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 08 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 06 (家宽) - xiaohe",
+        "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 09 (家宽) - xiaohe",
+        "🇰🇷 韩国 (South Korea) 10 (疑似家宽) R53 - xiaohe",
+        "🇯🇵 日本 (Japan) 11 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

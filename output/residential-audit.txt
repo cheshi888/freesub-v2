@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-24 22:46:48 UTC
+生成时间: 2026-12-25 04:20:21 UTC
 ==============================================================================
 
 说明:
@@ -15,11 +15,11 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 8
+本轮家宽节点数: 11
 
 [1] US  严格家宽  置信度 70
      exit_ip : 16.8.9.3
-     server  : 16.8.9.3:8443  (shadowsocks)
+     server  : 16.8.9.3:443  (vless)
      ASN     : AS46450 Pilot Fiber, Inc.
      ISP     : Pilot Fiber New York, METRO FABRIC LIMITED
      ORG     : Hewlett Packard Enterprise Company
@@ -29,7 +29,7 @@
 
 [2] US  严格家宽  置信度 70
      exit_ip : 16.8.9.3
-     server  : 16.8.9.3:443  (vless)
+     server  : 16.8.9.3:8443  (shadowsocks)
      ASN     : AS46450 Pilot Fiber, Inc.
      ISP     : Pilot Fiber New York, METRO FABRIC LIMITED
      ORG     : Hewlett Packard Enterprise Company
@@ -57,17 +57,47 @@
      ipapi.is: company=Easynet HMC Network asn=AS30088 GTHost
      fraud   : 0  (-1 = 未取到评分)
 
-[5] JP  严格家宽  置信度 70
-     exit_ip : 116.206.93.33
-     server  : 116.206.93.33:443  (vless)
-     ASN     : AS51847 Nearoute Limited
-     ISP     : Nearoute Limited
-     ORG     : AT&T Enterprises, LLC
+[5] HK  严格家宽  置信度 70
+     exit_ip : 204.115.18.151
+     server  : 204.115.18.151:8443  (hysteria2)
+     ASN     : AS402931 AdaptGroup LLC
+     ISP     : AdaptGroup LLC
+     ORG     : AdaptGroup LLC
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
+     ipapi.is: company=Shock VPN LLC asn=AS402931 AdaptGroup LLC
      fraud   : 0  (-1 = 未取到评分)
 
-[6] SG  严格家宽  置信度 70
+[6] JP  严格家宽  置信度 82
+     exit_ip : 126.27.189.220
+     server  : 216.144.233.50:23103  (vless)
+     ASN     : AS17676 SoftBank Corp.
+     ISP     : SoftBank Corp.
+     ORG     : SOFTBANK Corp
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=SOFTBANK Corp. asn=AS17676 SoftBank Mobile Corp.
+     fraud   : 2  (-1 = 未取到评分)
+
+[7] VN  严格家宽  置信度 70
+     exit_ip : 123.31.38.177
+     server  : 123.31.38.177:19999  (shadowsocks)
+     ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     ISP     : VietNam Post and Telecom Corporation
+     ORG     : Vietnam Posts and Telecommunications Group
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     fraud   : 0  (-1 = 未取到评分)
+
+[8] TW  严格家宽  置信度 82
+     exit_ip : 111.252.178.27
+     server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
+     ASN     : AS3462 Data Communication Business Group
+     ISP     : Chunghwa Telecom Co., Ltd.
+     ORG     : Chunghwa Telecom Co. Ltd.
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     fraud   : 0  (-1 = 未取到评分)
+
+[9] SG  严格家宽  置信度 70
      exit_ip : 142.249.63.51
      server  : 142.249.63.51:443  (vless)
      ASN     : AS401443 WAP.AC LLC
@@ -77,7 +107,7 @@
      ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
      fraud   : 0  (-1 = 未取到评分)
 
-[7] KR  疑似家宽  置信度 55
+[10] KR  疑似家宽  置信度 55
      exit_ip : 203.227.191.97
      server  : 203.227.191.97:443  (vless)
      ASN     : AS9848 SEJONG NETWORKS
@@ -87,12 +117,12 @@
      ipapi.is: company=MOACK asn=AS9848 SEJONG NETWORKS
      fraud   : 53  (-1 = 未取到评分)
 
-[8] VN  严格家宽  置信度 70
-     exit_ip : 123.31.38.177
-     server  : 123.31.38.177:19999  (shadowsocks)
-     ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
-     ISP     : VietNam Post and Telecom Corporation
-     ORG     : Vietnam Posts and Telecommunications Group
+[11] JP  严格家宽  置信度 70
+     exit_ip : 116.206.93.33
+     server  : 116.206.93.33:443  (vless)
+     ASN     : AS51847 Nearoute Limited
+     ISP     : Nearoute Limited
+     ORG     : AT&T Enterprises, LLC
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
      fraud   : 0  (-1 = 未取到评分)
