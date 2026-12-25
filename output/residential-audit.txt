@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-25 13:20:37 UTC
+生成时间: 2026-12-25 22:46:35 UTC
 ==============================================================================
 
 说明:
@@ -15,39 +15,9 @@
   · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与
                https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商
 
-本轮家宽节点数: 10
+本轮家宽节点数: 8
 
-[1] US  严格家宽  置信度 70
-     exit_ip : 16.8.9.3
-     server  : 16.8.9.3:8443  (shadowsocks)
-     ASN     : AS46450 Pilot Fiber, Inc.
-     ISP     : Pilot Fiber New York, METRO FABRIC LIMITED
-     ORG     : Hewlett Packard Enterprise Company
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=METRO FABRIC LIMITED asn=AS46450 Pilot Fiber, Inc.
-     fraud   : 14  (-1 = 未取到评分)
-
-[2] US  严格家宽  置信度 70
-     exit_ip : 16.8.9.3
-     server  : 16.8.9.3:443  (hysteria2)
-     ASN     : AS46450 Pilot Fiber, Inc.
-     ISP     : Pilot Fiber New York, METRO FABRIC LIMITED
-     ORG     : Hewlett Packard Enterprise Company
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=METRO FABRIC LIMITED asn=AS46450 Pilot Fiber, Inc.
-     fraud   : 14  (-1 = 未取到评分)
-
-[3] JP  严格家宽  置信度 70
-     exit_ip : 116.206.93.33
-     server  : 116.206.93.33:443  (vless)
-     ASN     : AS51847 Nearoute Limited
-     ISP     : Nearoute Limited
-     ORG     : AT&T Enterprises, LLC
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
-     fraud   : 0  (-1 = 未取到评分)
-
-[4] GB  严格家宽  置信度 60
+[1] GB  严格家宽  置信度 60
      exit_ip : 87.82.63.102
      server  : 87.82.61.108:19999  (shadowsocks)
      ASN     : AS3257 GTT Communications Inc.
@@ -55,6 +25,36 @@
      ORG     : Easynet Ltd
      ip-api  : hosting=False proxy=False mobile=False reverse=-
      ipapi.is: company=Easynet HMC Network asn=AS30088 GTHost
+     fraud   : 0  (-1 = 未取到评分)
+
+[2] US  严格家宽  置信度 70
+     exit_ip : 16.8.9.3
+     server  : 16.8.9.3:443  (vless)
+     ASN     : AS46450 Pilot Fiber, Inc.
+     ISP     : Pilot Fiber New York, METRO FABRIC LIMITED
+     ORG     : Hewlett Packard Enterprise Company
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=METRO FABRIC LIMITED asn=AS46450 Pilot Fiber, Inc.
+     fraud   : 14  (-1 = 未取到评分)
+
+[3] GB  严格家宽  置信度 60
+     exit_ip : 87.82.63.102
+     server  : 87.82.61.106:52014  (vless)
+     ASN     : AS3257 GTT Communications Inc.
+     ISP     : GTT
+     ORG     : Easynet Ltd
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Easynet HMC Network asn=AS30088 GTHost
+     fraud   : 0  (-1 = 未取到评分)
+
+[4] JP  严格家宽  置信度 70
+     exit_ip : 116.206.93.33
+     server  : 116.206.93.33:443  (vless)
+     ASN     : AS51847 Nearoute Limited
+     ISP     : Nearoute Limited
+     ORG     : AT&T Enterprises, LLC
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
      fraud   : 0  (-1 = 未取到评分)
 
 [5] KR  疑似家宽  置信度 55
@@ -67,37 +67,7 @@
      ipapi.is: company=MOACK asn=AS9848 SEJONG NETWORKS
      fraud   : 53  (-1 = 未取到评分)
 
-[6] SG  严格家宽  置信度 70
-     exit_ip : 142.249.63.51
-     server  : 142.249.63.51:443  (vless)
-     ASN     : AS401443 WAP.AC LLC
-     ISP     : WAP.AC LLC
-     ORG     : WAP.AC Broadband
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
-     fraud   : 0  (-1 = 未取到评分)
-
-[7] GB  严格家宽  置信度 60
-     exit_ip : 87.82.63.102
-     server  : 87.82.61.106:52014  (vless)
-     ASN     : AS3257 GTT Communications Inc.
-     ISP     : GTT
-     ORG     : Easynet Ltd
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Easynet HMC Network asn=AS30088 GTHost
-     fraud   : 0  (-1 = 未取到评分)
-
-[8] TW  严格家宽  置信度 82
-     exit_ip : 111.252.178.27
-     server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
-     ASN     : AS3462 Data Communication Business Group
-     ISP     : Chunghwa Telecom Co., Ltd.
-     ORG     : Chunghwa Telecom Co. Ltd.
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
-     fraud   : 0  (-1 = 未取到评分)
-
-[9] VN  严格家宽  置信度 70
+[6] VN  严格家宽  置信度 70
      exit_ip : 123.31.38.177
      server  : 123.31.38.177:19999  (shadowsocks)
      ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
@@ -107,12 +77,22 @@
      ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
      fraud   : 0  (-1 = 未取到评分)
 
-[10] JP  严格家宽  置信度 70
-     exit_ip : 59.130.108.169
-     server  : 216.144.233.50:23103  (vless)
-     ASN     : AS18126 Chubu Telecommunications Company, Inc.
-     ISP     : KDDI
-     ORG     : DION (KDDI CORPORATION)
+[7] SG  严格家宽  置信度 70
+     exit_ip : 142.249.63.51
+     server  : 142.249.63.51:443  (vless)
+     ASN     : AS401443 WAP.AC LLC
+     ISP     : WAP.AC LLC
+     ORG     : WAP.AC Broadband
      ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Chubu Telecommunications Co.,Inc. asn=AS18126 Chubu Telecommunications Co.,Inc.
-     fraud   : 7  (-1 = 未取到评分)
+     ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
+     fraud   : 0  (-1 = 未取到评分)
+
+[8] JP  严格家宽  置信度 82
+     exit_ip : 126.25.69.241
+     server  : 126.25.69.241:2082  (vmess)
+     ASN     : AS17676 SoftBank Corp.
+     ISP     : SoftBank Corp.
+     ORG     : SOFTBANK Corp
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=SOFTBANK Corp. asn=AS17676 SoftBank Mobile Corp.
+     fraud   : 2  (-1 = 未取到评分)
