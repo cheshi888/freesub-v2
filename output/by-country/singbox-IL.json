@@ -15,7 +15,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -27,14 +27,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇱 以色列 (Israel) 02 - xiaohe",
-      "server": "169.150.248.97",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇱 以色列 (Israel) 03 - xiaohe",
       "server": "79.176.255.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -42,8 +34,16 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇱 以色列 (Israel) 04 - xiaohe",
+      "tag": "🇮🇱 以色列 (Israel) 03 - xiaohe",
       "server": "79.176.255.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇱 以色列 (Israel) 04 - xiaohe",
+      "server": "169.150.248.97",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -62,22 +62,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇮🇱 以色列 (Israel) 06 - xiaohe",
-      "server": "platform115.golnamakcert.top",
-      "server_port": 80,
-      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
-      "transport": {
-        "type": "ws",
-        "path": "/platform115",
-        "headers": {
-          "Host": "platform115.halalkhor.info"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇮🇱 以色列 (Israel) 07 - xiaohe",
+      "tag": "🇮🇱 以色列 (Israel) 06 - xiaohe",
       "server": "79.176.255.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -89,21 +75,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇱 以色列 (Israel) 08 - xiaohe",
-      "server": "169.150.248.97",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇮🇱 以色列 (Israel) 09 - xiaohe",
+      "tag": "🇮🇱 以色列 (Israel) 07 - xiaohe",
       "server": "79.176.255.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -123,6 +96,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇱 以色列 (Israel) 08 - xiaohe",
+      "server": "169.150.248.97",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -134,8 +120,7 @@
         "🇮🇱 以色列 (Israel) 05 - xiaohe",
         "🇮🇱 以色列 (Israel) 06 - xiaohe",
         "🇮🇱 以色列 (Israel) 07 - xiaohe",
-        "🇮🇱 以色列 (Israel) 08 - xiaohe",
-        "🇮🇱 以色列 (Israel) 09 - xiaohe"
+        "🇮🇱 以色列 (Israel) 08 - xiaohe"
       ]
     },
     {
@@ -149,8 +134,7 @@
         "🇮🇱 以色列 (Israel) 05 - xiaohe",
         "🇮🇱 以色列 (Israel) 06 - xiaohe",
         "🇮🇱 以色列 (Israel) 07 - xiaohe",
-        "🇮🇱 以色列 (Israel) 08 - xiaohe",
-        "🇮🇱 以色列 (Israel) 09 - xiaohe"
+        "🇮🇱 以色列 (Israel) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

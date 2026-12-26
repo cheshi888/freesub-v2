@@ -5,39 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇪 秘鲁 (Peru) 01 - xiaohe
-  server: 79.127.176.65
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇪 秘鲁 (Peru) 02 - xiaohe
   server: 82.47.13.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇪 秘鲁 (Peru) 03 - xiaohe
+- name: 🇵🇪 秘鲁 (Peru) 02 - xiaohe
   server: 82.47.13.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇪 秘鲁 (Peru) 04 - xiaohe
-  server: 82.47.13.7
-  port: 52014
+- name: 🇵🇪 秘鲁 (Peru) 03 - xiaohe
+  server: 82.47.13.15
+  port: 11371
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇪 秘鲁 (Peru) 04 - xiaohe
+  server: 82.47.13.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇵🇪 秘鲁 (Peru) 05 - xiaohe
   server: 82.47.13.16
   port: 52014
@@ -52,27 +54,18 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇵🇪 秘鲁 (Peru) 06 - xiaohe
-  server: 82.47.13.15
-  port: 11371
+  server: 82.47.13.7
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇪 秘鲁 (Peru) 07 - xiaohe
-  server: 82.47.13.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +77,6 @@ proxy-groups:
   - 🇵🇪 秘鲁 (Peru) 04 - xiaohe
   - 🇵🇪 秘鲁 (Peru) 05 - xiaohe
   - 🇵🇪 秘鲁 (Peru) 06 - xiaohe
-  - 🇵🇪 秘鲁 (Peru) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,6 +88,5 @@ proxy-groups:
   - 🇵🇪 秘鲁 (Peru) 04 - xiaohe
   - 🇵🇪 秘鲁 (Peru) 05 - xiaohe
   - 🇵🇪 秘鲁 (Peru) 06 - xiaohe
-  - 🇵🇪 秘鲁 (Peru) 07 - xiaohe
 rules:
 - MATCH,PROXIES
