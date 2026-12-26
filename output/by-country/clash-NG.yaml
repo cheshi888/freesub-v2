@@ -19,28 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
-  server: 31.57.98.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
-  server: 31.57.98.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
   server: 31.57.98.7
   port: 52014
   udp: true
@@ -53,6 +31,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
+  server: 31.57.98.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,7 +51,6 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
-  - 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,6 +60,5 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
-  - 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
 rules:
 - MATCH,PROXIES

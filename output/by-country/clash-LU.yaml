@@ -5,28 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe
-  server: 158.173.198.6
-  port: 11371
+  server: 158.173.198.9
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
-  server: 158.173.198.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   server: 158.173.198.17
   port: 1270
   udp: true
@@ -37,25 +22,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
-  server: 158.173.198.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  server: 158.173.198.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
+- name: 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   server: 158.173.198.7
   port: 52014
   udp: true
@@ -68,20 +35,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇱🇺 卢森堡 (Luxembourg) 07 - xiaohe
-  server: 158.173.198.16
-  port: 52014
+- name: 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
+  server: 158.173.198.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇺 卢森堡 (Luxembourg) 08 - xiaohe
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
   server: 172.67.159.162
   port: 443
   udp: true
@@ -105,9 +70,6 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 07 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -118,8 +80,5 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 07 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 08 - xiaohe
 rules:
 - MATCH,PROXIES
