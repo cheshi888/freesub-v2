@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: 82.110.49.7
+  server: 82.110.49.16
   port: 52014
   udp: true
   type: vless
@@ -40,7 +40,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  server: 82.110.49.16
+  server: 82.110.49.7
   port: 52014
   udp: true
   type: vless
@@ -63,9 +63,9 @@ proxies:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
-  server: 13.249.74.88
+  server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
@@ -80,24 +80,13 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
   uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 09 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -108,6 +97,17 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 09 - xiaohe
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 10 - xiaohe
   server: 8.213.195.38
   port: 31674

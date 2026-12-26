@@ -25,6 +25,28 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
+  server: 87.229.48.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
+  server: 87.229.48.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
   server: 87.229.48.7
   port: 52014
   udp: true
@@ -36,29 +58,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  server: 87.229.48.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  server: 87.229.48.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇮🇩 印尼 (Indonesia) 06 - xiaohe
   server: 87.229.48.15
   port: 11371
@@ -70,6 +70,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 07 - xiaohe
+  server: 23.27.98.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ins.burmy.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +92,7 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 06 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -92,5 +104,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 06 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 07 - xiaohe
 rules:
 - MATCH,PROXIES
