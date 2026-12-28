@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: 158.173.197.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
   server: 158.173.197.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  server: 158.173.197.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: 158.173.197.7
+  server: 158.173.197.16
   port: 52014
   udp: true
   type: vless
@@ -43,7 +43,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
-  server: 158.173.197.16
+  server: 158.173.197.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
+  server: 158.173.197.7
   port: 52014
   udp: true
   type: vless
@@ -55,17 +66,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
-  server: 158.173.197.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe
   server: 158.173.197.15
   port: 11371
@@ -78,7 +78,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaohe
-  server: 158.173.197.17
+  server: 158.173.197.8
   port: 1270
   udp: true
   type: vmess
@@ -89,7 +89,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaohe
-  server: 84.75.64.121
+  server: 84.75.64.193
   port: 443
   udp: true
   type: vless
@@ -102,6 +102,21 @@ proxies:
   servername: 652d3et.ee5.h1clayd.shop
   client-fingerprint: firefox
 - name: 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaohe
+  server: 109.120.155.155
+  port: 444
+  udp: true
+  type: vless
+  uuid: 99ab6748-3d57-4562-9451-843c15960b9b
+  tls: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaohe
   server: 5.253.176.70
   port: 19999
   udp: true
@@ -123,6 +138,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -138,5 +154,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaohe
 rules:
 - MATCH,PROXIES
