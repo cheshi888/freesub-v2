@@ -5,22 +5,23 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
-      "server": "16.8.9.3",
+      "tag": "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe",
+      "server": "157.90.163.56",
       "server_port": 443,
-      "uuid": "9e447387-9824-4e06-8ae9-f4d8c8bd9fe7",
-      "flow": "xtls-rprx-vision",
+      "uuid": "fc66f21f-419c-41ff-8753-2c4c96a29dfd",
       "tls": {
         "enabled": true,
-        "server_name": "addons.mozilla.org",
+        "server_name": "nam.node-37.ir",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "nYxRHXyZIZaZrKJvXPLGgN1tk2Xdjq7C9mFHMAIUTXQ",
-          "short_id": "0b65f810089fdb11"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "nam.node-37.ir"
         }
       }
     },
@@ -29,14 +30,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - xiaohe"
+        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - xiaohe"
+        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

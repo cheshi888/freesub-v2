@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe
-  server: 31.57.98.9
+  server: 31.57.98.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
-  server: 31.57.98.18
+  server: 31.57.98.9
   port: 19999
   udp: true
   type: ss
@@ -30,6 +30,30 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
+  server: 31.57.98.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
+  server: 31.57.98.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe
   server: 31.57.98.7
   port: 52014
   udp: true
@@ -42,17 +66,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
-  server: 31.57.98.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,6 +76,7 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
+  - 🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,5 +87,6 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
+  - 🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe
 rules:
 - MATCH,PROXIES

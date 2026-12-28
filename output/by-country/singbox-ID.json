@@ -23,27 +23,6 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 03 - xiaohe",
-      "server": "87.229.48.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
           "fingerprint": "random"
         },
         "reality": {
@@ -55,9 +34,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 04 - xiaohe",
-      "server": "87.229.48.8",
-      "server_port": 1270,
+      "tag": "🇮🇩 印尼 (Indonesia) 03 - xiaohe",
+      "server": "87.229.48.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -68,7 +47,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
+      "tag": "🇮🇩 印尼 (Indonesia) 04 - xiaohe",
       "server": "87.229.48.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -81,9 +60,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 06 - xiaohe",
-      "server": "87.229.48.15",
-      "server_port": 11371,
+      "tag": "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
+      "server": "87.229.48.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -93,9 +72,30 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 06 - xiaohe",
+      "server": "87.229.48.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 07 - xiaohe",
-      "server": "87.229.48.6",
+      "server": "87.229.48.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -112,31 +112,11 @@
       "server_port": 8443,
       "uuid": "00f9eb23-97a7-45c2-84f5-2e977eb61a51",
       "transport": {
-        "type": "ws"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇮🇩 印尼 (Indonesia) 09 - xiaohe",
-      "server": "sclass-01.catcat321.com",
-      "server_port": 20173,
-      "password": "7ad79fc1-d708-45cb-8bfc-a3cbe1400957",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇮🇩 印尼 (Indonesia) 10 - xiaohe",
-      "server": "sclass-01.catcat321.com",
-      "server_port": 20172,
-      "password": "7ad79fc1-d708-45cb-8bfc-a3cbe1400957",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "insecure": false
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "168.110.215.172"
+        }
       }
     },
     {
@@ -151,9 +131,7 @@
         "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
         "🇮🇩 印尼 (Indonesia) 06 - xiaohe",
         "🇮🇩 印尼 (Indonesia) 07 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 08 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 09 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 10 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 08 - xiaohe"
       ]
     },
     {
@@ -167,9 +145,7 @@
         "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
         "🇮🇩 印尼 (Indonesia) 06 - xiaohe",
         "🇮🇩 印尼 (Indonesia) 07 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 08 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 09 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 10 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,46 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  server: 196.242.3.52
+  server: 196.196.149.4
   port: 443
   udp: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: 2adcb5g.es2.marrowby.pics
-  port: 443
-  udp: true
-  type: vless
-  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
-  tls: true
-  reality-opts:
-    public-key: 6Y08hVnZMA2PqqYqljVRDZGj_GsvL421NOQS_p82VVo
-    short-id: 8141822e7b9af1b5
-  servername: 2adcb5g.es2.marrowby.pics
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  servername: ec5a2bg.es2.hopnode.icu
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 728b4f774705
+    grpc-service-name: fbff9296e4c2
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
 rules:
 - MATCH,PROXIES
