@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 01 - xiaohe",
-      "server": "120.48.133.162",
-      "server_port": 10086,
-      "uuid": "44e4b174-fc3d-44da-94c5-4ef12ddedd33",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
+      "type": "hysteria2",
+      "tag": "🇫🇷 法国 (France) 01 (家宽) - xiaohe",
+      "server": "135.126.18.11",
+      "server_port": 8443,
+      "password": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr.static-s3.org",
+        "insecure": false
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - xiaohe"
+        "🇫🇷 法国 (France) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - xiaohe"
+        "🇫🇷 法国 (France) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
