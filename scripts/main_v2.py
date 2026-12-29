@@ -54,7 +54,6 @@ except ImportError as e:
 
 # ★ 原版 14 源 (保持不变, 顺序即优先级)
 BASE_SOURCE_URLS = [
-    "https://wild-cloud-9893.heleimail.workers.dev",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt",
     "https://raw.githubusercontent.com/10ium/HiN-VPN/main/subscription/base64/mix",
@@ -62,7 +61,6 @@ BASE_SOURCE_URLS = [
     "https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/security/tls",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt",
     "https://raw.githubusercontent.com/freefq/free/master/v2",
-    "https://open.heleimail.workers.dev/",
     "https://www.ermao.net/sub/v2ray/ermao.net",
     "https://raw.githubusercontent.com/ishalumi/proxy-node-collector/main/output/nodes_base64.txt",
     "https://gist.githubusercontent.com/shuaidaoya/9e5cf2749c0ce79932dd9229d9b4162b/raw/base64.txt",
@@ -78,35 +76,17 @@ BASE_SOURCE_URLS = [
 #    ③ 分协议源          — 补分包 vn/vmess/trojan/ss (全协议池 vless 占比过高会稀释其它协议)
 EXTRA_SOURCE_URLS = [
     # ── ① 大容量聚合 (实测: 5430 / 4029 节点, 与原 14 源重叠极低) ──
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
     # ── ② Au1rxx 全量分国家 (原版只用了 TW; 补齐其余 32 国) ──
     #    亚洲/东南亚/南亚 ── 家用宽带与移动家宽占比最高的地区
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-ID.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-MY.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TR.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IN.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-KR.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-JP.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-HK.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SG.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IL.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AE.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-OM.txt",
     #    欧洲 ── 补齐原版没有的东欧/北欧家宽大国
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-RO.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-EE.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-FI.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-BG.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-LT.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-LV.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-PL.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-RU.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SE.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IE.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AT.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-CH.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-ES.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IT.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-FR.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-DE.txt",
@@ -116,15 +96,21 @@ EXTRA_SOURCE_URLS = [
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AU.txt",
     # ── ③ 分协议分包 ──
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vmess.txt",
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/trojan.txt",
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/ss.txt",
     "https://raw.githubusercontent.com/10ium/HiN-VPN/main/subscription/base64/vless",
     "https://raw.githubusercontent.com/10ium/HiN-VPN/main/subscription/base64/vmess",
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/vless.txt",
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/vmess.txt",
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/trojan.txt",
     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list_raw.txt",
+    # ── ④ 域名/UDP 高密度源 (2026-12-29 实测新增) ──
+    #    背景: 现有池域名入口仅 12.8%、hy2+tuic 仅 1.0%, 家宽名单国内
+    #    可达性差 (裸 IP 入口超时)。以下三源实测 200、URI 格式、仓库当日
+    #    仍更新: hy2 包 1965 条域名入口 38.6%, tuic 包 265 条 (现有池
+    #    TUIC 为 0), iran 包 2265 条域名 24.2%; 与旧池去重后 +3471 新端点。
+    #    注意: 域名/UDP 入口只提高"连得上"概率, 出口是否家宽仍走原判定。
+    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/hysteria2.txt",
+    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/tuic.txt",
+    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt",
 ]
 
 SOURCE_URLS = BASE_SOURCE_URLS + EXTRA_SOURCE_URLS
@@ -2318,6 +2304,93 @@ def _is_res_like(net_type: str) -> bool:
     return net_type in ("residential", "mobile", RESIDENTIAL_SOFT)
 
 
+# ── 家宽名单国内可达性排序 (2026-12-29 实测教训) ──
+# CI 在境外测出口: 出口是真家宽 ≠ 国内能连上入口。用户小火箭实测 12 条仅 2 条通:
+# 德国域名入口 (疑似 CDN 反代) 211ms、法国 Hysteria2 555ms; 置信度最高的
+# JP SoftBank / TW 中华电信 均为裸 IP 入口, 国内直连超时。
+# 故 residential 输出改按入口可达性启发式排序 (判定逻辑/阈值不变):
+#   档0 域名入口 + 443 端口 (最像 CDN 反代/正常 HTTPS, 实测德国条通)
+#   档1 域名入口 + 非标端口 (多为 DDNS 直连家宽, 实测 TW 9444 仍超时)
+#   档2 裸 IP + UDP 协议 (hysteria2/tuic, QUIC 抗封锁强于 TCP 裸连, 实测法国条通)
+#   档3 裸 IP + TCP 协议 (最易被封/超时)
+# 同档内: 置信度降序 → fraud 升序 (未验证按 50 计, 不冒充干净) → CI 延迟升序。
+# 这只是启发式排序, 不是国内可达性验证 —— CI 境外视角测不到国内入口。
+UDP_PROTOS = ("hysteria2", "tuic")
+
+
+def entry_type(n: dict) -> tuple:
+    """返回 (入口类型中文, 协议, 传输层) —— 供排序与审计标注。"""
+    server = (n.get("server") or "").strip()
+    proto = (n.get("proto") or "").lower()
+    transport = ""
+    ob = n.get("outbound") or {}
+    if isinstance(ob, dict):
+        tr = ob.get("transport") or {}
+        if isinstance(tr, dict):
+            transport = (tr.get("type") or "").lower()
+    kind = "裸IP" if (not server or is_ip_literal(server)) else "域名"
+    return kind, proto, transport
+
+
+def reachability_tier(n: dict) -> int:
+    kind, proto, _transport = entry_type(n)
+    if kind == "域名":
+        return 0 if int(n.get("port") or 0) == 443 else 1
+    if proto in UDP_PROTOS:
+        return 2
+    return 3
+
+
+def residential_sort_key(n: dict) -> tuple:
+    fraud = n.get("fraud_score", -1)
+    if fraud is None or fraud < 0:
+        fraud = 50  # 未验证不排在已验证干净前面, 也不垫底
+    return (reachability_tier(n),
+            -int(n.get("confidence") or 0),
+            fraud,
+            n.get("latency_ms") or 99999)
+
+
+def residential_recheck(residential: list) -> list:
+    """生成订阅前对家宽名单做一轮 CI 内二次存活复测, 只保留仍通的。
+
+    背景: 测活→分类→导出之间隔着链式复测/ip-api/fraud 查询等长流程,
+    免费家宽节点寿命以小时计, 导出时可能已死。家宽条数少 (~10),
+    复测成本低 (并发, 每条一次 test_single_node, 失败重试一次防抖动误杀)。
+    注意: 这仍是 CI 境外视角复测, 只能剔除已死节点,
+    不能验证国内入口可达性。RES_RECHECK=0 可关闭。
+    """
+    if not residential:
+        return residential
+    if os.environ.get("RES_RECHECK", "1").strip() not in ("1", "true"):
+        print("[*] 家宽二次存活复测已关闭 (RES_RECHECK=0)")
+        return residential
+
+    def _check(n):
+        ob = n.get("outbound") or (parse_node_uri(n["raw"]) or [None])[0]
+        if not ob:
+            return n, False
+        item = (n["raw"], ob, n["server"], n["port"], n["proto"])
+        for _attempt in range(2):  # 失败重试一次, 防单次抖动误杀
+            r = test_single_node(item)
+            if r and r.get("alive") and not r.get("is_stalled"):
+                return n, True
+        return n, False
+
+    alive = []
+    with ThreadPoolExecutor(max_workers=min(16, len(residential))) as ex:
+        for n, ok in ex.map(_check, residential):
+            if ok:
+                alive.append(n)
+            else:
+                print(f"[!] 家宽二次复测已死, 剔除: {n.get('country')} "
+                      f"{n.get('server')}:{n.get('port')} ({n.get('proto')}) "
+                      f"exit={n.get('exit_ip')}")
+    print(f"[+] 家宽二次存活复测: {len(residential)} → {len(alive)} "
+          f"(CI 境外视角, 不代表国内可达)")
+    return alive
+
+
 def scamalytics_fraud_score(ip: str) -> int:
     """Scamalytics 免费风控评分 (HTML 抓取, subs-check 同款方案)
     返回 0-100: 越高越危险; 失败返回 -1 (不参与判定)"""
@@ -2717,9 +2790,19 @@ def classify_and_export(test_results: list):
     elif RES_SOFT_TIER:
         print("[*] 次级判定(疑似家宽) 本轮 0 命中")
 
-    # 排序: 家宽在前, 延迟升序
+    # 排序: 总订阅家宽在前+延迟升序 (不变);
+    # 家宽专区改国内可达性启发式排序 (域名入口 > 裸IP+UDP > 裸IP+TCP,
+    # 同档置信度/fraud/延迟) —— 见 residential_sort_key 注释
     unique_nodes.sort(key=lambda x: (0 if x in residential else 1, x["latency_ms"]))
-    residential.sort(key=lambda x: x["latency_ms"])
+    residential.sort(key=residential_sort_key)
+    _tiers = {}
+    for n in residential:
+        _tiers[reachability_tier(n)] = _tiers.get(reachability_tier(n), 0) + 1
+    if residential:
+        print(f"[*] 家宽入口档位分布: 域名+443={_tiers.get(0, 0)} "
+              f"域名非标端口={_tiers.get(1, 0)} 裸IP+UDP={_tiers.get(2, 0)} "
+              f"裸IP+TCP={_tiers.get(3, 0)} "
+              f"(排序启发式, 非国内可达验证)")
     non_residential.sort(key=lambda x: x["latency_ms"])
     # ★ 链式复测双跳失败的家宽 → 降级普通区 (v2rayN 链式场景不可靠)
     #    保留在总订阅/国家订阅里 (直连场景仍可用), 只是退出家宽专区
@@ -2791,6 +2874,11 @@ def export_residential_audit(residential, filepath):
         "    (越高越危险, >=75 会降级出家宽区, >=90 全池剔除)",
         "  · 复核建议 : 把 exit_ip 贴进 https://scamalytics.com/ip/<IP> 与",
         "               https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商",
+        "  · ⚠ 可达性 : CI 在境外测出口, 国内入口可达性未验证。出口是真家宽",
+        "               不等于国内能连上入口 (裸 IP 入口常被封/超时)。",
+        "               名单已按入口类型启发式排序: 域名+443 > 域名非标端口",
+        "               > 裸IP+UDP(hysteria2/tuic) > 裸IP+TCP; 同档按置信度/fraud/延迟。",
+        "               排序靠前只是相对更可能连通, 不是连通保证, 请逐条实测。",
         "",
         f"本轮家宽节点数: {len(residential)}",
         "",
@@ -2801,10 +2889,15 @@ def export_residential_audit(residential, filepath):
         tier = {"residential": "严格家宽",
                 "residential_soft": "疑似家宽",
                 "mobile": "移动网络"}.get(n["net_type"], n["net_type"])
+        _kind, _proto, _transport = entry_type(n)
+        _tier_label = {0: "档0-域名+443", 1: "档1-域名非标端口",
+                       2: "档2-裸IP+UDP", 3: "档3-裸IP+TCP"}[reachability_tier(n)]
         lines += [
             f"[{i}] {n.get('country', '??')}  {tier}  置信度 {n.get('confidence', 0)}",
             f"     exit_ip : {n.get('exit_ip') or '(未知)'}",
             f"     server  : {n.get('server')}:{n.get('port')}  ({n.get('proto')})",
+            f"     入口类型: {_kind}入口 / 协议 {_proto or '-'}"
+            f"{' / 传输 ' + _transport if _transport else ''} / 排序{_tier_label}",
             f"     ASN     : {rec.get('as') or '-'}",
             f"     ISP     : {rec.get('isp') or '-'}",
             f"     ORG     : {rec.get('org') or '-'}",
@@ -2825,7 +2918,8 @@ def export_residential_audit(residential, filepath):
         print(f"[!] 家宽审计单导出失败: {e}")
 
 
-def export_all(unique_nodes, residential, non_residential):
+def export_all(unique_nodes, residential, non_residential,
+               res_recheck_emptied=False):
     ensure_directories()
 
     def build_group(nodes_list, force_res=False):
@@ -2866,6 +2960,16 @@ def export_all(unique_nodes, residential, non_residential):
                 p = os.path.join(OUTPUT_DIR, fn)
                 if os.path.exists(p):
                     os.remove(p)
+    elif res_recheck_emptied:
+        # 二次复测全灭 ≠ 池子 0 命中: 已证实全死, 保留旧名单只会让用户
+        # 拿到全死订阅且与审计单 (0 条) 不一致 —— 同步清空, 保持 1:1
+        with open(os.path.join(OUTPUT_DIR, "residential.txt"), "w", encoding="utf-8") as f:
+            f.write(base64.b64encode(b"").decode())
+        for fn in ("residential-clash.yaml", "residential-singbox.json"):
+            p = os.path.join(OUTPUT_DIR, fn)
+            if os.path.exists(p):
+                os.remove(p)
+        print("[!] 家宽二次复测全灭, residential.* 已同步清空 (与审计单一致)")
     else:
         print("[*] 本轮家宽 0 命中, 保留上一版 residential.* (不覆盖、不删除)")
 
@@ -3223,8 +3327,16 @@ def main():
 
     if candidates:
         hinted = [c for c in candidates if _res_hint(c)]
-        others = [c for c in candidates if not _res_hint(c)]
-        candidates = hinted + others
+        # ★ 2026-12-29: 测活优先级加入口可达性档位 (域名+443 > 域名非标
+        #   > 裸IP+UDP > 裸IP+TCP)。池子已超 MAX_TEST_NODES 在截断,
+        #   不排序的话新增域名/hy2 源的增量会被截断挤掉, 家宽名单仍全是
+        #   国内连不上的裸 IP 入口。自称家宽仍最优先 (仅顺序, 不作判定)。
+        def _prio(item):
+            _raw, _ob, _server, _port, _proto = item
+            return (0 if _res_hint(item) else 1,
+                    reachability_tier({"server": _server, "port": _port,
+                                       "proto": _proto}))
+        candidates = sorted(candidates, key=_prio)  # stable, 同档保原序
         if hinted:
             print(f"[*] 上游自称家宽/住宅的节点 {len(hinted)} 个已前置 (仅影响测活顺序, 不作判定依据)")
 
@@ -3279,7 +3391,17 @@ def main():
     if not unique_nodes:
         print("[!] 分类后无存活节点 — 保留上次 output")
         return
-    total, res = export_all(unique_nodes, residential, non_residential)
+    # 6.5 ★ 家宽二次存活复测: 导出前再测一遍, 只保留仍通的
+    #     (测活到导出间隔长, 免费家宽寿命以小时计; 仍为 CI 境外视角)
+    _res_before = len(residential)
+    residential = residential_recheck(residential)
+    if len(residential) < _res_before:
+        _dead_ids = {id(n) for n in unique_nodes} - {id(n) for n in residential} \
+            - {id(n) for n in non_residential}
+        unique_nodes = [n for n in unique_nodes if id(n) not in _dead_ids]
+    total, res = export_all(unique_nodes, residential, non_residential,
+                            res_recheck_emptied=(_res_before > 0
+                                                 and not residential))
     update_readme(total, res)
 
 
