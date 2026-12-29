@@ -12,17 +12,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇰🇭 柬埔寨 (Cambodia) 02 - xiaohe",
-      "server": "164.37.216.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "164.37.216.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -36,7 +31,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -46,8 +41,47 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇭 柬埔寨 (Cambodia) 04 - xiaohe",
+      "server": "164.37.216.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
+      "server": "164.37.216.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe",
+      "server": "164.37.216.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇭 柬埔寨 (Cambodia) 07 - xiaohe",
       "server": "164.37.216.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -67,27 +101,6 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
-      "server": "164.37.216.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe",
-      "server": "164.37.216.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -97,7 +110,8 @@
         "🇰🇭 柬埔寨 (Cambodia) 03 - xiaohe",
         "🇰🇭 柬埔寨 (Cambodia) 04 - xiaohe",
         "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
-        "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe"
+        "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe",
+        "🇰🇭 柬埔寨 (Cambodia) 07 - xiaohe"
       ]
     },
     {
@@ -109,7 +123,8 @@
         "🇰🇭 柬埔寨 (Cambodia) 03 - xiaohe",
         "🇰🇭 柬埔寨 (Cambodia) 04 - xiaohe",
         "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
-        "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe"
+        "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe",
+        "🇰🇭 柬埔寨 (Cambodia) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
