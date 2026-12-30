@@ -4,34 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
-      "server": "82.110.49.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 02 - xiaohe",
-      "server": "82.110.49.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇹🇭 泰国 (Thailand) 03 - xiaohe",
+      "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
       "server": "82.110.49.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -39,7 +13,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 04 - xiaohe",
+      "tag": "🇹🇭 泰国 (Thailand) 02 - xiaohe",
       "server": "82.110.49.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -60,7 +34,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 05 - xiaohe",
+      "tag": "🇹🇭 泰国 (Thailand) 03 - xiaohe",
       "server": "82.110.49.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -80,20 +54,34 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇹🇭 泰国 (Thailand) 06 - xiaohe",
-      "server": "117.18.125.227",
-      "server_port": 33000,
-      "password": "21a94b87-449a-4542-8537-af5f97599d5b",
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 04 - xiaohe",
+      "server": "82.110.49.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "maps.google.com",
-        "insecure": true
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 07 - xiaohe",
+      "tag": "🇹🇭 泰国 (Thailand) 05 - xiaohe",
+      "server": "82.110.49.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 06 - xiaohe",
       "server": "82.110.49.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -106,15 +94,36 @@
     },
     {
       "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 07 - xiaohe",
+      "server": "103.27.202.82",
+      "server_port": 443,
+      "uuid": "b44f9be6-c8e0-4cc9-8d5e-b63976d16e22",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw",
+          "short_id": "4cb9141a44121f49"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 08 - xiaohe",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
+      "uuid": "4dad12f6-2e17-4578-90d0-2111db0f9404",
       "transport": {
         "type": "ws",
-        "path": "/put",
+        "path": "/pro",
         "headers": {
-          "Host": "ds6fb3q8fg3nh.cloudfront.net"
+          "Host": "d3m1rd0rqz4xie.cloudfront.net"
         }
       }
     },
