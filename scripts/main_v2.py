@@ -111,6 +111,20 @@ EXTRA_SOURCE_URLS = [
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/hysteria2.txt",
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/tuic.txt",
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt",
+    # ── ⑤ 第二梯队 WS 大池 (2026-12-30 实测新增) ──
+    #    背景: 域名入口池太薄, 最新一轮家宽 8 条里域名+443 为 0、域名非标
+    #    仅 1。以下两源实测 200、现有解析器可解析 (base64/URI):
+    #    TGParse mixed 7718 URI, 与现有池去重后 +2266 新端点, 其中
+    #    域名+443 343、域名非标 565、WS 655 (WS+TLS 477);
+    #    SolVPN all_configs 357 URI, 去重后 +18 (域名+443 6), 与 mixed
+    #    合并后净增 2272。TGParse 分协议包是 mixed 子集、SolVPN sub1-7
+    #    合并仅再多 3 条, 均不重复加。xiaoji235/airport-free 自 2026-09-23
+    #    停更且单文件 15MB, 不加 (死节点为主)。
+    #    截断评估: 现有池去重 14627, 档0+1+2 仅 3196, 加本批后约 4112,
+    #    远低于 MAX_TEST_NODES=14000, 测活优先级排序保证域名/WS 增量
+    #    不被截断 (被砍的仍是裸IP+TCP 尾部), 故上限不调、CI 时长不失控。
+    "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed",
+    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt",
 ]
 
 SOURCE_URLS = BASE_SOURCE_URLS + EXTRA_SOURCE_URLS
