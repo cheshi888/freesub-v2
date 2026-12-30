@@ -4,25 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.16.231.132",
+      "server": "172.67.156.116",
       "server_port": 443,
-      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/AXiiovrXQp",
+        "path": "/ws",
         "headers": {
-          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },

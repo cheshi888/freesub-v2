@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2026-12-30 04:45:46 UTC
+生成时间: 2026-12-30 14:04:43 UTC
 ==============================================================================
 
 说明:
@@ -20,31 +20,9 @@
                > 裸IP+UDP(hysteria2/tuic) > 裸IP+TCP; 同档按置信度/fraud/延迟。
                排序靠前只是相对更可能连通, 不是连通保证, 请逐条实测。
 
-本轮家宽节点数: 8
+本轮家宽节点数: 7
 
-[1] TW  严格家宽  置信度 82
-     exit_ip : 111.252.183.137
-     server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
-     入口类型: 域名入口 / 协议 trojan / 排序档1-域名非标端口
-     ASN     : AS3462 Data Communication Business Group
-     ISP     : Chunghwa Telecom Co., Ltd.
-     ORG     : Chunghwa Telecom Co. Ltd.
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
-     fraud   : 0  (-1 = 未取到评分)
-
-[2] PL  移动网络  置信度 85
-     exit_ip : 91.108.249.147
-     server  : 91.108.249.147:8080  (vless)
-     入口类型: 裸IP入口 / 协议 vless / 排序档3-裸IP+TCP
-     ASN     : AS198855 Popaj Gjevalin
-     ISP     : Popaj Gjevalin
-     ORG     : Kvanta LLC
-     ip-api  : hosting=False proxy=False mobile=True reverse=-
-     ipapi.is: company=KVANTA LLC asn=AS198855 Popaj Gjevalin
-     fraud   : 0  (-1 = 未取到评分)
-
-[3] HK  严格家宽  置信度 82
+[1] HK  严格家宽  置信度 82
      exit_ip : 42.200.230.114
      server  : 42.200.230.114:443  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档3-裸IP+TCP
@@ -55,7 +33,7 @@
      ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Business Internet asn=AS4760 PCCW IMS Limited
      fraud   : 0  (-1 = 未取到评分)
 
-[4] JP  严格家宽  置信度 82
+[2] JP  严格家宽  置信度 82
      exit_ip : 126.25.69.241
      server  : 126.25.69.241:2082  (vmess)
      入口类型: 裸IP入口 / 协议 vmess / 传输 ws / 排序档3-裸IP+TCP
@@ -66,7 +44,7 @@
      ipapi.is: company=SOFTBANK Corp. asn=AS17676 SoftBank Mobile Corp.
      fraud   : 2  (-1 = 未取到评分)
 
-[5] JP  严格家宽  置信度 70
+[3] JP  严格家宽  置信度 70
      exit_ip : 116.206.93.33
      server  : 116.206.93.33:443  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档3-裸IP+TCP
@@ -77,7 +55,7 @@
      ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
      fraud   : 0  (-1 = 未取到评分)
 
-[6] SG  严格家宽  置信度 70
+[4] SG  严格家宽  置信度 70
      exit_ip : 142.249.63.51
      server  : 142.249.63.51:443  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档3-裸IP+TCP
@@ -88,7 +66,18 @@
      ipapi.is: company=WAP.AC Broadband asn=AS401443 WAP.AC LLC
      fraud   : 0  (-1 = 未取到评分)
 
-[7] GB  严格家宽  置信度 60
+[5] HK  严格家宽  置信度 70
+     exit_ip : 103.225.22.54
+     server  : 103.225.22.54:56780  (vmess)
+     入口类型: 裸IP入口 / 协议 vmess / 传输 ws / 排序档3-裸IP+TCP
+     ASN     : AS9381 HKBN Enterprise Solutions HK Limited
+     ISP     : HKBN Enterprise Solutions HK Limited
+     ORG     : HKBN Enterprise Solutions HK Limited
+     ip-api  : hosting=False proxy=False mobile=False reverse=-
+     ipapi.is: company=HKBN Enterprise Solutions HK Limited asn=AS9381 HKBN Enterprise Solutions HK Limited
+     fraud   : 0  (-1 = 未取到评分)
+
+[6] GB  严格家宽  置信度 60
      exit_ip : 87.82.63.102
      server  : 87.82.61.108:19999  (shadowsocks)
      入口类型: 裸IP入口 / 协议 shadowsocks / 排序档3-裸IP+TCP
@@ -99,7 +88,7 @@
      ipapi.is: company=Easynet HMC Network asn=AS30088 GTHost
      fraud   : 33  (-1 = 未取到评分)
 
-[8] GB  严格家宽  置信度 60
+[7] GB  严格家宽  置信度 60
      exit_ip : 87.82.63.102
      server  : 87.82.61.106:52014  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档3-裸IP+TCP
