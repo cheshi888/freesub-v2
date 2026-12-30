@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01 (家宽) - xiaohe
-  server: 103.77.106.197
+- name: 🇸🇬 新加坡 (Singapore) 01 (家宽) - xiaohe
+  server: 142.249.63.51
   port: 443
   udp: true
   type: vless
-  uuid: ca89d559-5459-4bce-8ace-dd46bc72c7e7
+  uuid: e627a516-1933-4eb0-aab9-8bc5083ddc7c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE
-    short-id: d89f9c220834f97d
-  servername: www.ubuntu.com
+    public-key: 0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4
+    short-id: 75f8e8aa8cebf3d9
+  servername: www.apple.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 (Indonesia) 01 (家宽) - xiaohe
+  - 🇸🇬 新加坡 (Singapore) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01 (家宽) - xiaohe
+  - 🇸🇬 新加坡 (Singapore) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

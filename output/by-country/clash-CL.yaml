@@ -5,20 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇱 智利 (Chile) 01 - xiaohe
-  server: 207.210.103.18
-  port: 19999
+  server: 130.94.104.132
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 8380a294-f800-4fa1-aa02-fdaaf1e60316
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s
+    short-id: fc3c7dcee5b06c3b
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 - name: 🇨🇱 智利 (Chile) 02 - xiaohe
-  server: 207.210.103.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇱 智利 (Chile) 03 - xiaohe
   server: 207.210.103.16
   port: 52014
   udp: true
@@ -31,6 +30,31 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇨🇱 智利 (Chile) 03 - xiaohe
+  server: 207.210.103.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇱 智利 (Chile) 04 - xiaohe
+  server: 207.210.103.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇱 智利 (Chile) 05 - xiaohe
+  server: 207.210.103.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +63,8 @@ proxy-groups:
   - 🇨🇱 智利 (Chile) 01 - xiaohe
   - 🇨🇱 智利 (Chile) 02 - xiaohe
   - 🇨🇱 智利 (Chile) 03 - xiaohe
+  - 🇨🇱 智利 (Chile) 04 - xiaohe
+  - 🇨🇱 智利 (Chile) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,5 +73,7 @@ proxy-groups:
   - 🇨🇱 智利 (Chile) 01 - xiaohe
   - 🇨🇱 智利 (Chile) 02 - xiaohe
   - 🇨🇱 智利 (Chile) 03 - xiaohe
+  - 🇨🇱 智利 (Chile) 04 - xiaohe
+  - 🇨🇱 智利 (Chile) 05 - xiaohe
 rules:
 - MATCH,PROXIES

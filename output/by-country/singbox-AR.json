@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇷 阿根廷 (Argentina) 01 - xiaohe",
-      "server": "149.22.83.129",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇷 阿根廷 (Argentina) 02 - xiaohe",
       "server": "89.40.166.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,11 +13,24 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇦🇷 阿根廷 (Argentina) 03 - xiaohe",
+      "tag": "🇦🇷 阿根廷 (Argentina) 02 - xiaohe",
       "server": "89.40.166.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇷 阿根廷 (Argentina) 03 - xiaohe",
+      "server": "89.40.166.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
@@ -39,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -70,17 +75,12 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇦🇷 阿根廷 (Argentina) 06 - xiaohe",
-      "server": "89.40.166.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "149.22.83.129",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",

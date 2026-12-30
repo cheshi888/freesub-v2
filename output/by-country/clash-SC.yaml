@@ -17,17 +17,32 @@ proxies:
     short-id: 495b02e4ce9bacd3
   servername: da1c91t.es2.hopnode.icu
   client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
+  server: 582c4bt.es2.marrowby.pics
+  port: 443
+  udp: true
+  type: vless
+  uuid: f7fb58cc-dd38-437f-8186-c87f9d91c243
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: iVt5jIJz-Ae2KPn-Z8lufU7VsOUGq-9ThF26wlK-G1I
+    short-id: 30ef4ea761471940
+  servername: 582c4bt.es2.marrowby.pics
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
 rules:
 - MATCH,PROXIES
