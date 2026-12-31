@@ -181,10 +181,11 @@ FRONT_PROXY_ACTIVE  = bool(os.environ.get("FRONT_PROXY", "").strip())
 PREFILTER_DROP_FAILED = os.environ.get(
     "PREFILTER_DROP_FAILED", "1" if not FRONT_PROXY_ACTIVE else "0").strip() in ("1", "true")
 PREFILTER_RETRY      = 2            # 硬淘汰前重试次数 (防单次抖动误杀)
-MAX_TEST_NODES       = int(os.environ.get("MAX_TEST_NODES", "14000"))
-#   9000 → 14000: CI #5 实测预检通过 11252 个却只测了 9000, 有 2252 个
-#   压根没进测活就被上限截掉 —— 那些没测的节点里就可能有家宽。
-#   时间可行性: #5 全程 23.9 分钟 / 预算 50 分钟, 尚有 ~26 分钟余量。
+MAX_TEST_NODES       = int(os.environ.get("MAX_TEST_NODES", "9000"))
+#   14000 → 9000 (2027-01-01): run 286 撞满 workflow 120 分钟超时被
+#   cancelled, 整轮名单没更新。池子扩到约 1.7 万端点后 14000 跑不完;
+#   测活优先级保证自称家宽/CDN型WS+443/域名+443/UDP 在前, 被截断的
+#   是裸IP+TCP 尾部 (国内最不可达), 9000 保时效与名单新鲜度。
 
 # --- 家宽策略 ---
 # 家宽是稀缺资源: 只靠扩大订阅池提升基数不够, 还要提升识别召回率 (详见 classify_network_type)。
@@ -1622,6 +1623,10 @@ def run_liveness_test(candidates: list) -> list:
     def _work(item):
         return test_single_node(item)
 
+    # 内部时间预算: run 286 撞满 workflow 120 分钟被 cancelled 整轮作废。
+    # 测活到预算就停收结果 (已按优先级排序, 尾部是裸IP+TCP), 保住本轮导出。
+    budget_s = int(os.environ.get("LIVENESS_BUDGET_MIN", "70")) * 60
+    t0 = time.time()
     with ThreadPoolExecutor(max_workers=MAX_WORKERS_TEST) as ex:
         futs = {ex.submit(_work, it): it for it in candidates}
         for fut in as_completed(futs):
@@ -1631,6 +1636,12 @@ def run_liveness_test(candidates: list) -> list:
                 results.append(r)
             if done_count[0] % 40 == 0:
                 print(f"[*] 测活进度: {done_count[0]}/{len(candidates)}, 通过 {len(results)}")
+            if time.time() - t0 > budget_s and done_count[0] < len(candidates):
+                print(f"[!] 测活达内部预算 {budget_s // 60} 分钟, 停收尾部 "
+                      f"{len(candidates) - done_count[0]} 个 (保本轮导出不被超时杀)")
+                for f in futs:
+                    f.cancel()
+                break
 
     alive = [r for r in results if r["alive"] and not r["is_stalled"]]
     mitm = sum(1 for r in results if r["mitm_risk"])
@@ -2322,14 +2333,61 @@ def _is_res_like(net_type: str) -> bool:
 # CI 在境外测出口: 出口是真家宽 ≠ 国内能连上入口。用户小火箭实测 12 条仅 2 条通:
 # 德国域名入口 (疑似 CDN 反代) 211ms、法国 Hysteria2 555ms; 置信度最高的
 # JP SoftBank / TW 中华电信 均为裸 IP 入口, 国内直连超时。
-# 故 residential 输出改按入口可达性启发式排序 (判定逻辑/阈值不变):
-#   档0 域名入口 + 443 端口 (最像 CDN 反代/正常 HTTPS, 实测德国条通)
-#   档1 域名入口 + 非标端口 (多为 DDNS 直连家宽, 实测 TW 9444 仍超时)
-#   档2 裸 IP + UDP 协议 (hysteria2/tuic, QUIC 抗封锁强于 TCP 裸连, 实测法国条通)
-#   档3 裸 IP + TCP 协议 (最易被封/超时)
+# 2027-01-01 二次实测 9 条 0 通后修正: 域名≠CDN, TW 域名解析直达
+# 出口 IP (DDNS 直连家宽) 照样不通; 能通的 DE 条是中继入口 (入口≠出口)。
+# 故按入口形态分档 (判定逻辑/阈值不变): CDN域名+443 > 中继入口 >
+# UDP直连 > 域名直连/DDNS > 裸IP+TCP/443 > 裸IP+TCP/非标。
 # 同档内: 置信度降序 → fraud 升序 (未验证按 50 计, 不冒充干净) → CI 延迟升序。
 # 这只是启发式排序, 不是国内可达性验证 —— CI 境外视角测不到国内入口。
 UDP_PROTOS = ("hysteria2", "tuic")
+TIER_LABELS = {0: "档0-CDN域名+443", 1: "档1-中继入口(入口≠出口)",
+               2: "档2-UDP直连", 3: "档3-域名直连/DDNS",
+               4: "档4-裸IP+TCP/443", 5: "档5-裸IP+TCP/非标"}
+
+
+def _ip_in_nets(ip, nets):
+    try:
+        addr = ipaddress.ip_address(ip)
+    except Exception:
+        return False
+    return any(addr in n for n in nets)
+
+
+def entry_profile(n: dict) -> dict:
+    """入口画像: 入口 IP / 是否 CDN / 是否中继 (入口 IP != 出口 IP)。
+
+    2027-01-01 实测教训: 9 条家宽国内 0 通。逐条核对: 8 条入口 IP ==
+    出口 IP (家宽直连), 唯一域名条 TW 解析直达出口 IP 本身 (DDNS 直连,
+    非 CDN); 历史唯一能通的 DE 条入口 45.159.145.53 != 出口
+    157.173.27.140 (中继), FR 条为 Hysteria2 UDP。结论: 决定国内可达
+    的是入口形态, 不是域名/裸 IP 表面形式 —— CDN 反代与中继入口才有
+    机会, 家宽 IP 直连入口基本被封。entry_ip 由 annotate 阶段填入;
+    未标注时仅对裸 IP 入口可判定, 域名不触网解析 (离线自测安全)。"""
+    server = (n.get("server") or "").strip()
+    entry_ip = n.get("entry_ip") or (server if is_ip_literal(server) else "")
+    exit_ip = n.get("exit_ip") or ""
+    is_cdn = bool(entry_ip) and (_ip_in_nets(entry_ip, CLOUDFLARE_IP_NETWORKS)
+                                 or _ip_in_nets(entry_ip, CDN_IP_NETWORKS_EXTRA))
+    is_relay = bool(entry_ip and exit_ip and entry_ip != exit_ip)
+    return {"entry_ip": entry_ip, "is_cdn": is_cdn, "is_relay": is_relay,
+            "direct_home": bool(entry_ip and exit_ip and entry_ip == exit_ip)}
+
+
+def annotate_entry_profiles(nodes: list) -> None:
+    """给存活节点填 entry_ip (域名走 DoH, 带缓存; 域名条数少, 成本低)。"""
+    domains = {(n.get("server") or "").strip() for n in nodes
+               if n.get("server") and not is_ip_literal(n["server"])}
+    resolved = {}
+    if domains:
+        with ThreadPoolExecutor(max_workers=min(16, len(domains))) as ex:
+            for host, ip in zip(domains, ex.map(resolve_host, domains)):
+                resolved[host] = ip
+    for n in nodes:
+        server = (n.get("server") or "").strip()
+        n["entry_ip"] = server if is_ip_literal(server) else resolved.get(server, "")
+        prof = entry_profile(n)
+        n["entry_is_cdn"] = prof["is_cdn"]
+        n["entry_is_relay"] = prof["is_relay"]
 
 
 def entry_type(n: dict) -> tuple:
@@ -2347,12 +2405,47 @@ def entry_type(n: dict) -> tuple:
 
 
 def reachability_tier(n: dict) -> int:
+    """国内可达性档位 (越小越可能通), 依据见 entry_profile 注释。
+
+    档0 CDN 域名+443 (WS/TLS 反代, 入口是 CDN 任播 IP)
+    档1 中继入口 入口IP!=出口IP 且 (443 或 UDP) (历史 DE 能通条形态)
+    档2 UDP 直连 hy2/tuic (历史 FR 能通条形态)
+    档3 域名直连/DDNS 或中继非标端口 (域名解析直达家宽 IP, TW 条实测不通)
+    档4 裸IP+TCP 443
+    档5 裸IP+TCP 非标端口 (家宽直连, 实测基本全灭)
+    无 exit_ip/entry_ip 信息时按表面形态保守分档 (域名+443 暂按档3,
+    不冒充 CDN/中继; 管线内 annotate 后再排序)。"""
     kind, proto, _transport = entry_type(n)
-    if kind == "域名":
-        return 0 if int(n.get("port") or 0) == 443 else 1
+    port = int(n.get("port") or 0)
+    prof = entry_profile(n)
+    if prof["is_cdn"] and kind == "域名" and port == 443:
+        return 0
+    if prof["is_relay"] and (port == 443 or proto in UDP_PROTOS):
+        return 1
     if proto in UDP_PROTOS:
         return 2
-    return 3
+    if kind == "域名" or prof["is_relay"]:
+        return 3
+    if port == 443:
+        return 4
+    return 5
+
+
+def pretest_tier(server, port, proto, outbound) -> int:
+    """测活前优先级档 (尚无出口信息): CDN 型 WS/TLS+443 域名最前。"""
+    kind, _p, transport = entry_type(
+        {"server": server, "port": port, "proto": proto, "outbound": outbound})
+    if kind == "域名" and port == 443 and transport in ("ws", "grpc", "httpupgrade"):
+        return 0
+    if kind == "域名" and port == 443:
+        return 1
+    if proto in UDP_PROTOS:
+        return 2
+    if kind == "域名":
+        return 3
+    if port == 443:
+        return 4
+    return 5
 
 
 def residential_sort_key(n: dict) -> tuple:
@@ -2737,12 +2830,18 @@ def classify_and_export(test_results: list):
         if _res_like_total and fraud_unknown_cnt / _res_like_total > 0.5:
             print("[!] 严重: 超过半数家宽候选未经 fraud 验证, 本轮名单可信度下降")
 
-    # ── 去重 (同出口IP+端口 只留最快) ──
+    # ── 入口画像标注 (CDN/中继/直连) —— 去重与排序都依赖它 ──
+    annotate_entry_profiles(safe_nodes)
+
+    # ── 去重 (同出口IP+端口 只留一条: 先比入口档位, 再比延迟) ──
+    # 旧逻辑只留最快: 同一出口的中继入口与直连入口同端口时, 直连通常
+    # 延迟更低胜出, 把国内唯一有机会通的中继入口丢掉 (2027-01-01 教训)。
     best_by_key = {}
     for n in safe_nodes:
         key = f"{n['exit_ip']}:{n['port']}" if n["exit_ip"] else f"{n['server']}:{n['port']}|{n['raw'][:64]}"
         cur = best_by_key.get(key)
-        if not cur or n["latency_ms"] < cur["latency_ms"]:
+        if not cur or (reachability_tier(n), n["latency_ms"]) < \
+                (reachability_tier(cur), cur["latency_ms"]):
             best_by_key[key] = n
     unique_nodes = list(best_by_key.values())
     dup_dropped = len(safe_nodes) - len(unique_nodes)
@@ -2813,10 +2912,9 @@ def classify_and_export(test_results: list):
     for n in residential:
         _tiers[reachability_tier(n)] = _tiers.get(reachability_tier(n), 0) + 1
     if residential:
-        print(f"[*] 家宽入口档位分布: 域名+443={_tiers.get(0, 0)} "
-              f"域名非标端口={_tiers.get(1, 0)} 裸IP+UDP={_tiers.get(2, 0)} "
-              f"裸IP+TCP={_tiers.get(3, 0)} "
-              f"(排序启发式, 非国内可达验证)")
+        print("[*] 家宽入口档位分布: " + " ".join(
+            f"{TIER_LABELS[t]}={_tiers.get(t, 0)}" for t in sorted(TIER_LABELS))
+            + " (排序启发式, 非国内可达验证)")
     non_residential.sort(key=lambda x: x["latency_ms"])
     # ★ 链式复测双跳失败的家宽 → 降级普通区 (v2rayN 链式场景不可靠)
     #    保留在总订阅/国家订阅里 (直连场景仍可用), 只是退出家宽专区
@@ -2890,8 +2988,9 @@ def export_residential_audit(residential, filepath):
         "               https://bgp.he.net/ip/<IP> 看 ASN 归属是否真是民用运营商",
         "  · ⚠ 可达性 : CI 在境外测出口, 国内入口可达性未验证。出口是真家宽",
         "               不等于国内能连上入口 (裸 IP 入口常被封/超时)。",
-        "               名单已按入口类型启发式排序: 域名+443 > 域名非标端口",
-        "               > 裸IP+UDP(hysteria2/tuic) > 裸IP+TCP; 同档按置信度/fraud/延迟。",
+        "               名单已按入口形态排序: CDN域名+443 > 中继入口(入口IP≠出口IP)",
+        "               > UDP直连 > 域名直连/DDNS > 裸IP+TCP; 同档按置信度/fraud/延迟。",
+        "               入口IP==出口IP = 家宽直连, 国内基本不可达 (2027-01-01 实测 0/9)。",
         "               排序靠前只是相对更可能连通, 不是连通保证, 请逐条实测。",
         "",
         f"本轮家宽节点数: {len(residential)}",
@@ -2904,14 +3003,18 @@ def export_residential_audit(residential, filepath):
                 "residential_soft": "疑似家宽",
                 "mobile": "移动网络"}.get(n["net_type"], n["net_type"])
         _kind, _proto, _transport = entry_type(n)
-        _tier_label = {0: "档0-域名+443", 1: "档1-域名非标端口",
-                       2: "档2-裸IP+UDP", 3: "档3-裸IP+TCP"}[reachability_tier(n)]
+        _tier_label = TIER_LABELS[reachability_tier(n)]
+        _prof = entry_profile(n)
         lines += [
             f"[{i}] {n.get('country', '??')}  {tier}  置信度 {n.get('confidence', 0)}",
             f"     exit_ip : {n.get('exit_ip') or '(未知)'}",
             f"     server  : {n.get('server')}:{n.get('port')}  ({n.get('proto')})",
             f"     入口类型: {_kind}入口 / 协议 {_proto or '-'}"
             f"{' / 传输 ' + _transport if _transport else ''} / 排序{_tier_label}",
+            f"     entry_ip: {_prof['entry_ip'] or '(未解析)'}"
+            f"{' [CDN]' if _prof['is_cdn'] else ''}"
+            f"{' [中继: 入口≠出口]' if _prof['is_relay'] else ''}"
+            f"{' [家宽直连: 入口=出口]' if _prof['direct_home'] else ''}",
             f"     ASN     : {rec.get('as') or '-'}",
             f"     ISP     : {rec.get('isp') or '-'}",
             f"     ORG     : {rec.get('org') or '-'}",
@@ -2990,6 +3093,30 @@ def export_all(unique_nodes, residential, non_residential,
     # 2b) ★ 家宽判定审计单 (可复现证据) —— 无论本轮是否命中都导出
     #     目的: 判定结论可被任何人拿原始 IP 去第三方独立复核, 而不是只能盲信。
     export_residential_audit(residential, os.path.join(OUTPUT_DIR, "residential-audit.txt"))
+
+    # 2c) ★ 国内可达优先订阅 (reachable.*): 免费池里 CDN入口+家宽出口
+    #     结构上约等于 0 (2027-01-01 实测: 存活池域名入口 56 条中 CF
+    #     仅 2 条且出口均非家宽; CDN WS 节点出口是 CDN 本身)。家宽名单
+    #     因此以直连为主、国内基本不可达。reachable 收录入口形态最可能
+    #     国内连通的存活节点 (档0 CDN / 档1 中继 / 档2 UDP), 不限出口
+    #     类型, 家宽条目照常打 (家宽) 标记 —— 保可达与保家宽分开交付,
+    #     不拿机房节点冒充家宽, 也不让用户只剩一条都通不了的名单。
+    reachable = [n for n in unique_nodes
+                 if reachability_tier(n) <= 2
+                 and not (0 <= n.get("fraud_score", -1) >= 75)]
+    reachable.sort(key=lambda n: (reachability_tier(n), n["latency_ms"]))
+    reachable = reachable[:100]
+    r_links, r_proxies, r_sb = build_group(reachable)
+    if r_links:
+        with open(os.path.join(OUTPUT_DIR, "reachable.txt"), "w", encoding="utf-8") as f:
+            f.write(base64.b64encode("\n".join(r_links).encode()).decode())
+        export_clash_yaml(r_proxies, os.path.join(OUTPUT_DIR, "reachable-clash.yaml"))
+        export_singbox_json(r_sb, os.path.join(OUTPUT_DIR, "reachable-singbox.json"))
+    _rt = {}
+    for n in reachable:
+        _rt[reachability_tier(n)] = _rt.get(reachability_tier(n), 0) + 1
+    print(f"[*] 国内可达优先订阅 reachable: {len(r_links)} 条 "
+          f"(档位分布 {_rt}, 出口不限类型, 非国内可达保证)")
 
     # 3) 按国家 - 普通区
     shutil.rmtree(COUNTRY_DIR, ignore_errors=True)
@@ -3348,8 +3475,7 @@ def main():
         def _prio(item):
             _raw, _ob, _server, _port, _proto = item
             return (0 if _res_hint(item) else 1,
-                    reachability_tier({"server": _server, "port": _port,
-                                       "proto": _proto}))
+                    pretest_tier(_server, _port, _proto, _ob))
         candidates = sorted(candidates, key=_prio)  # stable, 同档保原序
         if hinted:
             print(f"[*] 上游自称家宽/住宅的节点 {len(hinted)} 个已前置 (仅影响测活顺序, 不作判定依据)")
