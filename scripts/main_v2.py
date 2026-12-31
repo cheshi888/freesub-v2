@@ -2341,7 +2341,7 @@ def _is_res_like(net_type: str) -> bool:
 # 这只是启发式排序, 不是国内可达性验证 —— CI 境外视角测不到国内入口。
 UDP_PROTOS = ("hysteria2", "tuic")
 TIER_LABELS = {0: "档0-CDN域名+443", 1: "档1-中继入口(入口≠出口)",
-               2: "档2-UDP直连", 3: "档3-域名直连/DDNS",
+               2: "档2-UDP直连", 3: "档3-域名直连/中继非标",
                4: "档4-裸IP+TCP/443", 5: "档5-裸IP+TCP/非标"}
 
 
