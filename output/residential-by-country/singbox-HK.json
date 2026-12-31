@@ -4,23 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-      "server": "42.200.230.114",
-      "server_port": 443,
-      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fastcdn.hoyoverse.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA",
-          "short_id": "f3d8f175622f37"
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
         }
       }
     },
