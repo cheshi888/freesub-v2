@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
+  server: 151.245.149.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
   server: ireland.ai133.dpdns.org
   port: 443
   udp: true
@@ -14,7 +21,7 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: 8b57153c524f119831a3922e1863c231
-- name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+- name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
   server: 149.33.28.231
   port: 443
   udp: true
@@ -27,7 +34,19 @@ proxies:
     short-id: 6a6680c01e3f601a
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
+  server: 63.33.112.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
+  tls: true
+  servername: aws95-03d6.ir-learn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
+- name: 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
   server: 151.245.149.16
   port: 52014
   udp: true
@@ -40,6 +59,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
+  server: 151.245.149.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,6 +78,9 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,5 +89,8 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
 rules:
 - MATCH,PROXIES

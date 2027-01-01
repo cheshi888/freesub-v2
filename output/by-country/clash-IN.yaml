@@ -5,18 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - xiaohe
-  server: 194.61.31.126
-  port: 8445
-  udp: true
-  type: hysteria2
-  password: capadmf1d2526a:kLv257VD0xaNnv8Zni55g7dC
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 4Aq0dfygV4UbmCmN
-- name: 🇮🇳 印度 (India) 02 - xiaohe
-  server: 155.117.141.15
-  port: 11371
+  server: 155.117.141.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -25,8 +15,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 03 - xiaohe
-  server: 155.117.141.16
+- name: 🇮🇳 印度 (India) 02 - xiaohe
+  server: 155.117.141.7
   port: 52014
   udp: true
   type: vless
@@ -37,8 +27,29 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 03 - xiaohe
+  server: 155.117.141.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇮🇳 印度 (India) 04 - xiaohe
+  server: 194.61.31.126
+  port: 8445
+  udp: true
+  type: hysteria2
+  password: capadmf1d2526a:kLv257VD0xaNnv8Zni55g7dC
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 4Aq0dfygV4UbmCmN
+- name: 🇮🇳 印度 (India) 05 - xiaohe
   server: 217.217.250.170
   port: 443
   udp: true
@@ -49,19 +60,6 @@ proxies:
   reality-opts:
     public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
     short-id: 79ce32eef8138ae8
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 05 - xiaohe
-  server: 103.227.210.196
-  port: 443
-  udp: true
-  type: vless
-  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
-    short-id: 8a3e55808583dedd
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 06 - xiaohe

@@ -6,8 +6,8 @@
     {
       "type": "vmess",
       "tag": "🇵🇭 菲律宾 (Philippines) 01 - xiaohe",
-      "server": "217.119.143.10",
-      "server_port": 1270,
+      "server": "217.119.143.17",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -17,18 +17,66 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇵🇭 菲律宾 (Philippines) 02 - xiaohe",
+      "server": "217.119.143.9",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇵🇭 菲律宾 (Philippines) 03 - xiaohe",
+      "server": "172.67.133.69",
+      "server_port": 443,
+      "password": "22705007-a023-4356-a056-19b2817e44f8",
+      "tls": {
+        "enabled": true,
+        "server_name": "begof-qua3.shsshbssvsb.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/DEVCOP/19b2817e44f8/loc-0?ed=2048",
+        "headers": {
+          "Host": "begof-qua3.shsshbssvsb.workers.dev"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇭 菲律宾 (Philippines) 01 - xiaohe"
+        "🇵🇭 菲律宾 (Philippines) 01 - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 02 - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 03 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇭 菲律宾 (Philippines) 01 - xiaohe"
+        "🇵🇭 菲律宾 (Philippines) 01 - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 02 - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
