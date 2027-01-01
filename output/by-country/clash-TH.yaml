@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
+  server: 82.110.49.18
+  port: 19999
   udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
   server: aisplay.ais.co.th
   port: 80
@@ -26,19 +22,6 @@ proxies:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: 103.27.202.82
-  port: 443
-  udp: true
-  type: vless
-  uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
-    short-id: 4cb9141a44121f49
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +29,6 @@ proxy-groups:
   - AUTO
   - 🇹🇭 泰国 (Thailand) 01 - xiaohe
   - 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +36,5 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01 - xiaohe
   - 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 03 - xiaohe
 rules:
 - MATCH,PROXIES

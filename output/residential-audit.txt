@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2027-01-01 05:53:40 UTC
+生成时间: 2027-01-01 15:18:26 UTC
 ==============================================================================
 
 说明:
@@ -21,28 +21,52 @@
                入口IP==出口IP = 家宽直连, 国内基本不可达 (2027-01-01 实测 0/9)。
                排序靠前只是相对更可能连通, 不是连通保证, 请逐条实测。
 
-本轮家宽节点数: 2
+本轮家宽节点数: 4
 
-[1] HK  严格家宽  置信度 82
-     exit_ip : 58.152.82.97
-     server  : 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com:443  (tuic)
-     入口类型: 域名入口 / 协议 tuic / 排序档2-UDP直连
-     entry_ip: 58.152.82.97 [家宽直连: 入口=出口]
-     ASN     : -
-     ISP     : -
-     ORG     : -
-     ip-api  : hosting=None proxy=None mobile=None reverse=-
-     ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Mass Internet asn=AS4760 PCCW IMS Limited
-     fraud   : 1  (-1 = 未取到评分)
-
-[2] TW  严格家宽  置信度 82
+[1] TW  严格家宽  置信度 82
      exit_ip : 111.252.178.159
-     server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
-     入口类型: 域名入口 / 协议 trojan / 排序档3-域名直连/中继非标
-     entry_ip: 111.252.178.159 [家宽直连: 入口=出口]
+     server  : 154.9.247.40:443  (vless)
+     入口类型: 裸IP入口 / 协议 vless / 排序档1-中继入口(入口≠出口)
+     entry_ip: 154.9.247.40 [中继: 入口≠出口]
      ASN     : -
      ISP     : -
      ORG     : -
      ip-api  : hosting=None proxy=None mobile=None reverse=-
      ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
      fraud   : 0  (-1 = 未取到评分)
+
+[2] TW  严格家宽  置信度 82
+     exit_ip : 1.165.0.22
+     server  : ercefigyhlynzpzaax.ffssslsonline.buzz:443  (vless)
+     入口类型: 域名入口 / 协议 vless / 排序档3-域名直连/中继非标
+     entry_ip: 1.165.0.22 [家宽直连: 入口=出口]
+     ASN     : -
+     ISP     : -
+     ORG     : -
+     ip-api  : hosting=None proxy=None mobile=None reverse=-
+     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     fraud   : 0  (-1 = 未取到评分)
+
+[3] HK  严格家宽  置信度 82
+     exit_ip : 42.200.230.114
+     server  : 42.200.230.114:443  (vless)
+     入口类型: 裸IP入口 / 协议 vless / 排序档4-裸IP+TCP/443
+     entry_ip: 42.200.230.114 [家宽直连: 入口=出口]
+     ASN     : -
+     ISP     : -
+     ORG     : -
+     ip-api  : hosting=None proxy=None mobile=None reverse=-
+     ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Business Internet asn=AS4760 PCCW IMS Limited
+     fraud   : 0  (-1 = 未取到评分)
+
+[4] HK  严格家宽  置信度 82
+     exit_ip : 209.9.201.184
+     server  : 209.9.201.184:443  (vless)
+     入口类型: 裸IP入口 / 协议 vless / 排序档4-裸IP+TCP/443
+     entry_ip: 209.9.201.184 [家宽直连: 入口=出口]
+     ASN     : -
+     ISP     : -
+     ORG     : -
+     ip-api  : hosting=None proxy=None mobile=None reverse=-
+     ipapi.is: company=PCCW Global (HK) Limited asn=AS4760 PCCW IMS Limited
+     fraud   : 33  (-1 = 未取到评分)

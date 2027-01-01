@@ -12,17 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
-  server: 87.82.206.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   server: 104.165.205.42
   port: 8443
   udp: true
@@ -30,18 +19,7 @@ proxies:
   password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
   sni: speedtestmark.com
   skip-cert-verify: true
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  server: 87.82.206.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
+- name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   server: 46.28.64.160
   port: 443
   udp: true
@@ -54,20 +32,25 @@ proxies:
     short-id: 532e18d89700dc9b
   servername: www.ubuntu.com
   client-fingerprint: ''
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
-  server: 195.123.213.218
+- name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
+  server: 185.135.86.175
+  port: 9034
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: Yg4MbdXFQ9HFFVY6
+- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
+  server: lv.bloody-vpn.fun
   port: 443
   udp: true
-  type: vless
-  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
-    short-id: 3893b2c91ed5b2e3
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
+  type: trojan
+  password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm
+  sni: lv.bloody-vpn.fun
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: reserve
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
   server: 195.123.208.230
   port: 443
   udp: true
@@ -80,31 +63,19 @@ proxies:
     short-id: 0487227ce0c90d69
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
-  server: lv.bloody-vpn.fun
+- name: 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
+  server: 195.123.213.218
   port: 443
   udp: true
   type: vless
-  uuid: 2ac8e704-85c5-4253-9a49-669fa5a102f7
+  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
+  flow: xtls-rprx-vision
   tls: true
-  servername: lv.bloody-vpn.fun
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vpn
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 - xiaohe
-  server: 31.76.104.19
-  port: 2083
-  udp: true
-  type: vless
-  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
-  tls: true
-  servername: onecloudstream.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
+    short-id: 3893b2c91ed5b2e3
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless-ws
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,8 +88,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -131,7 +100,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - xiaohe
 rules:
 - MATCH,PROXIES

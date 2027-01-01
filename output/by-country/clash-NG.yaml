@@ -5,37 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe
-  server: 103.97.91.17
-  port: 2443
+  server: 31.57.98.16
+  port: 52014
   udp: true
-  type: hysteria2
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: la.freeguard.org
-  skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
-  server: 31.57.98.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe
-  - 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe
-  - 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
 rules:
 - MATCH,PROXIES

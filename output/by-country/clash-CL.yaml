@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇱 智利 (Chile) 01 - xiaohe
+  server: 207.210.103.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇱 智利 (Chile) 02 - xiaohe
+  server: 207.210.103.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇱 智利 (Chile) 03 - xiaohe
   server: 130.94.104.132
   port: 443
   udp: true
@@ -17,7 +31,7 @@ proxies:
     short-id: fc3c7dcee5b06c3b
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇨🇱 智利 (Chile) 02 - xiaohe
+- name: 🇨🇱 智利 (Chile) 04 - xiaohe
   server: 207.210.103.6
   port: 11371
   udp: true
@@ -35,6 +49,8 @@ proxy-groups:
   - AUTO
   - 🇨🇱 智利 (Chile) 01 - xiaohe
   - 🇨🇱 智利 (Chile) 02 - xiaohe
+  - 🇨🇱 智利 (Chile) 03 - xiaohe
+  - 🇨🇱 智利 (Chile) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +58,7 @@ proxy-groups:
   proxies:
   - 🇨🇱 智利 (Chile) 01 - xiaohe
   - 🇨🇱 智利 (Chile) 02 - xiaohe
+  - 🇨🇱 智利 (Chile) 03 - xiaohe
+  - 🇨🇱 智利 (Chile) 04 - xiaohe
 rules:
 - MATCH,PROXIES

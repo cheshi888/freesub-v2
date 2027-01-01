@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 (Indonesia) 01 - xiaohe
+  server: 172.235.244.154
+  port: 2443
+  udp: true
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ja.freeguard.org
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   server: 87.229.48.8
   port: 1270
   udp: true
@@ -15,7 +23,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
+- name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
   server: 87.229.48.6
   port: 11371
   udp: true
@@ -26,29 +34,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  server: 172.235.244.154
-  port: 2443
-  udp: true
-  type: hysteria2
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: ja.freeguard.org
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  server: 3.168.50.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 41a279e7-7547-452e-9d45-fc9ab2756a12
-  tls: true
-  servername: d1jcauqygny66c.cloudfront.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /upvless
-    headers:
-      Host: d1jcauqygny66c.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,7 +42,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 01 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,6 +50,5 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 01 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
 rules:
 - MATCH,PROXIES

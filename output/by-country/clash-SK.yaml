@@ -5,8 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇰 斯洛伐克 (Slovakia) 01 - xiaohe
-  server: 178.83.150.6
-  port: 11371
+  server: 217.79.119.67
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe
+  server: 217.79.119.67
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,8 +22,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe
-  server: 178.83.150.7
+- name: 🇸🇰 斯洛伐克 (Slovakia) 03 - xiaohe
+  server: 178.83.150.16
   port: 52014
   udp: true
   type: vless
@@ -28,6 +35,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇸🇰 斯洛伐克 (Slovakia) 04 - xiaohe
+  server: 178.83.150.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +53,8 @@ proxy-groups:
   - AUTO
   - 🇸🇰 斯洛伐克 (Slovakia) 01 - xiaohe
   - 🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe
+  - 🇸🇰 斯洛伐克 (Slovakia) 03 - xiaohe
+  - 🇸🇰 斯洛伐克 (Slovakia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +62,7 @@ proxy-groups:
   proxies:
   - 🇸🇰 斯洛伐克 (Slovakia) 01 - xiaohe
   - 🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe
+  - 🇸🇰 斯洛伐克 (Slovakia) 03 - xiaohe
+  - 🇸🇰 斯洛伐克 (Slovakia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
