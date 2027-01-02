@@ -4,16 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe",
-      "server": "31.76.104.179",
-      "server_port": 8443,
-      "password": "a10e0042-a39a-4deb-a0aa-dd75a73886a4",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false
-      }
+      "server": "87.82.206.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -37,8 +33,31 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
+      "server": "lv.bloody-vpn.fun",
+      "server_port": 443,
+      "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
+      "tls": {
+        "enabled": true,
+        "server_name": "lv.bloody-vpn.fun",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "reserve"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe",
       "server": "46.28.64.160",
       "server_port": 443,
       "uuid": "351955cd-fcd8-437a-85fa-1e8f223aa662",
@@ -59,7 +78,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
       "server": "195.123.208.230",
       "server_port": 443,
       "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
@@ -76,29 +95,6 @@
           "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
           "short_id": "0487227ce0c90d69"
         }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
-      "server": "lv.bloody-vpn.fun",
-      "server_port": 443,
-      "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
-      "tls": {
-        "enabled": true,
-        "server_name": "lv.bloody-vpn.fun",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "reserve"
       }
     },
     {

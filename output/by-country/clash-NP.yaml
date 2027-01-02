@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 尼泊尔 (Nepal) 01 - xiaohe
+  server: 147.136.86.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇵 尼泊尔 (Nepal) 02 - xiaohe
   server: 147.136.86.16
   port: 52014
   udp: true
@@ -23,11 +30,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇳🇵 尼泊尔 (Nepal) 01 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇳🇵 尼泊尔 (Nepal) 01 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 02 - xiaohe
 rules:
 - MATCH,PROXIES

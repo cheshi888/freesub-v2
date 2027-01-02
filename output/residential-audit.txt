@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2027-01-02 04:35:21 UTC
+生成时间: 2027-01-02 13:19:54 UTC
 ==============================================================================
 
 说明:
@@ -21,7 +21,7 @@
                入口IP==出口IP = 家宽直连, 国内基本不可达 (2027-01-01 实测 0/9)。
                排序靠前只是相对更可能连通, 不是连通保证, 请逐条实测。
 
-本轮家宽节点数: 14
+本轮家宽节点数: 6
 
 [1] TW  严格家宽  置信度 82
      exit_ip : 111.252.178.159
@@ -35,79 +35,7 @@
      ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
      fraud   : 0  (-1 = 未取到评分)
 
-[2] MK  严格家宽  置信度 70
-     exit_ip : 217.60.55.240
-     server  : 31.59.83.175:443  (hysteria2)
-     入口类型: 裸IP入口 / 协议 hysteria2 / 排序档1-中继入口(入口≠出口)
-     entry_ip: 31.59.83.175 [中继: 入口≠出口]
-     ASN     : AS402931 AdaptGroup LLC
-     ISP     : AdaptGroup LLC
-     ORG     : -
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=GOLD IP L.L.C-FZ asn=AS402931 AdaptGroup LLC
-     fraud   : 0  (-1 = 未取到评分)
-
-[3] JP  严格家宽  置信度 82
-     exit_ip : 80.47.65.180
-     server  : 80.47.65.180:8444  (hysteria2)
-     入口类型: 裸IP入口 / 协议 hysteria2 / 排序档2-UDP直连
-     entry_ip: 80.47.65.180 [家宽直连: 入口=出口]
-     ASN     : AS2497 Internet Initiative Japan Inc.
-     ISP     : Internet Initiative Japan Inc.
-     ORG     : Aibo Link Co., Ltd
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Aibo Link Co., Ltd. asn=AS2497 Internet Initiative Japan Inc.
-     fraud   : 0  (-1 = 未取到评分)
-
-[4] HK  严格家宽  置信度 82
-     exit_ip : 58.152.82.97
-     server  : 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com:443  (tuic)
-     入口类型: 域名入口 / 协议 tuic / 排序档2-UDP直连
-     entry_ip: 58.152.82.97 [家宽直连: 入口=出口]
-     ASN     : AS4760 HKT Limited
-     ISP     : Hong Kong Telecommunications (HKT) Limited Mass Internet
-     ORG     : Hong Kong Telecommunications (HKT) Limited
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Mass Internet asn=AS4760 PCCW IMS Limited
-     fraud   : 1  (-1 = 未取到评分)
-
-[5] HK  严格家宽  置信度 82
-     exit_ip : 203.198.86.68
-     server  : d83f22ac-tmm5c0-u10a65-1os43.nw4.hyhuawei.com:443  (hysteria2)
-     入口类型: 域名入口 / 协议 hysteria2 / 排序档2-UDP直连
-     entry_ip: 203.198.86.68 [家宽直连: 入口=出口]
-     ASN     : AS4760 HKT Limited
-     ISP     : Hong Kong Telecommunications (HKT) Limited Mass Internet
-     ORG     : Hong Kong Telecommunications (HKT) Limited
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Mass Internet asn=AS4760 PCCW IMS Limited
-     fraud   : 1  (-1 = 未取到评分)
-
-[6] HK  严格家宽  置信度 82
-     exit_ip : 203.198.86.14
-     server  : 3eb19e9f-tmm5c0-u10a65-1os43.hk3.hyhuawei.com:443  (hysteria2)
-     入口类型: 域名入口 / 协议 hysteria2 / 排序档2-UDP直连
-     entry_ip: 203.198.86.14 [家宽直连: 入口=出口]
-     ASN     : AS4760 HKT Limited
-     ISP     : Hong Kong Telecommunications (HKT) Limited Mass Internet
-     ORG     : Hong Kong Telecommunications (HKT) Limited
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Mass Internet asn=AS4760 PCCW IMS Limited
-     fraud   : 1  (-1 = 未取到评分)
-
-[7] TW  严格家宽  置信度 82
-     exit_ip : 1.165.0.22
-     server  : ercefigyhlynzpzaax.ffssslsonline.buzz:443  (vless)
-     入口类型: 域名入口 / 协议 vless / 排序档3-域名直连/中继非标
-     entry_ip: 1.165.0.22 [家宽直连: 入口=出口]
-     ASN     : AS3462 Data Communication Business Group
-     ISP     : Chunghwa Telecom Co., Ltd.
-     ORG     : Chunghwa Telecom Co. Ltd.
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
-     fraud   : 0  (-1 = 未取到评分)
-
-[8] TW  严格家宽  置信度 82
+[2] TW  严格家宽  置信度 82
      exit_ip : 111.252.178.159
      server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
      入口类型: 域名入口 / 协议 trojan / 排序档3-域名直连/中继非标
@@ -119,7 +47,7 @@
      ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
      fraud   : 0  (-1 = 未取到评分)
 
-[9] HK  严格家宽  置信度 82
+[3] HK  严格家宽  置信度 82
      exit_ip : 42.200.230.114
      server  : 42.200.230.114:443  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档4-裸IP+TCP/443
@@ -131,7 +59,7 @@
      ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Business Internet asn=AS4760 PCCW IMS Limited
      fraud   : 0  (-1 = 未取到评分)
 
-[10] HK  严格家宽  置信度 82
+[4] HK  严格家宽  置信度 82
      exit_ip : 209.9.201.184
      server  : 209.9.201.184:443  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档4-裸IP+TCP/443
@@ -143,7 +71,7 @@
      ipapi.is: company=PCCW Global (HK) Limited asn=AS4760 PCCW IMS Limited
      fraud   : 33  (-1 = 未取到评分)
 
-[11] JP  严格家宽  置信度 70
+[5] JP  严格家宽  置信度 70
      exit_ip : 116.206.93.33
      server  : 116.206.93.33:443  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档4-裸IP+TCP/443
@@ -155,7 +83,7 @@
      ipapi.is: company=Toko Communications Co., Ltd. asn=AS51847 Nearoute Limited
      fraud   : 0  (-1 = 未取到评分)
 
-[12] HK  严格家宽  置信度 70
+[6] HK  严格家宽  置信度 70
      exit_ip : 103.225.22.54
      server  : 103.225.22.54:56780  (vmess)
      入口类型: 裸IP入口 / 协议 vmess / 传输 ws / 排序档5-裸IP+TCP/非标
@@ -165,28 +93,4 @@
      ORG     : HKBN Enterprise Solutions HK Limited
      ip-api  : hosting=False proxy=False mobile=False reverse=-
      ipapi.is: company=HKBN Enterprise Solutions HK Limited asn=AS9381 HKBN Enterprise Solutions HK Limited
-     fraud   : 0  (-1 = 未取到评分)
-
-[13] VN  严格家宽  置信度 70
-     exit_ip : 123.31.38.177
-     server  : 123.31.38.177:19999  (shadowsocks)
-     入口类型: 裸IP入口 / 协议 shadowsocks / 排序档5-裸IP+TCP/非标
-     entry_ip: 123.31.38.177 [家宽直连: 入口=出口]
-     ASN     : AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
-     ISP     : VietNam Post and Telecom Corporation
-     ORG     : Vietnam Posts and Telecommunications Group
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
-     fraud   : 0  (-1 = 未取到评分)
-
-[14] VN  严格家宽  置信度 70
-     exit_ip : 171.244.3.5
-     server  : 171.244.3.5:52014  (vless)
-     入口类型: 裸IP入口 / 协议 vless / 排序档5-裸IP+TCP/非标
-     entry_ip: 171.244.3.5 [家宽直连: 入口=出口]
-     ASN     : AS38731 Vietel - CHT Compamy Ltd
-     ISP     : VIETEL
-     ORG     : Viettel Corporation
-     ip-api  : hosting=False proxy=False mobile=False reverse=-
-     ipapi.is: company=Viettel Group asn=AS38731 Vietel - CHT Compamy Ltd
      fraud   : 0  (-1 = 未取到评分)
