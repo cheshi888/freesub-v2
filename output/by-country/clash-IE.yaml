@@ -5,16 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
-  server: ireland.ai133.dpdns.org
-  port: 443
-  udp: true
-  type: hysteria2
-  password: ireland01.051d1127
-  sni: ireland.ai133.dpdns.org
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: 8b57153c524f119831a3922e1863c231
-- name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
   server: 149.33.28.231
   port: 443
   udp: true
@@ -26,14 +16,18 @@ proxies:
     public-key: eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU
     short-id: 6a6680c01e3f601a
   servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
-  server: 151.245.149.9
-  port: 19999
+  client-fingerprint: firefox
+- name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+  server: 151.245.149.8
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,7 +35,6 @@ proxy-groups:
   - AUTO
   - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -49,6 +42,5 @@ proxy-groups:
   proxies:
   - 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
-  - 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
 rules:
 - MATCH,PROXIES

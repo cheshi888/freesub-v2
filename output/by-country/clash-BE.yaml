@@ -5,28 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 比利时 (Belgium) 01 - xiaohe
-  server: 82.152.192.226
+  server: leviko-be2643.shopingggg.ir
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 02 - xiaohe
-  server: 82.152.192.218
+  server: 82.152.192.60
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 03 - xiaohe
-  server: 82.152.192.234
+  server: 188.191.111.49
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 04 - xiaohe
-  server: 82.152.192.161
+  server: 82.152.192.218
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 05 - xiaohe
+  server: 188.191.111.58
   port: 1270
   udp: true
   type: vmess
@@ -36,33 +43,28 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 05 - xiaohe
-  server: 82.152.192.39
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 06 - xiaohe
-  server: 82.152.192.191
-  port: 11371
+  server: 82.152.192.58
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇧🇪 比利时 (Belgium) 07 - xiaohe
-  server: 82.152.192.162
+  server: 82.152.192.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 08 - xiaohe
-  server: 82.152.192.20
+  server: 188.191.111.27
   port: 52014
   udp: true
   type: vless
@@ -75,18 +77,14 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇧🇪 比利时 (Belgium) 09 - xiaohe
-  server: 82.152.192.110
-  port: 1270
+  server: 82.152.192.39
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 10 - xiaohe
-  server: 82.152.192.50
+  server: 82.152.192.207
   port: 11371
   udp: true
   type: vmess
@@ -97,7 +95,32 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 11 - xiaohe
-  server: 82.152.192.7
+  server: 188.191.111.59
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 12 - xiaohe
+  server: 82.152.192.111
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 13 - xiaohe
+  server: 82.152.192.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 14 - xiaohe
+  server: 188.191.111.37
   port: 52014
   udp: true
   type: vless
@@ -109,8 +132,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇧🇪 比利时 (Belgium) 12 - xiaohe
-  server: 82.152.192.58
+- name: 🇧🇪 比利时 (Belgium) 15 - xiaohe
+  server: 82.152.192.208
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇧🇪 比利时 (Belgium) 16 - xiaohe
+  server: 82.152.192.176
   port: 52014
   udp: true
   type: vless
@@ -122,6 +158,68 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
+- name: 🇧🇪 比利时 (Belgium) 17 - xiaohe
+  server: 82.152.192.103
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 18 - xiaohe
+  server: 188.191.111.17
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇧🇪 比利时 (Belgium) 19 - xiaohe
+  server: 188.191.111.57
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇪 比利时 (Belgium) 20 - xiaohe
+  server: 188.191.111.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 21 - xiaohe
+  server: 82.152.192.191
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 22 - xiaohe
+  server: 188.191.111.16
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -139,6 +237,16 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 10 - xiaohe
   - 🇧🇪 比利时 (Belgium) 11 - xiaohe
   - 🇧🇪 比利时 (Belgium) 12 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 13 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 14 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 15 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 16 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 17 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 18 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 19 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 20 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 21 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 22 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -156,5 +264,15 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 10 - xiaohe
   - 🇧🇪 比利时 (Belgium) 11 - xiaohe
   - 🇧🇪 比利时 (Belgium) 12 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 13 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 14 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 15 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 16 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 17 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 18 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 19 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 20 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 21 - xiaohe
+  - 🇧🇪 比利时 (Belgium) 22 - xiaohe
 rules:
 - MATCH,PROXIES

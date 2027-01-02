@@ -1,6 +1,6 @@
 ==============================================================================
 家宽判定审计单 / Residential IP Audit
-生成时间: 2027-01-01 15:18:26 UTC
+生成时间: 2027-01-02 00:07:56 UTC
 ==============================================================================
 
 说明:
@@ -21,7 +21,7 @@
                入口IP==出口IP = 家宽直连, 国内基本不可达 (2027-01-01 实测 0/9)。
                排序靠前只是相对更可能连通, 不是连通保证, 请逐条实测。
 
-本轮家宽节点数: 4
+本轮家宽节点数: 7
 
 [1] TW  严格家宽  置信度 82
      exit_ip : 111.252.178.159
@@ -36,6 +36,18 @@
      fraud   : 0  (-1 = 未取到评分)
 
 [2] TW  严格家宽  置信度 82
+     exit_ip : 111.252.178.159
+     server  : iikk.j7qe.47mb.a.rros.cc:9444  (trojan)
+     入口类型: 域名入口 / 协议 trojan / 排序档3-域名直连/中继非标
+     entry_ip: 111.252.178.159 [家宽直连: 入口=出口]
+     ASN     : -
+     ISP     : -
+     ORG     : -
+     ip-api  : hosting=None proxy=None mobile=None reverse=-
+     ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
+     fraud   : 0  (-1 = 未取到评分)
+
+[3] TW  严格家宽  置信度 82
      exit_ip : 1.165.0.22
      server  : ercefigyhlynzpzaax.ffssslsonline.buzz:443  (vless)
      入口类型: 域名入口 / 协议 vless / 排序档3-域名直连/中继非标
@@ -47,7 +59,7 @@
      ipapi.is: company=Chunghwa Telecom Data Communication Business Group asn=AS3462 Chunghwa Telecom Co., Ltd.
      fraud   : 0  (-1 = 未取到评分)
 
-[3] HK  严格家宽  置信度 82
+[4] HK  严格家宽  置信度 82
      exit_ip : 42.200.230.114
      server  : 42.200.230.114:443  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档4-裸IP+TCP/443
@@ -59,7 +71,7 @@
      ipapi.is: company=Hong Kong Telecommunications (HKT) Limited Business Internet asn=AS4760 PCCW IMS Limited
      fraud   : 0  (-1 = 未取到评分)
 
-[4] HK  严格家宽  置信度 82
+[5] HK  严格家宽  置信度 82
      exit_ip : 209.9.201.184
      server  : 209.9.201.184:443  (vless)
      入口类型: 裸IP入口 / 协议 vless / 排序档4-裸IP+TCP/443
@@ -70,3 +82,27 @@
      ip-api  : hosting=None proxy=None mobile=None reverse=-
      ipapi.is: company=PCCW Global (HK) Limited asn=AS4760 PCCW IMS Limited
      fraud   : 33  (-1 = 未取到评分)
+
+[6] HK  严格家宽  置信度 70
+     exit_ip : 103.225.22.54
+     server  : 103.225.22.54:56780  (vmess)
+     入口类型: 裸IP入口 / 协议 vmess / 传输 ws / 排序档5-裸IP+TCP/非标
+     entry_ip: 103.225.22.54 [家宽直连: 入口=出口]
+     ASN     : -
+     ISP     : -
+     ORG     : -
+     ip-api  : hosting=None proxy=None mobile=None reverse=-
+     ipapi.is: company=HKBN Enterprise Solutions HK Limited asn=AS9381 HKBN Enterprise Solutions HK Limited
+     fraud   : 0  (-1 = 未取到评分)
+
+[7] VN  严格家宽  置信度 60
+     exit_ip : 123.31.38.177
+     server  : 123.31.38.177:19999  (shadowsocks)
+     入口类型: 裸IP入口 / 协议 shadowsocks / 排序档5-裸IP+TCP/非标
+     entry_ip: 123.31.38.177 [家宽直连: 入口=出口]
+     ASN     : -
+     ISP     : -
+     ORG     : -
+     ip-api  : hosting=None proxy=None mobile=None reverse=-
+     ipapi.is: company=Vietnam Posts and Telecommunications Group asn=AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+     fraud   : 0  (-1 = 未取到评分)
