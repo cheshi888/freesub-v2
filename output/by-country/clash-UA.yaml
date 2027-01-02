@@ -5,25 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 178.93.231.18
+  server: 178.93.231.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  server: 178.93.231.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  server: 178.93.231.16
+  server: 178.93.231.7
   port: 52014
   udp: true
   type: vless
@@ -34,37 +23,6 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  server: 178.94.237.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  server: 178.94.237.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
-  server: 217.12.210.29
-  port: 443
-  udp: true
-  type: vless
-  uuid: ea536de8-b654-44f4-b5f4-64f21d4c74a4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I
-    short-id: 7c6ddbd9d5a814ad
-  servername: www.cloudflare.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -73,10 +31,6 @@ proxy-groups:
   - AUTO
   - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,9 +38,5 @@ proxy-groups:
   proxies:
   - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
 rules:
 - MATCH,PROXIES

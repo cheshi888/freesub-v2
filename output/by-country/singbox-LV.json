@@ -4,37 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe",
-      "server": "46.28.64.160",
-      "server_port": 443,
-      "uuid": "351955cd-fcd8-437a-85fa-1e8f223aa662",
-      "flow": "xtls-rprx-vision",
+      "server": "31.76.104.179",
+      "server_port": 8443,
+      "password": "a10e0042-a39a-4deb-a0aa-dd75a73886a4",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg",
-          "short_id": "532e18d89700dc9b"
-        }
+        "server_name": "speedtestmark.com",
+        "insecure": false
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe",
-      "server": "Main.sorixety.zqpm.ir",
-      "server_port": 57719,
-      "method": "chacha20-ietf-poly1305",
-      "password": "a5_uplUB8dLje9yVAtbvupEywJapL_nJ"
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe",
       "server": "195.123.213.218",
       "server_port": 443,
       "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70",
@@ -54,8 +37,50 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
+      "server": "46.28.64.160",
+      "server_port": 443,
+      "uuid": "351955cd-fcd8-437a-85fa-1e8f223aa662",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg",
+          "short_id": "532e18d89700dc9b"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe",
+      "server": "195.123.208.230",
+      "server_port": 443,
+      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
+          "short_id": "0487227ce0c90d69"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
       "server": "lv.bloody-vpn.fun",
       "server_port": 443,
       "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
@@ -75,14 +100,6 @@
         "type": "grpc",
         "service_name": "reserve"
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
-      "server": "185.135.86.175",
-      "server_port": 9068,
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "selector",

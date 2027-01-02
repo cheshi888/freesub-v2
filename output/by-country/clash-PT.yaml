@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 葡萄牙 (Portugal) 01 - xiaohe
-  server: 185.231.233.146
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇹 葡萄牙 (Portugal) 02 - xiaohe
   server: 188.241.16.211
   port: 443
   udp: true
@@ -24,6 +17,30 @@ proxies:
     short-id: 737ab3e088bc33c4
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇵🇹 葡萄牙 (Portugal) 02 - xiaohe
+  server: 185.231.233.146
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇹 葡萄牙 (Portugal) 03 - xiaohe
+  server: 94.183.234.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
+    short-id: 7f1e29593aa94ad1
+  servername: www.bing.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +48,7 @@ proxy-groups:
   - AUTO
   - 🇵🇹 葡萄牙 (Portugal) 01 - xiaohe
   - 🇵🇹 葡萄牙 (Portugal) 02 - xiaohe
+  - 🇵🇹 葡萄牙 (Portugal) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +56,6 @@ proxy-groups:
   proxies:
   - 🇵🇹 葡萄牙 (Portugal) 01 - xiaohe
   - 🇵🇹 葡萄牙 (Portugal) 02 - xiaohe
+  - 🇵🇹 葡萄牙 (Portugal) 03 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -4,16 +4,18 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇩🇰 丹麦 (Denmark) 01 - xiaohe",
-      "server": "31.77.118.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "hysteria2",
+      "tag": "🇲🇰 MK 01 (家宽) - xiaohe",
+      "server": "31.59.83.175",
+      "server_port": 443,
+      "password": "75d74301-ecd7-4869-8325-137e35119a83",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "mk-hy2.static-s3.org",
+        "insecure": false,
+        "alpn": [
+          "h3"
+        ]
       }
     },
     {
@@ -21,14 +23,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇰 丹麦 (Denmark) 01 - xiaohe"
+        "🇲🇰 MK 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇰 丹麦 (Denmark) 01 - xiaohe"
+        "🇲🇰 MK 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

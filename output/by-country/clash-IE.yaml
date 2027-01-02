@@ -18,16 +18,18 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: firefox
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
-  server: 151.245.149.8
-  port: 1270
+  server: aws23-5f99.ir-learn.com
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   tls: true
-  servername: xmfhlpy.com
+  servername: aws23-5f99.ir-learn.com
   skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
 proxy-groups:
 - name: PROXIES
   type: select

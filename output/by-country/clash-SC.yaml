@@ -16,20 +16,18 @@ proxies:
     public-key: x742W3HEvZw2bnech3JR9NnKa4sz1Ub9KCeaN86Sryw
     short-id: b6ef5cbb70fb4d13
   servername: www.adobe.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: 109.66.98.32
+  server: 78.40.209.171
   port: 443
   udp: true
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: chrome
+  type: trojan
+  password: qo3H1TMZdq3NyjyB8L5LwvwdaFCvu-2j
+  sni: fl.global-cdn.org
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ajv
 proxy-groups:
 - name: PROXIES
   type: select

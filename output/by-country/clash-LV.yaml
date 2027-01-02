@@ -5,26 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
-  server: 46.28.64.160
-  port: 443
+  server: 31.76.104.179
+  port: 8443
   udp: true
-  type: vless
-  uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
-    short-id: 532e18d89700dc9b
-  servername: www.ubuntu.com
-  client-fingerprint: ''
+  type: hysteria2
+  password: a10e0042-a39a-4deb-a0aa-dd75a73886a4
+  sni: speedtestmark.com
+  skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
-  server: Main.sorixety.zqpm.ir
-  port: 57719
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: a5_uplUB8dLje9yVAtbvupEywJapL_nJ
-- name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   server: 195.123.213.218
   port: 443
   udp: true
@@ -37,7 +25,33 @@ proxies:
     short-id: 3893b2c91ed5b2e3
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+  server: 46.28.64.160
+  port: 443
+  udp: true
+  type: vless
+  uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
+    short-id: 532e18d89700dc9b
+  servername: www.ubuntu.com
+  client-fingerprint: ''
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
+  server: 195.123.208.230
+  port: 443
+  udp: true
+  type: vless
+  uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
+    short-id: 0487227ce0c90d69
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
   server: lv.bloody-vpn.fun
   port: 443
   udp: true
@@ -48,13 +62,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: reserve
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
-  server: 185.135.86.175
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
 proxy-groups:
 - name: PROXIES
   type: select
